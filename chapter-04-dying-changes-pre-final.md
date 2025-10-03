@@ -3,7 +3,7 @@
 
 **Opening Scene (2-3 pages):**
 
-Someone once said: "Almost dying changes nothing. Dying changes everything."
+Someone once said: "Almost dying changes little. Dying changes everything."
 
 It's true. You can come close to the edge, peek over, and walk back unchanged. You can almost hit bottom and still cling to the old life. Almost-dying gives you a scare, maybe even a wake-up call. But it doesn't transform you.
 
@@ -21,7 +21,7 @@ Something has to die. And you know it. But knowing it and accepting it are very 
 
 Paint a specific scene: Maybe it's you in a counseling session, finally admitting out loud that the ministry you've poured your life into is killing you. Or it's you on your knees in the bathroom, sobbing, because the marriage you thought would save you is ending. Or it's you staring at an email that changes everything—the job loss, the diagnosis, the betrayal.
 
-Death feels like defeat. Like failure. Like the end.
+Death feels like defeat—like failure, like the end.
 
 But what if death is actually the beginning?
 
@@ -200,7 +200,7 @@ Every Christian has already died. Already been buried. Already been raised. Now 
 
 This is the scariest wayfarer moment yet. Because death feels like loss. Like failure. Like the end.
 
-But the wayfarer learns: Death is passage. The tomb is not the end; it's the womb. What feels like dying is actually being born.
+But the wayfarer learns: Death is passage. The tomb isn’t the end; it’s the womb of new life. What feels like dying is actually being born.
 
 Tell your story: What died in you that needed to die? How did you resist? How did you finally surrender? What resurrection came on the other side?
 
@@ -248,7 +248,7 @@ If possible, literally bury the object or put it away somewhere you won't see it
 
 The tomb. Silent. Dark. Waiting. Saturday—between death and resurrection. The most honest place to be.
 
-You're in the tomb. But you're not alone. And Sunday's coming.
+You're in the tomb. But you're not alone. And Sunday is coming.
 
 **Length:** 16-18 pages
 

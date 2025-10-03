@@ -19,7 +19,7 @@ And the ceiling fan keeps spinning.
 
 This is the swamp.
 
-Not a moment of crisis necessarily—crisis would almost be easier. This is the slow drowning. The accumulation of years of trying to hold it together. The weight of shame that settles like sediment until you can't remember what solid ground feels like.
+This isn’t necessarily a single moment of crisis—crisis might almost be easier. This is the slow drowning. The accumulation of years of trying to hold it together. The weight of shame that settles like sediment until you can't remember what solid ground feels like.
 
 ---
 
@@ -27,11 +27,11 @@ Not a moment of crisis necessarily—crisis would almost be easier. This is the 
 
 The swamp is a place of disconnection. From God, from others, from ourselves. In the swamp, we ask painful questions:
 
-- Do I feel connected? Do I even want connection anymore?
+- Do I feel connected? Do I even want to be connected anymore?
 - When do I feel most loved? When do I feel most unlovable?
 - When do the pieces of my life come together in congruence, rather than feeling like scattered fragments that don't fit?
 
-As far as I can tell, connection IS life. Without it, we die—if not physically, at least within. And yet, in the swamp, connection feels utterly elusive.
+As far as I can tell, connection is life. Without it, we die—if not physically, at least within. And yet, in the swamp, connection feels utterly elusive.
 
 Let's be honest about what the swamp actually is. Use all the senses:
 
@@ -43,9 +43,9 @@ Let's be honest about what the swamp actually is. Use all the senses:
 
 **Touch:** The muck. It clings to you. Pulls at you. Everything feels heavy—your clothes, your limbs, your thoughts.
 
-**Taste:** You can taste the swamp in the back of your throat. Bitter. Like drinking failure.
+**Taste:** You can taste the swamp in the back of your throat. Bitter. Like swallowing failure.
 
-This isn't just depression (though it might include that). This isn't just spiritual dryness (though that's part of it). This is the accumulated weight of:
+This isn’t only depression (though it might include that). It isn’t only spiritual dryness (though that’s part of it). This is the accumulated weight of:
 - Years of performing instead of being
 - Prayers that bounced off the ceiling
 - Worship that felt like work
@@ -87,7 +87,7 @@ Nouwen names the internal abyss. The psalmist gives biblical language for it: "t
 
 And crucially, Psalm 88 never resolves—it ends with "darkness is my closest friend." No "but God showed up." No happy resolution. Just brutal honesty that God included in His Word. Why? Because sometimes lament without resolution IS the prayer. Sometimes the most faithful thing you can do is tell the truth about the pit you're in.
 
-You're not imagining the abyss. It's real. Nouwen says: yes, look at it. The psalmist says you can cry out from it—even if all you can say is "darkness is my closest friend." That honesty is a prayer God receives. Because beneath the abyss, as Nouwen promises, is the firm base—God's love that's been there from the beginning.
+You’re not imagining the abyss—it’s real. Nouwen says: yes, look at it. The psalmist says you can cry out from it—even if all you can say is "darkness is my closest friend." That honesty is a prayer God receives. Because beneath the abyss, as Nouwen promises, is the firm base—God's love that's been there from the beginning.
 
 ---
 
@@ -109,7 +109,7 @@ Brennan Manning gave a name to what was happening:
 
 The impostor. That's who I'd been. Not intentionally deceitful, but shaped by expectations, driven by the need for approval, terrified of being truly known. I was the adult class leader who felt nothing. The small group leader giving advice I didn't believe. The Christian quoting Bible verses while drowning in doubt. The "strong one" who was actually drowning.
 
-Jesus exploded this performance paradigm in the Sermon on the Mount when He began with these words:
+Jesus dismantled this performance paradigm in the Sermon on the Mount when He began with these words:
 
 > "Blessed are the poor in spirit, for theirs is the kingdom of heaven.
 > Blessed are those who mourn, for they will be comforted.
@@ -126,7 +126,7 @@ These aren't future blessings. Jesus uses present tense: the kingdom IS yours, r
 
 The swamp is where the impostor dies. And I thought that was the worst thing that could happen. I didn't yet know it was the best. Because when the false self performing for approval drowns in the swamp, you become the person Jesus calls blessed—the one who's stopped pretending, admitted spiritual bankruptcy, and cried out for help.
 
-Manning's entire ministry was built on this truth: when the impostor dies, the beloved emerges. The swamp is where the impostor drowns. And that's not tragedy—that's grace beginning.
+Manning built his entire ministry on this truth: when the impostor dies, the beloved emerges. The swamp is where the impostor finally drowns. And that's not tragedy—that's grace beginning.
 
 The specific lies I'd been believing:
 - "If I just pray more..."
@@ -212,7 +212,7 @@ You don't have to keep trying to transform yourself. You can stop earning and st
 
 You've built a life around being the "strong one," the "spiritual one," the "worship leader." If you admit you're in the swamp, who are you?
 
-This was perhaps the hardest reason I stayed stuck. My identity was wrapped up in being the person others leaned on. I was the encourager. The worship leader. The one who always had a Scripture verse ready. The one who prayed powerful prayers in public.
+This was perhaps the hardest reason I remained stuck. My identity was wrapped up in being the person others leaned on. I was the encourager. The worship leader. The one who always had a Scripture verse ready. The one who prayed powerful prayers in public.
 
 If I admitted I was drowning, what happened to that identity? Who was I without the role?
 
@@ -317,7 +317,7 @@ Then He went to the tomb and called: "Lazarus, come out!" And the dead man walke
 
 Jesus had said earlier: "This sickness will not end in death. No, it is for God's glory" (John 11:4). The delay had purpose. The swamp had purpose. Not arbitrary waiting, but preparation for resurrection.
 
-Rohr says: the same suffering can be necessary (transformative) or unnecessary (embittering). The difference is how you engage it. Mary and Martha suffered. They complained. But even in the complaint, they turned TO Jesus, not away from Him. And Jesus was at work even in the delay—preparing for resurrection.
+Rohr says: the same suffering can be necessary (transformative) or unnecessary (embittering). The difference is how you engage it. Mary and Martha suffered. They complained. But even in the complaint, they turned TO Jesus, not away from Him. And even in the delay, Jesus was at work—preparing for resurrection.
 
 Same swamp, different posture. The cry for help—even the complaint "If you had been here"—is the shift from unnecessary to necessary suffering. You're no longer just fighting reality. You're engaging it, asking "Where is God in this?" And trusting: on the other side is resurrection.
 
@@ -362,7 +362,7 @@ This is the scandal of grace that C.S. Lewis captures:
 >
 > — C.S. Lewis, adapted from *Mere Christianity*
 
-This is the swamp's hidden gift: it forces surrender. I'd tried everything else—more prayer, more service, more belief, more performance. Nothing worked. Now I was in the hole, and I couldn't dig myself out.
+Here’s the swamp’s hidden gift: it forces surrender. I'd tried everything else—more prayer, more service, more belief, more performance. Nothing worked. Now I was in the hole, and I couldn't dig myself out.
 
 So I did the only thing left: I laid down my arms. I surrendered. I admitted I'd been wrong, I couldn't fix this, I needed rescue.
 
@@ -372,7 +372,7 @@ Lewis's language of "the hole" and "full speed astern" captures the swamp perfec
 
 Lewis doesn't soften it: "Fallen man is... a rebel who must lay down his arms." The swamp isn't just unfortunate circumstances; it's the consequence of rebellion—trying to live life on my terms instead of God's.
 
-And yet: "God comes to you in the muck." This connects perfectly to Romans 5:8. Grace doesn't wait for you to get better. Grace meets you in the swamp.
+And yet: "God comes to you in the muck." This connects perfectly to Romans 5:8. Grace doesn't wait for you to get better. Grace finds you in the swamp.
 
 Connect this to the incarnation: God didn't send a message from heaven saying "Clean yourselves up and then we'll talk." God put on flesh and waded in. Jesus was born in a stable (literally in the muck), lived with sinners and outcasts, and died on a cross between two thieves.
 

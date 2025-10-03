@@ -7,7 +7,7 @@ STOP.
 
 Right now. Stop.
 
-Stop scrolling. Stop numbing. Stop pretending. Stop performing. Stop running.
+Stop scrolling. Stop numbing. Stop pretending. Stop performing. Stop running from yourself.
 
 Just. Stop.
 
@@ -15,7 +15,7 @@ This chapter breaks format. It's urgent. Confrontational. Written partially in r
 
 You're at a crossroads. And you have to choose.
 
-Not later. Not when you feel ready. Not when you have it all figured out.
+Not later. Not when you feel more ready. Not when you think you’ve figured it all out.
 
 Now.
 
@@ -43,7 +43,7 @@ Because every day you don't choose grace, you're choosing something else:
 - Choosing performance (soul-crushing work)
 - Choosing to stay stuck (slow death)
 
-"Not deciding" feels like neutrality, but it's not. It's a decision for the status quo. It's a decision to keep drowning.
+"Not deciding feels like neutrality, but it isn’t. It’s still a decision—for the status quo. It's a decision to keep drowning.
 
 I had my crisis. My moment when it became clear to everyone I was in my swamp. It didn't come to me in the timing I chose. It was forced dramatically upon me as the secrets of my life had become known to my entire world around me. But that also didn't mean at that time I made a decision to leave my swamp. It only meant I had to stew in it for a time as I worked through my next steps.
 
@@ -51,7 +51,7 @@ Once I did see it, I didn't make an immediate decision. That took a while. But e
 
 **The Two Paths (3-4 pages):**
 
-This road stops here.
+The road stops here.
 
 I remember it as if it were yesterday. No—as if it were today, happening right at this very moment. I never want to forget this moment. The moment my eyes were opened and I saw it. The moment my ears were pierced and I heard it. The moment I turned my face to the sun and felt it—the gentle breeze of God's Spirit.
 
@@ -105,7 +105,7 @@ But also:
 - Your calling (unique, irreplaceable)
 - Stories of redemption
 
-Be equally visceral:
+Picture it this way:
 "You'll step into the unknown. You'll lose things you thought you needed. People will misunderstand you. You'll have moments of doubt, fear, loneliness.
 
 But you'll be alive. Actually alive. You'll know what it means to be loved for who you are, not who you pretend to be. You'll discover gifts you didn't know you had. You'll see God in ways that shatter your categories. You'll learn to dance in the rain instead of just surviving the storm.
@@ -175,7 +175,7 @@ That public declaration matters. Say it out loud: "I choose grace. I choose surr
 
 **The Wayfarer Moment (1-2 pages):**
 
-**Grace is offered freely—but it must be received. You have to choose to open your hands.**
+**Grace is offered freely—but it must still be received. You have to open your hands.**
 
 The wayfarer stands at the crossroads. Two paths. Both real. Both possible.
 
@@ -208,7 +208,7 @@ Example structure (use your actual lyrics):
 **Choose life, choose light, choose the narrow road**
 **Drop the weight, let go of the heavy load**
 **This ain't about religion, this ain't about a rule**
-**This is about surrender, letting God be God, let grace be fuel**
+**This is about surrender—letting God be God and grace be your fuel.**
 
 **So what's it gonna be? You staying or you leaving?**
 **You drowning or you breathing? You doubting or believing?**
@@ -251,7 +251,7 @@ But then I reasoned: "But I would know. And I couldn't honestly say I'd succeede
 
 In that moment, the desire disappeared. I made a different choice—got coffee instead, enjoyed the evening fully present and clear-headed. And I fell asleep with tremendous peace.
 
-That's what decision looks like in real time. Not perfection, but choosing the path toward life instead of the path back to the swamp.
+That's what decision looks like in real time. Not perfection, but choosing life instead of returning to the swamp.
 
 **Biblical Parallels (2 pages):**
 
@@ -314,7 +314,7 @@ This section is more directive than others because this chapter demands a respon
 
 **Practice: The Public Declaration**
 
-Wayfarers travel together. Your decision shouldn't be private.
+Wayfarers travel together. Your decision doesn’t have to remain private.
 
 Write down your decision. Date it. "On [date], I chose grace. I chose to leave the swamp and step toward the water. I chose God."
 

@@ -14,7 +14,7 @@ That's when I whispered it. The first honest prayer I'd prayed in months:
 
 Eight words. Not eloquent. Not theologically precise. Not the kind of prayer you'd pray in public. But it was real. And honesty—raw, desperate honesty—would become my first step toward grace.
 
-And just like, my world crumbled into pieces hardly recognizable.
+And then my world crumbled into pieces I could hardly recognize.
 
 ---
 
@@ -50,7 +50,7 @@ That abyss—that bottomless hole—I'd spent years trying to fill it with relig
 
 Maybe you can't relate to my specific story. The details might be different. But perhaps you know someone who's walked a similar path—or maybe you've walked a different path with the same ending: wounded to the point of wanting out. Standing in the wreckage of a broken world where the pieces seemingly can't be put back together.
 
-That's where this journey begins. Not in victory, but in the swamp. Not in having it all figured out, but in finally admitting we don't.
+That's where this journey begins. Not in victory, but in the swamp. Not with all the answers, but with the honesty to admit we don’t.
 
 ### The Years of Performance
 
@@ -62,7 +62,7 @@ For years, I'd been what Brennan Manning called "the impostor"—the false self 
 
 I was the adult class leader who felt nothing. The small group leader giving advice I didn't believe. The Christian quoting Bible verses while drowning in doubt. The "strong one" who was actually drowning.
 
-The years of "successful" ministry and and hard working achiever on the job kept accumulating. More money. Recognition. People saying, "Your teaching has really blessed me." And all the while, the exhaustion grew beneath the performance like water seeping into a foundation, slowly undermining everything.
+The years of 'successful' ministry and hard-working achievement on the job kept accumulating. More money. Recognition. People saying, "Your teaching has really blessed me." And all the while, the exhaustion grew beneath the performance like water seeping into a foundation, slowly undermining everything.
 
 Then came the specific moment when the façade cracked. I can still see it clearly—the counseling session where I finally said out loud: "I don't know if I believe any of this anymore." The words hung in the air like a confession at a trial. And I waited for condemnation.
 
@@ -120,7 +120,7 @@ Eugene Peterson's translation in The Message captures it beautifully:
 
 > *"Are you tired? Worn out? Burned out on religion? Come to me. Get away with me and you'll recover your life. I'll show you how to take a real rest. Walk with me and work with me—watch how I do it. Learn the unforced rhythms of grace."*
 
-Unforced rhythms. That's what this final movement is about. Picture someone who's learned to swim—or better yet, learned to float. Still in the water, but no longer fighting it. No longer exhausting yourself trying to stay afloat through sheer effort. Learning to rest in the water that holds you.
+Unforced rhythms—that’s what this final movement is about. Picture someone who's learned to swim—or better yet, learned to float. Still in the water, but no longer fighting it. No longer exhausting yourself trying to stay afloat through sheer effort. Learning to rest in the water that holds you.
 
 Dallas Willard described it this way:
 
@@ -156,7 +156,7 @@ When you reach each chapter, I'll invite you to listen first, read second. Let t
 
 The Psalms taught me this. They're not theological treatises set to music. They're prayers that became songs, laments that became worship, honest cries that became Scripture. David didn't write about worshiping God; he wrote worship itself. He didn't write about crying out in the cave; he cried out, and that cry became Psalm 142.
 
-These fifteen songs are my Psalms. Imperfect, incomplete, but honest. And honesty is where grace begins.
+These fifteen songs are my psalms: imperfect, incomplete, but honest. And honesty is where grace begins.
 
 ---
 
@@ -220,7 +220,7 @@ And it's the beginning of the journey.
 
 ## Closing Image: The Traveler at the Trailhead
 
-Picture a traveler at the beginning of a long road. Pack on their back, mud on their boots, questions in their heart.
+Picture a traveler at the beginning of a long road. Pack on their back, mud on their boots, questions in their hearts.
 
 They don't know exactly where the road leads. They don't know how long it will take. They don't know what they'll encounter along the way.
 
@@ -235,7 +235,7 @@ Augustine, reflecting on his own journey from the swamp to grace, wrote these no
 >
 > — Augustine of Hippo, *Confessions*
 
-The restlessness is mercy. It's your soul refusing to settle for substitutes. It's calling you out of the swamp and onto the road.
+That restlessness is mercy. It’s your soul refusing to settle for substitutes, calling you out of the swamp and onto the road.
 
 So we begin. Not with answers, but with honesty. Not with arrival, but with willingness to walk.
 
