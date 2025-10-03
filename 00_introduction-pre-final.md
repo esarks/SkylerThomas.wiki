@@ -20,7 +20,7 @@ And then my world crumbled into pieces I could hardly recognize.
 
 ## The Crisis and the Promise
 
-**The Crisis:** Performance-based faith had led me to burnout, disillusionment, and despair. I'd spent years trying to earn what could only be received as gift. And I was empty.
+**The Crisis:** It was more than burnout. It was a moral breakdown—an unraveling of the life I’d tried to hold together. My performance-based faith collapsed, and I crossed boundaries those closest to me could not accept. As a leader, husband, and father, I lost the trust that defined my identity. What remained was shame, emptiness, and the desperate hope that grace could still reach me.
 
 **The Promise:** Grace meets us exactly where we are. Not where we should be. Not where we pretend to be. Exactly where we are—mud and all.
 
@@ -36,7 +36,7 @@ I was trying so hard to prepare meaningful lessons and lead well in ministry. Po
 
 Then the facade crumbled. What I'd been hiding—what I'd managed to keep in the shadows while maintaining the appearance of having it all together—could no longer stay hidden. And the institution I'd trusted, the community I'd served so faithfully, didn't know how to handle brokenness. There were no resources for restoration, only consequences. Instead of healing, I heard condemnation. Instead of grace, I felt rejection.
 
-It felt like friendly fire—wounded by the very people who were supposed to help carry burdens. As the Apostle Paul warned the Galatian church: *"If you bite and devour each other, watch out or you will be destroyed by each other"* (Galatians 5:15). I'd become a casualty of that warning.
+It felt like friendly fire—wounded by the very people who were supposed to help carry my burdens. As Paul wrote, “Carry each other’s burdens, and in this way you will fulfill the law of Christ” (Galatians 6:2). Instead of being carried, I was crushed.
 
 So I walked away. Into the swamp of shame, isolation, and despair. Into a place where the questions were bigger than the answers and the pain was more real than the platitudes.
 
@@ -46,7 +46,7 @@ Henri Nouwen, the brilliant theologian and writer who himself walked through sea
 >
 > — Henri Nouwen, *The Inner Voice of Love*
 
-That abyss—that bottomless hole—I'd spent years trying to fill it with religious performance, ministry busyness, maintaining the image. But in the swamp, I was too tired to run. I had to look at it. I had to face what I'd been avoiding.
+That abyss—that bottomless hole—I'd spent years trying to fill it with religious performance, ministry busyness, maintaining the image, and working more hours to accomplish tasks in order to make me feel better about myself. But in the swamp, I was too tired to run. And I no longer resisted moral temptation. But now I had to look at it. I had to face what I'd been avoiding.
 
 Maybe you can't relate to my specific story. The details might be different. But perhaps you know someone who's walked a similar path—or maybe you've walked a different path with the same ending: wounded to the point of wanting out. Standing in the wreckage of a broken world where the pieces seemingly can't be put back together.
 
@@ -62,7 +62,7 @@ For years, I'd been what Brennan Manning called "the impostor"—the false self 
 
 I was the adult class leader who felt nothing. The small group leader giving advice I didn't believe. The Christian quoting Bible verses while drowning in doubt. The "strong one" who was actually drowning.
 
-The years of 'successful' ministry and hard-working achievement on the job kept accumulating. More money. Recognition. People saying, "Your teaching has really blessed me." And all the while, the exhaustion grew beneath the performance like water seeping into a foundation, slowly undermining everything.
+The years of 'successful' ministry and hard-working achievement on the job kept accumulating. More money. Recognition. People saying, "Your teaching has really blessed me." Being looked at as a technical guru of sorts at work. And all the while, the exhaustion grew beneath the performance like water seeping into a foundation, slowly undermining everything.
 
 Then came the specific moment when the façade cracked. I can still see it clearly—the counseling session where I finally said out loud: "I don't know if I believe any of this anymore." The words hung in the air like a confession at a trial. And I waited for condemnation.
 
