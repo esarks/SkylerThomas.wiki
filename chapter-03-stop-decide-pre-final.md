@@ -195,37 +195,65 @@ Tell your decision story. The specific moment when you stopped deliberating and 
 
 Nothing external changed that night. But everything internal shifted. I'd made a decision. And wayfarers know: Once you choose the path, you start walking."
 
-**The Rap Section (2-3 pages):**
+**Song Integration:**
 
-This is where you include the actual spoken-word/rap verses from the original song. Format it differently—indented, maybe bold, rhythm visible on the page.
+### The Story Behind "STOP!!! And Make a Decision"
 
-Example structure (use your actual lyrics):
+I wrote the original devotional and poetry for this piece in March 2019, during one of the noisiest seasons of my life. Not loud noise—internal noise. The chaos of competing voices in my head, all screaming different directions: shame, doubt, fear, expectation, failure.
 
-**[BEAT DROPS]**
+Life felt like standing at a busy intersection with no traffic lights. Every voice demanded I go their direction. "Do this." "Be that." "Fix this." "You're failing." "You're not enough." The skeletons I couldn't slay, the voices I couldn't silence, the choices I couldn't sort.
 
-**STOP! Right now, no more delay**
-**Can't keep living in the swamp another day**
-**You been sinking, thinking, waiting for a sign**
-**But the sign is this moment, this decision, this line**
+I remember sitting down, completely overwhelmed, trying to pray but unable to form coherent words. My mind was a battlefield. And in that chaos, I heard one voice cut through all the others—not audible, but clear:
 
-**Grace is calling, can you hear the sound?**
-**Or you gonna keep your feet stuck in the ground?**
-**I know it's scary, I know it's hard**
-**But staying in the swamp will leave you scarred**
+"STOP!! And make a decision."
 
-**Choose life, choose light, choose the narrow road**
-**Drop the weight, let go of the heavy load**
-**This ain't about religion, this ain't about a rule**
-**This is about surrender—letting God be God and grace be your fuel.**
+Not "figure it all out." Not "get your life together." Just: Stop. And choose.
 
-**So what's it gonna be? You staying or you leaving?**
-**You drowning or you breathing? You doubting or believing?**
-**STOP!!! Make a decision, make it now, make it real**
-**Step toward the water, learn how grace can heal**
+Stop listening to every voice. Stop trying to please everyone. Stop performing. Stop running. Just stop—and choose.
 
-After the rap section, pause. Let it sit. Then write a paragraph:
+That moment became this piece. First the devotional, capturing the chaos and the breakthrough. Then the poetry, giving voice to the internal war. And later, in 2024, it became a rap—because the urgency, the rhythm, the pounding beat matched the intensity of that moment.
 
-"The rhythm matters. The urgency matters. This isn't a calm, contemplative moment. This is a crisis point. The beat is your heartbeat, pounding, insisting: Choose. Now."
+The decision wasn't about having all the answers. It was about turning. One step. Away from the chaos. Toward the Voice that said, "Come to Me, and I will give you rest."
+
+The piece ends with grace. Not because I figured it all out, but because I finally stopped trying to. I turned toward the One whose voice was sane when mine wasn't.
+
+### Song: "STOP!!! And Make a Decision"
+
+**[Note: Full rap lyrics available in the original blog post "STOP!!! And Make a Decision (Devotional & Rap)" - March 31, 2019]**
+
+**[PLACEHOLDER FOR FULL RAP LYRICS]**
+
+The rhythm matters. The urgency matters. This isn't a calm, contemplative moment. This is a crisis point. The beat is your heartbeat, pounding, insisting: Choose. Now.
+
+---
+
+### Original Writing from the Blog
+
+The devotional that preceded the rap captured the heart of this chapter:
+
+*Have you ever felt like life is too noisy, like the decisions and voices around you are pulling you in every direction? It's easy to get tangled in doubts and pressures, thinking, "What's the right move? Who should I be?" Our hearts feel restless, pulled by the need to make the right choices and prove ourselves.*
+
+*But God's Word gives us a powerful reminder in Ephesians: our salvation isn't about what we've done; it's about what He has done for us.*
+
+*We are saved by grace. This grace isn't a prize we win for being good enough, smart enough, or strong enough. It's God's pure gift, a gift that clears the noise and helps us find true peace. When we feel lost, God reminds us that we are His masterpiece. We are loved, renewed, and given purpose—not because we are perfect, but because He is.*
+
+*Sometimes, we need to pause, breathe, and simply stop—stop trying to sort everything out on our own. In that quiet place, we can hear God's voice telling us that our identity isn't found in the opinions of others or in our past mistakes. We are created anew in Christ, made to do good things that reflect His love and grace.*
+
+The original poetry that became the foundation for the rap began with this raw admission:
+
+*I can't fake it / I can't shake it / I can't make them… go away / The voices in my head screaming / Skeletons I can't slay*
+
+And built to this climax:
+
+*And then your voice… the only sane voice… says to me… "STOP!! And make a decision."*
+
+The piece concludes with this declaration:
+
+*There is Hell on Earth…and it's called separation from You. There is Heaven on Earth…and it's called Your Grace.*
+
+*(From "STOP!!! And Make a Decision (Devotional & Rap)" - March 31, 2019)*
+
+---
 
 **Decision Framework (1-2 pages):**
 

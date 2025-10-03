@@ -210,21 +210,65 @@ When God started dismantling that version of me—taking away the platforms, the
 
 But slowly, painfully, I started to see: God wasn't destroying me. He was liberating me. The old me was a prison. And He loved me too much to leave me there."
 
-**Song Integration (2-3 pages):**
+**Song Integration:**
 
-**Full lyrics to "Dying Changes Everything"**
+### The Story Behind "Dying Changes Everything"
 
-Tell the story of writing it. Maybe:
+I wrote the original piece on February 2, 2015, during a season when the concept of death—spiritual death, the death of self—was becoming viscerally real to me. This wasn't theoretical theology. This was my life.
 
-"I wrote this song in the tomb. Between the death and the resurrection. On a Saturday.
+The narrative took the form of a near-death experience, but it was really describing something deeper: the moment when you realize that the old version of you—the one built on control, performance, self-sufficiency—has to die. Not "almost die." Actually die.
 
-Everything I'd built my life on had crumbled. My marriage was hanging by a thread. My ministry had imploded. My faith was in question. I didn't know who I was anymore.
+The medical imagery was intentional. "THUMP thump...THUMP thump...thump... thump...thum." The heartbeat slowing. The desperate gasp for air. The defibrillator trying to shock life back. Because that's what it felt like. I was dying to the life I'd known, and I wasn't sure what would remain.
 
-I sat with my guitar, and this song poured out. Not a triumphant resurrection song. A Saturday song. A tomb song. A 'I'm dying and I don't know if I'll ever live again' song.
+The spiritual imagery was unavoidable. The veil splitting. The orbs of light. The beings that "aren't flesh and blood." The tunnel. Chronos (chronological time) stopping, and Kairos (God's appointed time) beginning. These weren't hallucinations—they were the only language I had for what was happening in my soul.
 
-But here's what I didn't know then: Writing that song WAS the resurrection beginning. Admitting the death. Naming the loss. Trusting that somehow, in ways I couldn't see, God was making all things new.
+Some things cannot be unseen, unheard, unfelt. And I would never be the same.
 
-Dying does change everything. Because it's the only way to truly live."
+The piece ends with the line that became its title: "Almost dying changes nothing. Dying changes everything."
+
+Almost dying gives you a scare. A wake-up call. But you can walk away from it unchanged. You can go back to the old life, just more careful, more cautious.
+
+But truly dying? That changes everything. Because when you die—really die to self, to control, to the old way—there's no going back. Resurrection looks different than the life you had before.
+
+I wrote this piece in the tomb. Between the death and whatever came next. I didn't know if resurrection was coming. I just knew I'd died. And that somehow, that death was necessary.
+
+Later, in 2025, I turned it into a song. Because the words needed rhythm, needed breath, needed life. The poetry became music. The death became the foundation for resurrection.
+
+Galatians 2:20 became real: "I have been crucified with Christ and I no longer live, but Christ lives in me."
+
+Dying does change everything. Because it's the only way to truly live.
+
+### Song: "Dying Changes Everything"
+
+**[Note: Full song lyrics and original poetry available in the blog post "Dying Changes Everything" - February 2, 2015]**
+
+**[PLACEHOLDER FOR FULL SONG LYRICS]**
+
+---
+
+### Original Writing from the Blog
+
+The devotional that accompanied the original piece captured the paradox of dying to live:
+
+*Life has a way of dragging us into the swamp—the places where our failures, fears, and sin feel like quicksand, pulling us deeper until hope feels out of reach. In those moments, it can feel like we're gasping for air, drowning under the weight of our own brokenness.*
+
+*But God's Word reminds us that the answer isn't to claw harder at the mud. The answer is surrender. Paul says that the old self must die so Christ can live in us. That's the paradox of the gospel: almost dying changes nothing, but truly dying—dying to ourselves, our pride, our control—changes everything.*
+
+*When we release the life we thought we could build on our own, Jesus breathes His Spirit into us. Suddenly, what looked like the end becomes the beginning. Death to the flesh makes way for new life in the Spirit. What once was a swamp of despair becomes holy ground where God's grace raises us up.*
+
+*This is not just a one-time experience; it's a daily choice. Every day we lay down our old ways—our self-reliance, our selfish desires—and step into resurrection life. And every day, Christ proves faithful, filling our lungs with hope, peace, and power we could never muster on our own.*
+
+The original piece included vivid imagery of a near-death experience—the heartbeat slowing (THUMP thump...THUMP thump...thump), the veil splitting, the tunnel of light, the moment of being thrust back to life with "CLEAR!" from the defibrillator. But it was always about more than physical death. It was about the spiritual death that Paul describes in Galatians 2:20.
+
+The piece concludes with this powerful truth:
+
+*Some things cannot be unseen...unheard...unfelt. And I will never be the same...because...*
+
+*Almost dying changes nothing. Dying changes everything.*
+
+*(From "Dying Changes Everything" - February 2, 2015)*
+
+---
 
 **Length:** 16-18 pages
 
