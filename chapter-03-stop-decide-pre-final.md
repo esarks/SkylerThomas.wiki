@@ -53,7 +53,7 @@ Once I did see it, I didn't make an immediate decision. That took a while. But e
 
 The road stops here.
 
-I remember it as if it were yesterday. No—as if it were today, happening right at this very moment. I never want to forget this moment. The moment my eyes were opened and I saw it. The moment my ears were pierced and I heard it. The moment I turned my face to the sun and felt it—the gentle breeze of God's Spirit.
+Like the Velveteen Rabbit, change doesn't happen all at once. It's not like we make a decision and from that moment on everything in our life changes. Well it does, but that might be an oversimplification. It took many rounds. I fought some...reality fought back. But there were some what I would call watershed moments. Some of these I'll describe in future chapters.
 
 The road ends here.
 My choice is simple:
