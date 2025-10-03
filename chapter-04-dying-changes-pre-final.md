@@ -7,7 +7,7 @@ It's true. You can come close to the edge, peek over, and walk back unchanged. Y
 
 Dying does.
 
-And I'm not talking about biological death (though we'll get there). I'm talking about the spiritual deaths we all must undergo if we're going to truly live.
+I'm not talking about biological death. I'm talking about the spiritual deaths we all must undergo if we're going to truly live.
 
 There's a moment in every spiritual journey when you realize: something has to die.
 
@@ -24,8 +24,6 @@ Death feels like defeat—like failure, like the end.
 But what if death is actually the beginning?
 
 "I died twice—once to my old self, once to my illusions about God. Both deaths were grace."
-
-This chapter is about death as transformation. Not just biological death (though we'll talk about eternal perspective), but the spiritual deaths we all must undergo if we're going to truly live.
 
 Paul said it: "I have been crucified with Christ and I no longer live, but Christ lives in me" (Galatians 2:20).
 
@@ -75,13 +73,10 @@ The false self says:
 
 The death of the false self is terrifying because it feels like losing yourself. But actually, you're losing the prison you've been living in.
 
-Create a chart:
-
 | **The False Self** | **The True Self** |
 |--------------------|-------------------|
 | Performs for approval | Rests in acceptance |
 | Fears exposure | Practices honesty |
-| Needs to be right | Can admit wrong |
 | Hides weakness | Confesses need |
 | Image-management | Authenticity |
 | Exhausting | Life-giving |
@@ -121,11 +116,7 @@ You can't be raised unless you've died. You can't experience resurrection unless
 
 Jesus spent Saturday in the grave. Between the death on Friday and the resurrection on Sunday, there was a tomb. Dark. Silent. Seemingly final.
 
-Most of us live on Saturday. We've experienced death—of dreams, relationships, certainties, selves—and we're waiting in the tomb. We know about Easter Sunday theologically, but we're living in Saturday emotionally.
-
-This section affirms: The tomb is part of the journey. Saturday is necessary. You can't skip from Friday to Sunday.
-
-But Saturday doesn't last forever. Resurrection is coming.
+Most of us live on Saturday. We've experienced death—of dreams, relationships, certainties, selves—and we're waiting in the tomb. We know about Easter Sunday theologically, but we're living in Saturday emotionally. The tomb is part of the journey. You can't skip from Friday to Sunday. But Saturday doesn't last forever.
 
 ## Biblical Parallels
 

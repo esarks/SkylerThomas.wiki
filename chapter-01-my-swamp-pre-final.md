@@ -13,8 +13,6 @@ So you don't pray the right words. You whisper the only honest thing you can man
 
 "Help."
 
-And the ceiling fan keeps spinning.
-
 This is the swamp.
 
 This isn’t necessarily a single moment of crisis—crisis might almost be easier. This is the slow drowning. The accumulation of years of trying to hold it together. The weight of shame that settles like sediment until you can't remember what solid ground feels like.
@@ -33,17 +31,9 @@ The swamp is a place of disconnection. From God, from others, from ourselves. In
 
 As far as I can tell, connection is life. Without it, we die—if not physically, at least within. And yet, in the swamp, connection feels utterly elusive.
 
-Let's be honest about what the swamp actually is. Use all the senses:
+Let's be honest about what the swamp actually is:
 
-**Sight:** Dark water, murky and opaque. You can't see your feet. Can't see what's underneath. Can't see the way out. The light filtering through the canopy is weak, greenish, sickly.
-
-**Smell:** Rot. Stagnation. The smell of things dying slowly.
-
-**Sound:** The buzz of insects. The occasional splash that makes you jump. Mostly, though, silence. Heavy, oppressive silence.
-
-**Touch:** The muck. It clings to you. Pulls at you. Everything feels heavy—your clothes, your limbs, your thoughts.
-
-**Taste:** You can taste the swamp in the back of your throat. Bitter. Like swallowing failure.
+Dark water, murky and opaque. You can't see the way out. The muck clings to you, pulls at you. Everything feels heavy—your clothes, your limbs, your thoughts. And you can taste it in the back of your throat. Bitter. Like swallowing failure.
 
 This isn’t only depression (though it might include that). It isn’t only spiritual dryness (though that’s part of it). This is the accumulated weight of:
 - Years of performing instead of being
@@ -64,28 +54,13 @@ Henri Nouwen, writing from his own season of darkness, named what the swamp-dwel
 
 Nouwen wasn't writing theory when he penned those words. He was writing survival instructions to himself. *The Inner Voice of Love* was never meant to be published—it was his private journal, his way of talking himself through the darkest season of his life. When he talks about "the deep hole in your being, like an abyss," he's naming what swamp-dwellers know but can't articulate: the bottomless ache that no amount of activity, achievement, or religious performance can fill.
 
-The Bible gives voice to this experience in Psalm 88, the only psalm that begins and ends in darkness, never resolving into hope:
+The Bible gives voice to this experience in Psalm 88, the only psalm that begins and ends in darkness:
 
-> "LORD, you are the God who saves me; day and night I cry out to you.
-> May my prayer come before you; turn your ear to my cry.
->
-> I am overwhelmed with troubles and my life draws near to death.
-> I am counted among those who go down to the pit; I am like one without strength.
-> I am set apart with the dead, like the slain who lie in the grave,
-> whom you remember no more, who are cut off from your care.
->
-> You have put me in the lowest pit, in the darkest depths.
-> Your wrath lies heavily on me; you have overwhelmed me with all your waves...
->
-> Why, LORD, do you reject me and hide your face from me?...
->
-> The darkness is my closest friend."
->
-> — Psalm 88:1-7, 14, 18
+> "I am overwhelmed with troubles and my life draws near to death... You have put me in the lowest pit, in the darkest depths... Why, LORD, do you reject me and hide your face from me?... The darkness is my closest friend." (Psalm 88:3, 6, 14, 18)
 
-Nouwen names the internal abyss. The psalmist gives biblical language for it: "the lowest pit, the darkest depths." Both validate that the swamp is real, not imagined. Both refuse to minimize the pain.
+Nouwen names the internal abyss. The psalmist gives biblical language for it: "the lowest pit, the darkest depths." Both validate that the swamp is real, not imagined.
 
-And crucially, Psalm 88 never resolves—it ends with "darkness is my closest friend." No "but God showed up." No happy resolution. Just brutal honesty that God included in His Word. Why? Because sometimes lament without resolution IS the prayer. Sometimes the most faithful thing you can do is tell the truth about the pit you're in.
+And crucially, Psalm 88 never resolves—it ends with "darkness is my closest friend." No happy resolution. Just brutal honesty that God included in His Word. Sometimes lament without resolution IS the prayer.
 
 You’re not imagining the abyss—it’s real. Nouwen says: yes, look at it. The psalmist says you can cry out from it—even if all you can say is "darkness is my closest friend." That honesty is a prayer God receives. Because beneath the abyss, as Nouwen promises, is the firm base—God's love that's been there from the beginning.
 
@@ -97,15 +72,9 @@ The swamp demands honesty because you're too tired to lie anymore.
 
 ### The Impostor Dies in the Swamp
 
-Brennan Manning gave a name to what was happening:
+Brennan Manning gave a name to what was happening: the impostor. The false self shaped by others' expectations rather than authentic inner promptings.
 
-> "The impostor is the false self. It is the compliant self, shaped by others' expectations rather than authentic inner promptings. The impostor is a liar, a phony, a hypocrite. It is the self presented to the world to gain approval, to win esteem, to be admired. But it's not who you really are.
->
-> Living as an impostor means living a lie. It means presenting an image instead of the reality. It means exhausting yourself trying to maintain a persona. And here's the brutal truth: the impostor thrives in religious settings. Churches love impostors. They reward the compliant, the performing, the image-maintaining. So we keep pretending. Until we can't anymore.
->
-> The impostor whispers: 'If they knew the real you—the doubting, struggling, messy you—they'd reject you.' So you hide. You perform. You maintain the image. And you die inside while looking alive outside."
->
-> — Brennan Manning, adapted from *Abba's Child*
+Manning writes that the impostor thrives in religious settings—churches reward the compliant, the performing, the image-maintaining. The impostor whispers: "If they knew the real you—the doubting, struggling, messy you—they'd reject you." So you hide. You perform. You maintain the image. And you die inside while looking alive outside.
 
 The impostor. That's who I'd been. Not intentionally deceitful, but shaped by expectations, driven by the need for approval, terrified of being truly known. I was the adult class leader who felt nothing. The small group leader giving advice I didn't believe. The Christian quoting Bible verses while drowning in doubt. The "strong one" who was actually drowning.
 
@@ -142,7 +111,7 @@ The exhaustion that comes from performance-based faith is soul-crushing. It's un
 
 ### Why We Stay in the Swamp
 
-This is crucial—don't rush past it. People stay stuck for reasons. I stayed stuck for reasons.
+I stayed stuck for reasons—deep ones I barely admitted to myself.
 
 ### Fear: What if God Doesn't Come?
 

@@ -13,11 +13,9 @@ This chapter breaks format. It's urgent. Confrontational. Written partially in r
 
 You're at a crossroads. And you have to choose.
 
-Not later. Not when you feel more ready. Not when you think you’ve figured it all out.
+Not later. Not when you feel more ready. Not when you think you've figured it all out.
 
 Now.
-
-## The Crisis Point
 
 You've read two chapters now. You've sat in the swamp (Chapter 1). You've turned to the deep resource of prayer (Chapter 2).
 
@@ -31,8 +29,6 @@ And now you're at the moment Joshua described to Israel:
 
 Choose. This day. Whom you will serve.
 
-## The Urgency
-
 Why now? Why can't you take your time, think it through, weigh all the options?
 
 Because every day you don't choose grace, you're choosing something else:
@@ -41,11 +37,11 @@ Because every day you don't choose grace, you're choosing something else:
 - Choosing performance (soul-crushing work)
 - Choosing to stay stuck (slow death)
 
-"Not deciding feels like neutrality, but it isn’t. It’s still a decision—for the status quo. It's a decision to keep drowning.
+Not deciding feels like neutrality, but it isn't. It's still a decision—for the status quo. It's a decision to keep drowning.
 
-I had my crisis. My moment when it became clear to everyone I was in my swamp. It didn't come to me in the timing I chose. It was forced dramatically upon me as the secrets of my life had become known to my entire world around me. But that also didn't mean at that time I made a decision to leave my swamp. It only meant I had to stew in it for a time as I worked through my next steps.
+My secrets were exposed. Everyone knew. But even then, I didn't decide. Not yet.
 
-Once I did see it, I didn't make an immediate decision. That took a while. But eventually there came a time when those I loved most handed me the ultimatum. Sure, I could remain in my swamp. But if that's the decision I chose, they weren't going to stick around to watch me die.
+I stewed in it for a time, working through my next steps. But eventually those I loved most handed me the ultimatum: I could remain in my swamp. But if that's what I chose, they weren't going to stick around to watch me die.
 
 ---
 
@@ -115,9 +111,7 @@ Rohr says transformation happens through subtraction, not addition. You don't ne
 
 The decision this chapter demands isn't "work harder." It's "release your grip." Stop clinging to the swamp. Stop protecting yourself. Stop maintaining the false self. Let go—and discover that what you've been afraid of losing was never yours to keep.
 
----
-
-## The Two Paths
+**5. The Two Paths**
 
 The road stops here.
 
@@ -136,57 +130,43 @@ Or continue and take the path that leads to the water.
 
 But you can't stay here. You have to choose.
 
-This section lays out the choice with brutal honesty. No sugarcoating. No false promises. Just truth.
-
-### Path 1: Staying in the Swamp
+**Path 1: Staying in the Swamp**
 
 What you get if you choose to stay stuck:
 - Familiarity (you know this pain)
 - Control (the illusion of it, anyway)
-- Performance (you're good at this)
 - Approval (from the right people)
-- Safety (emotional distance, protected heart)
 
 What you lose if you choose to stay stuck:
 - Freedom
-- Life
-- Joy
 - Authenticity
 - Intimacy with God
 - Your true self
-- Your calling
 - Years—maybe decades—of slowly dying while looking alive
 
-Be visceral here. Paint the picture:
 "You'll keep showing up. Keep performing. Keep going through the motions. And one day you'll be 60, looking back at a life of perfect attendance and perfect performance, and you'll realize: you never actually lived. You played the part. You followed the script. You died a thousand small deaths and called it faithfulness."
 
-### Path 2: Stepping Toward the Water
+**Path 2: Stepping Toward the Water**
 
 What you get if you choose grace:
 - Uncertainty (you don't know where this leads)
 - Vulnerability (no more hiding)
-- Risk (people might reject you)
-- Loss (of image, control, maybe relationships)
 - The long, hard work of transformation
 
 But also:
 - Freedom
 - Life—real, actual, abundant life
-- Joy (not happiness—joy)
-- Authenticity (the relief of being yourself)
 - Intimacy with God (worth everything)
 - Your true self (discovered, healed, loved)
-- Your calling (unique, irreplaceable)
 - Stories of redemption
 
-Picture it this way:
 "You'll step into the unknown. You'll lose things you thought you needed. People will misunderstand you. You'll have moments of doubt, fear, loneliness.
 
 But you'll be alive. Actually alive. You'll know what it means to be loved for who you are, not who you pretend to be. You'll discover gifts you didn't know you had. You'll see God in ways that shatter your categories. You'll learn to dance in the rain instead of just surviving the storm.
 
 You'll become who you were always meant to be."
 
-## Why Neutrality is a Myth
+**6. Why Neutrality is a Myth**
 
 Jesus said, "Whoever is not with me is against me" (Matthew 12:30). Harsh? Maybe. But true.
 
@@ -196,7 +176,9 @@ God doesn't want your indecision. Your hedging. Your "let me think about it." He
 
 Not because He's demanding. Because He's desperate for you to live.
 
-## The Cost of Saying Yes to God
+## Biblical Parallels
+
+**The Cost of Saying Yes to God**
 
 Don't lie to readers. Saying yes to God is costly:
 - It might cost you relationships
@@ -217,7 +199,7 @@ Saying yes to Jesus cost Jesus's first followers their lives—literally. Most o
 
 We're not promised ease. We're promised presence. "I am with you always" (Matthew 28:20).
 
-## The Bigger Cost of Saying No
+**The Bigger Cost of Saying No**
 
 But here's the deeper truth: Saying no costs more.
 
@@ -230,6 +212,54 @@ The person who clings to control loses control. The person who protects their he
 You can spend your whole life in the swamp, protecting yourself from risk, and die never having lived.
 
 Or you can risk everything and discover what life actually is.
+
+**The Israelites at the Red Sea (Exodus 14)**
+
+Egypt's army behind them. Red Sea in front of them. Mountains on either side. They're trapped.
+
+And Moses says, "Do not be afraid. Stand firm and you will see the deliverance the LORD will bring you today" (Exodus 14:13).
+
+Then God says to Moses, "Why are you crying out to me? Tell the Israelites to move on" (Exodus 14:15).
+
+Stop crying. Stop deliberating. Move.
+
+Then the famous command: "Raise your staff and stretch out your hand over the sea to divide the water" (Exodus 14:16).
+
+Moses had to raise his staff before the sea split. He had to move in obedience before he saw the miracle.
+
+That's the decision: Move. Before you see how it's going to work out. Move.
+
+**Peter Stepping Out of the Boat (Matthew 14:28-29)**
+
+Storm. Waves. Disciples terrified. Jesus walking on the water (because of course He is).
+
+Peter says, "Lord, if it's you, tell me to come to you on the water."
+
+Jesus says one word: "Come."
+
+And Peter had to decide: Stay in the boat (safe, familiar, sinking) or step onto the water (terrifying, impossible, alive).
+
+He stepped. And he walked on water. Until he looked at the waves instead of Jesus, but that's another chapter.
+
+The point: He had to step before he knew it would hold him.
+
+**The Lame Man at Bethesda (John 5:1-9)**
+
+38 years this man had been paralyzed. Lying by the pool of Bethesda, waiting for healing.
+
+Jesus asks him the strangest question: "Do you want to get well?"
+
+Seems obvious. But Jesus knows: Sometimes we get comfortable with our paralysis. Sometimes we'd rather stay sick than face the risk of healing.
+
+The man makes excuses: "I have no one to help me into the pool."
+
+Jesus doesn't argue. He just commands: "Get up! Pick up your mat and walk."
+
+And the man had to decide: Believe this is possible and try to stand, or stay paralyzed.
+
+He chose. He stood. He walked.
+
+What about you?
 
 ## Theological Anchor
 
@@ -291,6 +321,8 @@ Example structure (use your actual lyrics):
 **STOP!!! Make a decision, make it now, make it real**
 **Step toward the water, learn how grace can heal**
 
+### The Story Behind the Song
+
 After the rap section, pause. Let it sit. Then write a paragraph:
 
 "The rhythm matters. The urgency matters. This isn't a calm, contemplative moment. This is a crisis point. The beat is your heartbeat, pounding, insisting: Choose. Now."
@@ -328,89 +360,6 @@ But then I reasoned: "But I would know. And I couldn't honestly say I'd succeede
 In that moment, the desire disappeared. I made a different choice—got coffee instead, enjoyed the evening fully present and clear-headed. And I fell asleep with tremendous peace.
 
 That's what decision looks like in real time. Not perfection, but choosing life instead of returning to the swamp.
-
-## Biblical Parallels
-
-**The Israelites at the Red Sea (Exodus 14):**
-
-Egypt's army behind them. Red Sea in front of them. Mountains on either side. They're trapped.
-
-And Moses says, "Do not be afraid. Stand firm and you will see the deliverance the LORD will bring you today" (Exodus 14:13).
-
-Then God says to Moses, "Why are you crying out to me? Tell the Israelites to move on" (Exodus 14:15).
-
-Stop crying. Stop deliberating. Move.
-
-Then the famous command: "Raise your staff and stretch out your hand over the sea to divide the water" (Exodus 14:16).
-
-Moses had to raise his staff before the sea split. He had to move in obedience before he saw the miracle.
-
-That's the decision: Move. Before you see how it's going to work out. Move.
-
-**Peter Stepping Out of the Boat (Matthew 14:28-29):**
-
-Storm. Waves. Disciples terrified. Jesus walking on the water (because of course He is).
-
-Peter says, "Lord, if it's you, tell me to come to you on the water."
-
-Jesus says one word: "Come."
-
-And Peter had to decide: Stay in the boat (safe, familiar, sinking) or step onto the water (terrifying, impossible, alive).
-
-He stepped. And he walked on water. Until he looked at the waves instead of Jesus, but that's another chapter.
-
-The point: He had to step before he knew it would hold him.
-
-**The Lame Man at Bethesda (John 5:1-9):**
-
-38 years this man had been paralyzed. Lying by the pool of Bethesda, waiting for healing.
-
-Jesus asks him the strangest question: "Do you want to get well?"
-
-Seems obvious. But Jesus knows: Sometimes we get comfortable with our paralysis. Sometimes we'd rather stay sick than face the risk of healing.
-
-The man makes excuses: "I have no one to help me into the pool."
-
-Jesus doesn't argue. He just commands: "Get up! Pick up your mat and walk."
-
-And the man had to decide: Believe this is possible and try to stand, or stay paralyzed.
-
-He chose. He stood. He walked.
-
-What about you?
-
-This section is more directive than others because this chapter demands a response:
-
-- What's your decision? Stop reading and answer: Are you choosing the swamp or the water?
-- If you're choosing grace, say it out loud. Right now. "I choose grace. I choose surrender. I choose God."
-- What's the first step? Not the whole journey—just the next right step.
-- Who needs to know about your decision? (Decisions made public are harder to back away from.)
-
-### Practice: The Public Declaration
-
-Wayfarers travel together. Your decision doesn’t have to remain private.
-
-Write down your decision. Date it. "On [date], I chose grace. I chose to leave the swamp and step toward the water. I chose God."
-
-Then tell someone. A friend. A pastor. A therapist. A trusted companion.
-
-Say out loud: "I've made a decision. I'm done staying stuck. I'm stepping toward grace."
-
-## Closing Image
-
-A foot raised. A breath held. The moment before the step.
-
-And then: movement.
-
-Toward the water.
-
-You've chosen. Now you walk.
-
-The swamp is behind you. The water's edge is ahead.
-
-Move.
-
----
 
 ## Reflections for the Road
 
@@ -454,8 +403,6 @@ Take as much time as you need. This isn't rushed. But it is urgent. There's a di
 
    Try it. Say it out loud. See what it feels like to declare it.
 
----
-
 ### Practice: The Public Declaration
 
 Find a piece of paper. Or open a note on your phone. Or use the back page of this book.
@@ -479,8 +426,6 @@ Say out loud: "I've made a decision. I'm choosing grace."
 The declaration matters. It makes it real. It gives it weight. It creates accountability.
 
 You've chosen. Now walk.
-
----
 
 ## Closing Image
 
@@ -515,4 +460,3 @@ And you—you're a wayfarer now.
 Move.
 
 ---
-

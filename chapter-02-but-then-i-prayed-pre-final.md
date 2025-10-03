@@ -3,7 +3,7 @@
 
 **Opening Scene (2-3 pages):**
 
-It's 3 AM and sleep has become a stranger. You lie there in the dark, eyes wide open, counting the ways your life is unraveling. The job interview you bombed. The relationship that's fracturing. The medical diagnosis that changed everything. The financial pressure that won't let up. The kid who's making choices that terrify you.
+It's 3 AM and sleep has become a stranger. You lie there in the dark, eyes wide open, counting the ways your life is unraveling. The relationship that's fracturing. The medical diagnosis that changed everything. The financial pressure that won't let up.
 
 Your mind races through solutions. If I just... If they would... If this changes... If, if, if.
 
@@ -33,11 +33,9 @@ In the swamp, you learn that prayer isn't about saying the right things. It's ab
 
 You learn to pray like:
 - **David in the cave**: "I cry aloud to the LORD... I pour out my complaint before him... no one cares for my life" (Psalm 142)
-- **Jonah in the fish**: "From deep in the realm of the dead I called for help" (Jonah 2:2)
-- **Job in the ashes**: "I despise my life; I will give free rein to my complaint" (Job 10:1)
 - **Jesus in the garden**: "My Father, if it is possible, may this cup be taken from me" (Matthew 26:39)
 
-Notice what all these prayers have in common? They're honest. Painfully, uncomfortably, refreshingly honest.
+Notice what these prayers have in common? They're honest. Painfully, uncomfortably, refreshingly honest.
 
 No Christian jargon. No performance. No pretending everything's fine when it's not. Just raw human beings crying out to God from the depths of their need.
 
