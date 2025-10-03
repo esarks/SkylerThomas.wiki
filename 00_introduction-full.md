@@ -6,13 +6,15 @@
 
 ---
 
-## Setting the Scene: The Parking Lot Confession
+## Setting the Scene: The Crash
 
 That's when I whispered it. The first honest prayer I'd prayed in months:
 
 *"God, I can't do this anymore."*
 
 Eight words. Not eloquent. Not theologically precise. Not the kind of prayer you'd pray in public. But it was real. And honesty—raw, desperate honesty—would become my first step toward grace.
+
+And just like, my world crumbled into pieces hardly recognizable.
 
 ---
 
@@ -60,7 +62,7 @@ For years, I'd been what Brennan Manning called "the impostor"—the false self 
 
 I was the adult class leader who felt nothing. The small group leader giving advice I didn't believe. The Christian quoting Bible verses while drowning in doubt. The "strong one" who was actually drowning.
 
-The years of "successful" ministry and music kept accumulating. Awards. Recognition. People saying, "Your ministry has really blessed me." And all the while, the exhaustion grew beneath the performance like water seeping into a foundation, slowly undermining everything.
+The years of "successful" ministry and and hard working achiever on the job kept accumulating. More money. Recognition. People saying, "Your teaching has really blessed me." And all the while, the exhaustion grew beneath the performance like water seeping into a foundation, slowly undermining everything.
 
 Then came the specific moment when the façade cracked. I can still see it clearly—the counseling session where I finally said out loud: "I don't know if I believe any of this anymore." The words hung in the air like a confession at a trial. And I waited for condemnation.
 
