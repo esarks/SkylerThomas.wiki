@@ -45,17 +45,9 @@ Because every day you don't choose grace, you're choosing something else:
 
 "Not deciding" feels like neutrality, but it's not. It's a decision for the status quo. It's a decision to keep drowning.
 
-Tell a personal story: The moment when you realized you couldn't wait any longer. Maybe:
+I had my crisis. My moment when it became clear to everyone I was in my swamp. It didn't come to me in the timing I chose. It was forced dramatically upon me as the secrets of my life had become known to my entire world around me. But that also didn't mean at that time I made a decision to leave my swamp. It only meant I had to stew in it for a time as I worked through my next steps.
 
-"I was sitting in my car in the church parking lot—again. I'd been having these 'car conversations with God' for months. Arguing. Questioning. Weeping. Raging. But never deciding.
-
-And this time, something in me snapped. Not in a breakdown way. In a breakthrough way. I literally yelled in my car: 'ENOUGH! I can't keep living like this!'
-
-And I heard—not audibly, but clearly—'Then don't. Choose.'
-
-'Choose what?'
-
-'Choose Me. Or choose the swamp. But you have to choose.'"
+Once I did see it, I didn't make an immediate decision. That took a while. But eventually there came a time when those I loved most handed me the ultimatum. Sure, I could remain in my swamp. But if that's the decision I chose, they weren't going to stick around to watch me die.
 
 **The Two Paths (3-4 pages):**
 
@@ -345,6 +337,110 @@ The swamp is behind you. The water's edge is ahead.
 Move.
 
 **Length:** 15-17 pages
+
+---
+
+## Reflections for the Road
+
+These aren't homework. They're invitations. Gentle questions to help you engage with your decision honestly.
+
+Take as much time as you need. This isn't rushed. But it is urgent. There's a difference.
+
+### Questions to Consider:
+
+1. **What's your decision? Right now, in this moment—are you choosing the swamp or the water?**
+
+   Don't overthink it. Don't wait for certainty. Don't wait to feel ready. Just answer: What are you choosing?
+
+   If you're still stuck between the two, that's okay. Name that honestly. But know this: neutrality is still a choice. And it's a choice for the swamp.
+
+2. **What's the first step? Not the whole journey—just the next right step.**
+
+   Maybe it's telling someone the truth. Maybe it's asking for help. Maybe it's letting go of something you've been clutching. Maybe it's saying "yes" out loud.
+
+   You don't need to see the whole path. You just need to take the first step. What is it?
+
+3. **Who needs to know about your decision?**
+
+   Decisions made public are harder to back away from. And wayfarers don't travel alone.
+
+   Who's one person you can tell: "I've made a decision. I'm choosing grace. I'm stepping toward the water"?
+
+   Don't skip this. The telling matters. It makes it real.
+
+4. **What are you afraid of losing if you choose grace?**
+
+   Be honest. Choosing grace costs something. Maybe relationships. Maybe reputation. Maybe control. Maybe comfort.
+
+   Name what you're afraid to lose. Write it down. Look at it. Then ask: Is this worth more than my life?
+
+5. **Read Joshua 24:14-15 slowly. Notice Joshua doesn't force their choice. He just makes his own public.**
+
+   "As for me and my household, we will serve the LORD."
+
+   Can you say that? Out loud? Right now? "As for me, I choose grace. I choose God. I choose the water."
+
+   Try it. Say it out loud. See what it feels like to declare it.
+
+---
+
+## Practice: The Public Declaration
+
+Find a piece of paper. Or open a note on your phone. Or use the back page of this book.
+
+Write this down:
+
+**On [today's date], I chose grace.**
+
+**I chose to leave the swamp and step toward the water.**
+
+**I chose God.**
+
+Then sign it. Date it. Keep it somewhere you can see it.
+
+When doubt comes (and it will), when fear comes (and it will), when you're tempted to go back to the swamp (and you will be)—look at this. Remember: you already chose. Now you just keep walking.
+
+Then tell someone. A friend. A pastor. A counselor. Someone you trust.
+
+Say out loud: "I've made a decision. I'm choosing grace."
+
+The declaration matters. It makes it real. It gives it weight. It creates accountability.
+
+You've chosen. Now walk.
+
+---
+
+## Closing Image: The First Step
+
+A foot raised. A breath held. The moment before the step.
+
+The swamp is behind you. Familiar. Known. Safe in its misery.
+
+The water's edge is ahead. Unknown. Uncertain. Terrifying in its promise.
+
+And you stand at the crossroads.
+
+For a moment, everything is suspended. You could go back. You could change your mind. You could tell yourself "maybe later" or "not yet" or "I'm not ready."
+
+But you don't.
+
+You take a breath. You feel your heart pounding. You acknowledge the fear.
+
+And then: movement.
+
+One foot forward. Then the other.
+
+Not running. Not confident. Just moving.
+
+Toward the water.
+
+You've chosen. And now you walk.
+
+The swamp is behind you. The water's edge is ahead.
+
+And you—you're a wayfarer now.
+
+Move.
 
 ---
 
