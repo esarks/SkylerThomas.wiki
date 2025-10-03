@@ -1,8 +1,6 @@
 ### Chapter 4: Dying Changes Everything
 **Based on:** "Dying Changes Everything"
 
-**Opening Scene (2-3 pages):**
-
 Someone once said: "Almost dying changes little. Dying changes everything."
 
 It's true. You can come close to the edge, peek over, and walk back unchanged. You can almost hit bottom and still cling to the old life. Almost-dying gives you a scare, maybe even a wake-up call. But it doesn't transform you.
@@ -25,8 +23,6 @@ Death feels like defeat—like failure, like the end.
 
 But what if death is actually the beginning?
 
-**The Opening Statement (1 page):**
-
 "I died twice—once to my old self, once to my illusions about God. Both deaths were grace."
 
 This chapter is about death as transformation. Not just biological death (though we'll talk about eternal perspective), but the spiritual deaths we all must undergo if we're going to truly live.
@@ -35,9 +31,9 @@ Paul said it: "I have been crucified with Christ and I no longer live, but Chris
 
 Before resurrection, there must be a tomb.
 
-**Key Themes (5-6 pages):**
+## Key Themes
 
-**1. Death as Transformation**
+### 1. Death as Transformation
 
 Death in Scripture is rarely just about biological cessation. It's about transformation, passage, transition.
 
@@ -59,7 +55,7 @@ But here's what I didn't understand then: God wasn't killing my music. He was ki
 
 The music had to die so the musician could live."
 
-**2. The Death of the False Self**
+### 2. The Death of the False Self
 
 The false self is the person you've been pretending to be. The mask you wear. The performance you give. The image you maintain.
 
@@ -90,7 +86,7 @@ Create a chart:
 | Image-management | Authenticity |
 | Exhausting | Life-giving |
 
-**3. Dying to Control, Certainty, Performance**
+### 3. Dying to Control, Certainty, Performance
 
 Control is one of the hardest things to surrender. We want to manage outcomes, predict futures, protect ourselves from pain.
 
@@ -119,7 +115,7 @@ You can't earn grace. You can't perform your way to God's love. Every spiritual 
 
 The death of performance means you stop. You rest. You receive. You let yourself be loved not because you're impressive, but because you're beloved.
 
-**4. Why Resurrection Requires a Tomb**
+### 4. Why Resurrection Requires a Tomb
 
 You can't be raised unless you've died. You can't experience resurrection unless you've been in the tomb.
 
@@ -131,7 +127,7 @@ This section affirms: The tomb is part of the journey. Saturday is necessary. Yo
 
 But Saturday doesn't last forever. Resurrection is coming.
 
-**Biblical Parallels (3-4 pages):**
+## Biblical Parallels
 
 **Jesus in Gethsemane (Luke 22:39-46):**
 
@@ -179,7 +175,7 @@ One death. Much fruit.
 
 What's the seed in your life that needs to fall and die? What are you clutching that needs to be buried so it can multiply?
 
-**Theological Anchor (2 pages):**
+## Theological Anchor
 
 **Galatians 2:20** - "I have been crucified with Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me."
 
@@ -194,7 +190,7 @@ Connect this to baptism: In Romans 6:3-4, Paul says we're baptized into Christ's
 
 Every Christian has already died. Already been buried. Already been raised. Now we're living into that reality.
 
-**The Wayfarer Moment (1-2 pages):**
+## The Wayfarer Moment
 
 **You can't be resurrected until you're willing to die. Grace requires surrender of the self we've been protecting.**
 
@@ -210,7 +206,7 @@ When God started dismantling that version of me—taking away the platforms, the
 
 But slowly, painfully, I started to see: God wasn't destroying me. He was liberating me. The old me was a prison. And He loved me too much to leave me there."
 
-**Song Integration (2-3 pages):**
+## Song Integration
 
 **Full lyrics to "Dying Changes Everything"**
 
@@ -226,8 +222,6 @@ But here's what I didn't know then: Writing that song WAS the resurrection begin
 
 Dying does change everything. Because it's the only way to truly live."
 
-**Length:** 16-18 pages
-
 ---
 
 ## Reflections for the Road
@@ -236,7 +230,7 @@ These aren't homework. They're invitations. Gentle questions to help you engage 
 
 Take as much time as you need. Saturday can't be rushed. But it also can't be avoided.
 
-### Questions to Consider:
+### Questions for the Journey:
 
 1. **What in you needs to die? Name it specifically.**
 
@@ -318,7 +312,7 @@ But you're not alone. And Sunday is coming.
 
 ---
 
-## Closing Image: The Tomb
+## Closing Image
 
 The tomb. Silent. Dark. Waiting.
 

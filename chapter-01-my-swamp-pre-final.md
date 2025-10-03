@@ -3,8 +3,6 @@
 
 ---
 
-## Opening Scene: 2 AM on the Bedroom Floor
-
 Picture this: It's 2 AM on a Tuesday. You're lying on your bedroom floor because the bed feels too comfortable for how you feel inside. The ceiling fan circles overhead—same rotation, same sound it makes every night—but tonight it feels like mockery. Everything keeps spinning while you've been stuck for months. Maybe years.
 
 Your phone sits next to you, lit up with notifications you can't bring yourself to answer. Someone from church asking if you're okay because you missed small group again. A text from a friend sharing another worship song that's "really blessed" them. A reminder about the prayer you're supposed to lead next Sunday.
@@ -93,7 +91,7 @@ You’re not imagining the abyss—it’s real. Nouwen says: yes, look at it. Th
 
 ---
 
-## The Honesty of Being Stuck
+### The Honesty of Being Stuck
 
 The swamp demands honesty because you're too tired to lie anymore.
 
@@ -142,7 +140,7 @@ The exhaustion that comes from performance-based faith is soul-crushing. It's un
 
 ---
 
-## Why We Stay in the Swamp
+### Why We Stay in the Swamp
 
 This is crucial—don't rush past it. People stay stuck for reasons. I stayed stuck for reasons.
 
@@ -265,7 +263,7 @@ Augustine and Jonah say: something's right with you. Your soul is refusing to se
 
 ---
 
-## The First Cry for Help
+### The First Cry for Help
 
 This is where hope glimmers, barely perceptible. Because even the cry for help is grace.
 
@@ -445,7 +443,7 @@ He promises soul rest and "the unforced rhythms of grace." Not more striving, bu
 
 ---
 
-## The Wayfarer Moment: Blessed in the Swamp
+## The Wayfarer Moment
 
 This is the shift. The insight. The grace-moment that changes everything.
 
@@ -502,9 +500,9 @@ That admission—that raw honesty—isn't defeat. It's the doorway to being trul
 
 ---
 
-## Song Integration: "I Will Rise"
+## Song Integration
 
-### Full Song Lyrics
+### Full Song Lyrics: "I Will Rise"
 
 **[Verse 1]**
 I built these walls, I learned to fight,
@@ -712,7 +710,7 @@ God hears. Not because your prayer was eloquent. Not because you said the right 
 
 ---
 
-## Closing Image: Looking Up
+## Closing Image
 
 You're still in the swamp. Let's be honest about that. This isn't the rescue chapter. This is the honesty chapter. This is the naming chapter. This is the cry-for-help chapter.
 

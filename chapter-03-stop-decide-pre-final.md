@@ -1,8 +1,6 @@
 ### Chapter 5: STOP!!! And Make a Decision
 **Based on:** "STOP!!! And Make a Decision (Devotional & Rap)"
 
-**Opening Jolt (1-2 pages):**
-
 STOP.
 
 Right now. Stop.
@@ -19,7 +17,7 @@ Not later. Not when you feel more ready. Not when you think you’ve figured it 
 
 Now.
 
-**The Crisis Point (2-3 pages):**
+## The Crisis Point
 
 You've read two chapters now. You've sat in the swamp (Chapter 1). You've turned to the deep resource of prayer (Chapter 2).
 
@@ -33,7 +31,7 @@ And now you're at the moment Joshua described to Israel:
 
 Choose. This day. Whom you will serve.
 
-**The Urgency (2-3 pages):**
+## The Urgency
 
 Why now? Why can't you take your time, think it through, weigh all the options?
 
@@ -119,7 +117,7 @@ The decision this chapter demands isn't "work harder." It's "release your grip."
 
 ---
 
-**The Two Paths (3-4 pages):**
+## The Two Paths
 
 The road stops here.
 
@@ -140,7 +138,7 @@ But you can't stay here. You have to choose.
 
 This section lays out the choice with brutal honesty. No sugarcoating. No false promises. Just truth.
 
-**Path 1: Staying in the Swamp**
+### Path 1: Staying in the Swamp
 
 What you get if you choose to stay stuck:
 - Familiarity (you know this pain)
@@ -162,7 +160,7 @@ What you lose if you choose to stay stuck:
 Be visceral here. Paint the picture:
 "You'll keep showing up. Keep performing. Keep going through the motions. And one day you'll be 60, looking back at a life of perfect attendance and perfect performance, and you'll realize: you never actually lived. You played the part. You followed the script. You died a thousand small deaths and called it faithfulness."
 
-**Path 2: Stepping Toward the Water**
+### Path 2: Stepping Toward the Water
 
 What you get if you choose grace:
 - Uncertainty (you don't know where this leads)
@@ -188,7 +186,7 @@ But you'll be alive. Actually alive. You'll know what it means to be loved for w
 
 You'll become who you were always meant to be."
 
-**Why Neutrality is a Myth (1-2 pages):**
+## Why Neutrality is a Myth
 
 Jesus said, "Whoever is not with me is against me" (Matthew 12:30). Harsh? Maybe. But true.
 
@@ -198,7 +196,7 @@ God doesn't want your indecision. Your hedging. Your "let me think about it." He
 
 Not because He's demanding. Because He's desperate for you to live.
 
-**The Cost of Saying Yes to God (2 pages):**
+## The Cost of Saying Yes to God
 
 Don't lie to readers. Saying yes to God is costly:
 - It might cost you relationships
@@ -219,7 +217,7 @@ Saying yes to Jesus cost Jesus's first followers their lives—literally. Most o
 
 We're not promised ease. We're promised presence. "I am with you always" (Matthew 28:20).
 
-**The Bigger Cost of Saying No (2 pages):**
+## The Bigger Cost of Saying No
 
 But here's the deeper truth: Saying no costs more.
 
@@ -233,7 +231,7 @@ You can spend your whole life in the swamp, protecting yourself from risk, and d
 
 Or you can risk everything and discover what life actually is.
 
-**Theological Anchor (2 pages):**
+## Theological Anchor
 
 **Joshua 24:15** - "Choose for yourselves this day whom you will serve, whether the gods your ancestors served beyond the Euphrates, or the gods of the Amorites, in whose land you are living. But as for me and my household, we will serve the LORD."
 
@@ -251,7 +249,7 @@ Joshua doesn't force them. He just says: Choose. And then he makes his choice pu
 
 That public declaration matters. Say it out loud: "I choose grace. I choose surrender. I choose God."
 
-**The Wayfarer Moment (1-2 pages):**
+## The Wayfarer Moment
 
 **Grace is offered freely—but it must still be received. You have to open your hands.**
 
@@ -265,7 +263,7 @@ Tell your decision story. The specific moment when you stopped deliberating and 
 
 Nothing external changed that night. But everything internal shifted. I'd made a decision. And wayfarers know: Once you choose the path, you start walking."
 
-**The Rap Section (2-3 pages):**
+## Song Integration
 
 This is where you include the actual spoken-word/rap verses from the original song. Format it differently—indented, maybe bold, rhythm visible on the page.
 
@@ -297,7 +295,7 @@ After the rap section, pause. Let it sit. Then write a paragraph:
 
 "The rhythm matters. The urgency matters. This isn't a calm, contemplative moment. This is a crisis point. The beat is your heartbeat, pounding, insisting: Choose. Now."
 
-**Decision Framework (1-2 pages):**
+## Original Writing from the Blog
 
 Help the reader process their own decision:
 
@@ -331,7 +329,7 @@ In that moment, the desire disappeared. I made a different choice—got coffee i
 
 That's what decision looks like in real time. Not perfection, but choosing life instead of returning to the swamp.
 
-**Biblical Parallels (2 pages):**
+## Biblical Parallels
 
 **The Israelites at the Red Sea (Exodus 14):**
 
@@ -381,8 +379,6 @@ He chose. He stood. He walked.
 
 What about you?
 
-**Reflections for the Road (1-2 pages):**
-
 This section is more directive than others because this chapter demands a response:
 
 - What's your decision? Stop reading and answer: Are you choosing the swamp or the water?
@@ -390,7 +386,7 @@ This section is more directive than others because this chapter demands a respon
 - What's the first step? Not the whole journey—just the next right step.
 - Who needs to know about your decision? (Decisions made public are harder to back away from.)
 
-**Practice: The Public Declaration**
+### Practice: The Public Declaration
 
 Wayfarers travel together. Your decision doesn’t have to remain private.
 
@@ -400,7 +396,7 @@ Then tell someone. A friend. A pastor. A therapist. A trusted companion.
 
 Say out loud: "I've made a decision. I'm done staying stuck. I'm stepping toward grace."
 
-**Closing Image:**
+## Closing Image
 
 A foot raised. A breath held. The moment before the step.
 
@@ -414,8 +410,6 @@ The swamp is behind you. The water's edge is ahead.
 
 Move.
 
-**Length:** 15-17 pages
-
 ---
 
 ## Reflections for the Road
@@ -424,7 +418,7 @@ These aren't homework. They're invitations. Gentle questions to help you engage 
 
 Take as much time as you need. This isn't rushed. But it is urgent. There's a difference.
 
-### Questions to Consider:
+### Questions for the Journey:
 
 1. **What's your decision? Right now, in this moment—are you choosing the swamp or the water?**
 
@@ -462,7 +456,7 @@ Take as much time as you need. This isn't rushed. But it is urgent. There's a di
 
 ---
 
-## Practice: The Public Declaration
+### Practice: The Public Declaration
 
 Find a piece of paper. Or open a note on your phone. Or use the back page of this book.
 
@@ -488,7 +482,7 @@ You've chosen. Now walk.
 
 ---
 
-## Closing Image: The First Step
+## Closing Image
 
 A foot raised. A breath held. The moment before the step.
 
