@@ -13,15 +13,15 @@ You've prayed before. You've prayed a lot, actually. Eloquent prayers in church.
 
 So tonight, you don't pray. You just lie there, watching the ceiling fan circle in the darkness, feeling the weight of every burden settle on your chest like stones. The night feels endless. The problems feel insurmountable. And God feels absent.
 
-And then—you're not even sure why—you whisper it. Not a theological prayer. Not a polished prayer. Just two words:
+And then—you're not even sure why—you whisper it. Not a theological statement. Not a polished prayer. Just two words:
 
 "Help me."
 
-This is where breakthrough begins. Not in eloquence, but in desperation. Not in having the right words, but in having no words left except the truest ones.
+This is where breakthrough begins. Not through eloquence, but through desperation. Not by having the right words, but by reaching the end of words and speaking only the truest ones.
 
 **The Geography of Prayer in the Swamp:**
 
-Prayer in the swamp doesn't look like prayer on the mountaintop. Mountaintop prayer is full of praise and gratitude, hands raised, voice strong. Swamp prayer is different.
+Prayer in the swamp doesn’t look like prayer on the mountaintop. Mountaintop prayer is full of praise and gratitude, hands raised, voice strong. Swamp prayer is different.
 
 Swamp prayer is:
 - Groaning when words won't come (Romans 8:26)
@@ -41,7 +41,7 @@ Notice what all these prayers have in common? They're honest. Painfully, uncomfo
 
 No Christian jargon. No performance. No pretending everything's fine when it's not. Just raw human beings crying out to God from the depths of their need.
 
-And here's the scandalous truth: God prefers this kind of prayer. Because honest prayer—even angry, doubting, desperate prayer—is relationship. Performance prayer is religion.
+And here's the scandalous truth: God prefers this kind of prayer. Because honest prayer—even angry, doubting, or desperate—is still relationship. Performance prayer is religion.
 
 **Key Themes:**
 
@@ -67,7 +67,7 @@ This is the paradox of the swamp: it's not where God is absent—it's where we f
 
 Here's what we get wrong about prayer: We treat it like a vending machine. Insert the right prayer, push the right button (faith! persistence! righteous living!), and out comes the answer we want.
 
-But swamp prayer isn't strategic. It's surrender.
+But swamp prayer isn’t strategy—it’s surrender.
 
 It's not: "God, here's my five-point plan, please bless it."
 
@@ -77,7 +77,7 @@ There's a profound difference between praying *for God to help us accomplish our
 
 Jesus models this in Gethsemane: "Not my will, but yours be done" (Luke 22:42). That's not resignation. That's trust at its deepest level. It's saying: "Father, I want this cup to pass. I'm being honest about that. But I trust You more than I trust my own desires. So I yield."
 
-This is the prayer the swamp teaches us. Not manipulating God, but yielding to God. Not demanding answers, but trusting the One who holds all answers.
+This is the prayer the swamp teaches: not manipulating God, but yielding to Him. Not demanding answers, but trusting the One who holds all answers.
 
 **A Framework for Prayer: The Three R's**
 
@@ -94,7 +94,7 @@ The Holy Spirit is present and active, even when life feels heavy. He's indwelli
 The Spirit's help is an invitation to partnership, not passivity. My response includes surrender (Galatians 5:16), prayerful listening (John 10:27), small-step obedience (Galatians 5:25), and choosing hope over despair (Romans 15:13). Prayer continues with surrender: *What step of faith, however small, will I take today in cooperation with the Spirit?*
 
 **Results** – What will God produce?
-The Spirit works for God's glory and my transformation—character growth (Galatians 5:22-23), peace beyond circumstances (Romans 8:6), guidance (Proverbs 3:6), and power to witness (Acts 1:8). Prayer concludes with trust: *How has my heart shifted? Where can I already see God's fingerprints?*
+The Spirit works for God's glory and my transformation—character growth (Galatians 5:22-23), peace beyond circumstances (Romans 8:6), guidance (Proverbs 3:6), and power to witness (Acts 1:8). Prayer concludes with trust: *How has my heart shifted? Where can I already see God’s hand at work?*
 
 This framework shifts prayer from "Will God give me what I want?" to "How is God already at work, and how can I cooperate?" It's not about getting God to do what we want. It's about aligning ourselves with what God is already doing.
 
@@ -232,7 +232,7 @@ But then I prayed, and You were near,
 Your voice of love cast out my fear.
 Your mercy came, Your grace remained,
 The chains were gone—You healed my pain.
-But then I prayed, but then I prayed.
+But then I prayed. Over and over, I prayed.
 
 **[Verse 2]**
 The storms rolled in, the waves were high,
@@ -249,7 +249,7 @@ But then I prayed, and You were near,
 Your voice of love cast out my fear.
 Your mercy came, Your grace remained,
 The chains were gone—You healed my pain.
-But then I prayed, but then I prayed.
+But then I prayed. Over and over, I prayed.
 
 **[Bridge]**
 Mountains move, and waters part,
@@ -264,7 +264,7 @@ But then I prayed, and You were near,
 Your voice of love cast out my fear.
 Your mercy came, Your grace remained,
 The chains were gone—You healed my pain.
-But then I prayed, but then I prayed.
+But then I prayed. Over and over, I prayed.
 
 **[Outro]**
 So I will pray through every fight,
@@ -294,7 +294,7 @@ And something shifted. Not externally—the circumstances were exactly the same.
 
 The song poured out after that. Because I recognized the pattern: I'd been here before. In different swamps, with different burdens. And every time, the turning point was the same: *But then I prayed.*
 
-Not because prayer is magic. But because prayer connects us to the One who is present, even when we can't feel Him. Especially when we can't feel Him.
+Not because prayer is magic, but because prayer connects us to the One who is present—even when we can’t feel Him, and especially then.
 
 **Original Writing from the Blog:**
 
@@ -316,7 +316,7 @@ And the prayer that breaks through isn't polished. It's primal:
 
 *Oh Lord, don't let the darkness take my life today.*
 
-Seven words of desperate honesty. And that's enough. Because God doesn't need our eloquence. He needs our honesty.
+Seven words of desperate honesty. And that's enough. Because God doesn’t need eloquence. He desires honesty.
 
 **Reflections for the Road:**
 
@@ -330,7 +330,7 @@ Seven words of desperate honesty. And that's enough. Because God doesn't need ou
 
 Set aside 10 minutes. Find a quiet place. Bring a journal or open a blank document.
 
-Write a prayer to God with zero editing. Don't worry about grammar, theology, or saying the "right" thing. Just pour out what's actually in you—fear, anger, doubt, grief, confusion, desperation, whatever.
+Write a prayer to God without editing. Don't worry about grammar, theology, or saying the "right" thing. Just pour out what's actually in you—fear, anger, doubt, grief, confusion, desperation, whatever.
 
 Start with: "God, here's the truth..."
 
@@ -348,7 +348,7 @@ God is here. In the muck. In the mess. In the middle of your desperation.
 
 He's not waiting for you to clean up before He comes close. He's close to the brokenhearted. He saves the crushed in spirit.
 
-So you whisper it again, this time with a different tone. Not resignation, but surrender: "Help me."
+So you whisper it again, this time not with resignation but with surrender: "Help me."
 
 And the help is already there. Not in the form you expected. Not on your timeline. But present. Real. Holding you even as you sink.
 
