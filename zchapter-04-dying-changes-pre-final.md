@@ -242,7 +242,9 @@ Connect this to baptism: In Romans 6:3-4, Paul says we're baptized into Christ's
 
 Every Christian has already died. Already been buried. Already been raised. Now we're living into that reality.
 
-**The Wayfarer Moment (1-2 pages):**
+---
+
+## The Wayfarer Moment
 
 **You can't be resurrected until you're willing to die. Grace requires surrender of the self we've been protecting.**
 
@@ -258,7 +260,9 @@ When God started dismantling that version of me—taking away the platforms, the
 
 But slowly, painfully, I started to see: God wasn't destroying me. He was liberating me. The old me was a prison. And He loved me too much to leave me there."
 
-**Song Integration:**
+---
+
+## Song Integration
 
 ### The Story Behind "Dying Changes Everything"
 
@@ -294,7 +298,7 @@ Dying does change everything. Because it's the only way to truly live.
 
 ---
 
-### Original Writing from the Blog
+## Original Writing from the Blog
 
 The devotional that accompanied the original piece captured the paradox of dying to live:
 

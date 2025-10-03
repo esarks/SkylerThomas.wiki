@@ -195,13 +195,17 @@ Tim Keller writes: "The gospel is this: We are more sinful and flawed in ourselv
 
 We come to prayer not as those who have it all together, but as those who are falling apart. And that's exactly where God meets us.
 
+---
+
 **Romans 8:26** - "In the same way, the Spirit helps us in our weakness. We do not know what we ought to pray for, but the Spirit himself intercedes for us through wordless groans."
 
 Even when we don't know how to pray, the Spirit prays for us. Our groaning is enough. Our tears are enough. Our whispered "help" is enough.
 
 Because prayer isn't about eloquence. It's about honesty. And the Holy Spirit translates our weakness into intercession.
 
-**The Wayfarer Moment:**
+---
+
+## The Wayfarer Moment
 
 **Prayer isn't about having the right words. It's about bringing our real selves—broken, desperate, honest—to the God who hears.**
 
@@ -219,9 +223,11 @@ The swamp teaches us to pray without pretense. To cry out without composing. To 
 
 And when we do, we discover something astonishing: God's been waiting for this prayer all along. Not the polished one. The real one.
 
-**Song Integration:**
+---
 
-**Song: "But Then I Prayed"**
+## Song Integration
+
+### Song: "But Then I Prayed"
 
 **[Verse 1]**
 The night was long, the weight was strong,
@@ -284,7 +290,7 @@ Your light of hope erased my fear.
 
 ---
 
-**The Story Behind the Song:**
+### The Story Behind the Song
 
 I wrote this song in the middle of one of the longest seasons of my soul. Sleep had become impossible. My mind was a battlefield—every worry, every fear, every doubt staging an assault. I'd tried everything: deep breathing, reading Scripture, listening to worship music. Nothing helped.
 
@@ -300,9 +306,11 @@ And something shifted. Not externally—the circumstances were exactly the same.
 
 The song poured out after that. Because I recognized the pattern: I'd been here before. In different swamps, with different burdens. And every time, the turning point was the same: *But then I prayed.*
 
-Not because prayer is magic, but because prayer connects us to the One who is present—even when we can’t feel Him, and especially then.
+Not because prayer is magic, but because prayer connects us to the One who is present—even when we can't feel Him, and especially then.
 
-**Original Writing from the Blog:**
+---
+
+## Original Writing from the Blog
 
 The original piece included this powerful imagery of the wrestling night:
 
@@ -322,9 +330,11 @@ And the prayer that breaks through isn't polished. It's primal:
 
 *Oh Lord, don't let the darkness take my life today.*
 
-Seven words of desperate honesty. And that's enough. Because God doesn’t need eloquence. He desires honesty.
+Seven words of desperate honesty. And that's enough. Because God doesn't need eloquence. He desires honesty.
 
-**Reflections for the Road:**
+---
+
+## Reflections for the Road
 
 **Questions for the Journey:**
 - When was the last time you prayed an honest prayer—not the prayer you thought you should pray, but the prayer that expressed what you really felt?
@@ -346,7 +356,9 @@ When you're done, don't read it back. Don't judge it. Just offer it: "This is my
 
 That's the prayer God's been waiting for.
 
-**Closing Image:**
+---
+
+## Closing Image
 
 You're still in the swamp. The water's still dark. The way out still isn't clear. But you've cried out. And you've discovered something profound: you're not alone.
 

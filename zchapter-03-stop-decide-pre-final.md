@@ -235,6 +235,22 @@ Or you can risk everything and discover what life actually is.
 
 ---
 
+## The Wayfarer Moment
+
+**Grace is offered freely—but it must still be received. You have to open your hands.**
+
+The wayfarer stands at the crossroads. Two paths. Both real. Both possible.
+
+And the wayfarer chooses: "I don't know where this path leads. But I know Who's calling me. And I'm going."
+
+Tell your decision story. The specific moment when you stopped deliberating and started walking. Maybe:
+
+"I didn't have a thunderbolt moment. I had a whisper moment. I was lying in bed, exhausted from another day of performing, and I just said quietly, 'Okay. I'm done. I choose You. Even if it costs me everything. I choose You.'
+
+Nothing external changed that night. But everything internal shifted. I'd made a decision. And wayfarers know: Once you choose the path, you start walking."
+
+---
+
 ## Theological Anchor
 
 **Joshua 24:15** - "Choose for yourselves this day whom you will serve, whether the gods your ancestors served beyond the Euphrates, or the gods of the Amorites, in whose land you are living. But as for me and my household, we will serve the LORD."
@@ -253,21 +269,9 @@ Joshua doesn't force them. He just says: Choose. And then he makes his choice pu
 
 That public declaration matters. Say it out loud: "I choose grace. I choose surrender. I choose God."
 
-**The Wayfarer Moment (1-2 pages):**
+---
 
-**Grace is offered freely—but it must still be received. You have to open your hands.**
-
-The wayfarer stands at the crossroads. Two paths. Both real. Both possible.
-
-And the wayfarer chooses: "I don't know where this path leads. But I know Who's calling me. And I'm going."
-
-Tell your decision story. The specific moment when you stopped deliberating and started walking. Maybe:
-
-"I didn't have a thunderbolt moment. I had a whisper moment. I was lying in bed, exhausted from another day of performing, and I just said quietly, 'Okay. I'm done. I choose You. Even if it costs me everything. I choose You.'
-
-Nothing external changed that night. But everything internal shifted. I'd made a decision. And wayfarers know: Once you choose the path, you start walking."
-
-**Song Integration:**
+## Song Integration
 
 ### The Story Behind "STOP!!! And Make a Decision"
 
@@ -299,7 +303,7 @@ The rhythm matters. The urgency matters. This isn't a calm, contemplative moment
 
 ---
 
-### Original Writing from the Blog
+## Original Writing from the Blog
 
 The devotional that preceded the rap captured the heart of this chapter:
 

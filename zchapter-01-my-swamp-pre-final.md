@@ -569,7 +569,11 @@ Oh, I will rise… I will rise.
 
 ### The Story Behind the Song
 
-I wrote this after my visit to Sawgrass Lake Park in St. Petersburg. The imagery of the gator floating, then diving, and returning to the surface reminded me of...well, me.  And the parallelism was dramatic.  But the song came AFTER the writing:
+I wrote this after my visit to Sawgrass Lake Park in St. Petersburg. The imagery of the gator floating, then diving, and returning to the surface reminded me of...well, me. And the parallelism was dramatic. But the song came AFTER the writing.
+
+---
+
+## Original Writing from the Blog
 
 >THIS is my swamp…
 >
