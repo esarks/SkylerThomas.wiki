@@ -93,7 +93,7 @@ You’re not imagining the abyss—it’s real. Nouwen says: yes, look at it. Th
 
 ---
 
-### The Honesty of Being Stuck
+## The Honesty of Being Stuck
 
 The swamp demands honesty because you're too tired to lie anymore.
 
@@ -142,7 +142,7 @@ The exhaustion that comes from performance-based faith is soul-crushing. It's un
 
 ---
 
-### Why We Stay in the Swamp
+## Why We Stay in the Swamp
 
 This is crucial—don't rush past it. People stay stuck for reasons. I stayed stuck for reasons.
 
@@ -265,7 +265,7 @@ Augustine and Jonah say: something's right with you. Your soul is refusing to se
 
 ---
 
-### The First Cry for Help
+## The First Cry for Help
 
 This is where hope glimmers, barely perceptible. Because even the cry for help is grace.
 
@@ -337,38 +337,40 @@ The Scripture gives voice to the swamp experience through multiple stories and p
 
 **Psalm 88 - The Psalm of Darkness**
 
-> "LORD, you are the God who saves me; day and night I cry out to you... I am overwhelmed with troubles and my life draws near to death... You have put me in the lowest pit, in the darkest depths... Why, LORD, do you reject me and hide your face from me?... The darkness is my closest friend."
-> — Psalm 88:1-3, 6, 14, 18
+The Bible gives voice to this experience in Psalm 88, the only psalm that begins and ends in darkness, never resolving into hope:
 
-This is the only psalm that begins and ends in darkness, never resolving into hope. No "but God showed up." No happy resolution. God included it in Scripture because sometimes lament without resolution IS the prayer. The swamp is real, and God receives honest prayers from the pit.
+> "LORD, you are the God who saves me; day and night I cry out to you. May my prayer come before you; turn your ear to my cry. I am overwhelmed with troubles and my life draws near to death. I am counted among those who go down to the pit; I am like one without strength. I am set apart with the dead, like the slain who lie in the grave, whom you remember no more, who are cut off from your care. You have put me in the lowest pit, in the darkest depths. Your wrath lies heavily on me; you have overwhelmed me with all your waves... Why, LORD, do you reject me and hide your face from me?... The darkness is my closest friend."
+> — Psalm 88:1-7, 14, 18
+
+And crucially, Psalm 88 never resolves—it ends with "darkness is my closest friend." No "but God showed up." No happy resolution. Just brutal honesty that God included in His Word. Why? Because sometimes lament without resolution IS the prayer.
 
 **Israel in Egypt (Exodus 2:23-25; 3:7-8)**
 
 > "During that long period, the king of Egypt died. The Israelites groaned in their slavery and cried out, and their cry for help because of their slavery went up to God. God heard their groaning and he remembered his covenant... The LORD said, 'I have indeed seen the misery of my people in Egypt. I have heard them crying out... So I have come down to rescue them.'"
 
-Four hundred years. Generational swamp. No one alive remembered freedom. They couldn't free themselves. So they groaned. They cried out. And God's response: heard, remembered, looked, concerned. Then: "I have come down to rescue them." Not "they worked their way out." God came down.
+Four hundred years. Generational swamp. They couldn't free themselves. So they groaned. They cried out. And God's response: heard, remembered, looked, concerned. Then: "I have come down to rescue them."
 
 **Jonah in the Fish (Jonah 2:1-9)**
 
 > "From inside the fish Jonah prayed... 'In my distress I called to the LORD, and he answered me. From deep in the realm of the dead I called for help, and you listened to my cry... The engulfing waters threatened me, the deep surrounded me; seaweed was wrapped around my head... But you, LORD my God, brought my life up from the pit... Those who cling to worthless idols turn away from God's love for them... Salvation comes from the LORD.'"
 
-From inside the ultimate swamp—the belly of a fish—Jonah prays. He names what he'd been doing: "clinging to worthless idols." The swamp is where you discover all your substitutes are worthless, and you cry out to God Himself.
+From inside the ultimate swamp—the belly of a fish—Jonah prays. He names what he'd been doing: "clinging to worthless idols." The swamp is where you discover all your substitutes are worthless.
 
 **Lazarus Raised from Death (John 11)**
 
-Lazarus got sick. His sisters sent urgent word to Jesus: "Lord, the one you love is sick." Jesus deliberately delayed. By the time He arrived, Lazarus had been dead four days. Both Mary and Martha confronted Him: "Lord, if you had been here, my brother would not have died."
+Lazarus got sick. His sisters sent urgent word to Jesus. Jesus deliberately delayed. By the time He arrived, Lazarus had been dead four days. Both Mary and Martha said, "Lord, if you had been here, my brother would not have died."
 
-That's the swamp of grief. The delay felt like abandonment. But Jesus said, "This sickness will not end in death. No, it is for God's glory" (John 11:4). The delay had purpose. The swamp had purpose. Not arbitrary waiting, but preparation for resurrection. God's delays aren't God's denials.
+Jesus said earlier: "This sickness will not end in death. No, it is for God's glory" (John 11:4). The delay had purpose. The swamp had purpose. God's delays aren't God's denials.
 
 **David in the Cave (Psalm 142:1-7)**
 
 > "I cry aloud to the LORD; I lift up my voice to the LORD for mercy. I pour out before him my complaint; before him I tell my trouble... Look and see, there is no one at my right hand; no one is concerned for me. I have no refuge; no one cares for my life. I cry to you, LORD; I say, 'You are my refuge, my portion in the land of the living.'"
 
-David, hiding in a cave for his life, demonstrates brutal honesty. Vulnerable before God. No pretending. He names isolation, abandonment, desperation. And that honesty—that vulnerability—IS courage. The complaint IS the prayer.
+David demonstrates brutal honesty. Vulnerable before God. No pretending. That honesty—that vulnerability—IS courage. The complaint IS the prayer.
 
 ---
 
-## Theological Anchor: While We Were Still
+## Theological Anchor
 
 Romans 5:8 is often quoted in isolation: "While we were still sinners, Christ died for us."
 
@@ -443,7 +445,7 @@ He promises soul rest and "the unforced rhythms of grace." Not more striving, bu
 
 ---
 
-## The Wayfarer Moment
+## The Wayfarer Moment: Blessed in the Swamp
 
 This is the shift. The insight. The grace-moment that changes everything.
 
@@ -500,9 +502,9 @@ That admission—that raw honesty—isn't defeat. It's the doorway to being trul
 
 ---
 
-## Song Integration
+## Song Integration: "I Will Rise"
 
-### Full Song Lyrics: "I Will Rise"
+### Full Song Lyrics
 
 **[Verse 1]**
 I built these walls, I learned to fight,
