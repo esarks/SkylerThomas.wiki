@@ -702,9 +702,3 @@ And you've looked up.
 That changes everything.
 
 ---
-
-**[END OF CHAPTER 1]**
-
-**Next:** Chapter 2 - Too Much of a Good Thing
-**Movement:** The Swamp (Chapters 1-5)
-**Theme:** The accumulation that led to the swamp
