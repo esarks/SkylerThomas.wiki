@@ -43,7 +43,9 @@ No Christian jargon. No performance. No pretending everything's fine when it's n
 
 And here's the scandalous truth: God prefers this kind of prayer. Because honest prayer—even angry, doubting, or desperate—is still relationship. Performance prayer is religion.
 
-**Key Themes:**
+---
+
+## Key Themes
 
 **1. The Collapse of Self-Sufficiency**
 
@@ -135,9 +137,11 @@ Elijah was "a human being, even as we are" (James 5:17). He wasn't superhuman. H
 
 The same is true for us. We don't pray alone. When we're too weak to pray, the community prays for us. When they're too weak, we pray for them. This is the body of Christ functioning as it was designed—bearing one another's burdens (Galatians 6:2).
 
-**Biblical Parallels:**
+---
 
-**Hannah's Prayer (1 Samuel 1:1-20):**
+## Biblical Parallels
+
+**Hannah's Prayer (1 Samuel 1:1-20)**
 
 Hannah was barren in a culture where a woman's worth was measured by her ability to bear children. Year after year, she endured the humiliation of childlessness, compounded by her husband's other wife who mocked her relentlessly.
 
@@ -171,7 +175,9 @@ And immediately—not after Peter proved himself, not after Peter had a better a
 
 That's the pattern. Not "get yourself together and then call on Jesus." But "call on Jesus from the middle of your sinking."
 
-**Theological Anchor:**
+---
+
+## Theological Anchor
 
 **Psalm 34:17-18** - "The righteous cry out, and the LORD hears them; he delivers them from all their troubles. The LORD is close to the brokenhearted and saves those who are crushed in spirit."
 

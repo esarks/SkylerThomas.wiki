@@ -233,7 +233,9 @@ You can spend your whole life in the swamp, protecting yourself from risk, and d
 
 Or you can risk everything and discover what life actually is.
 
-**Theological Anchor (2 pages):**
+---
+
+## Theological Anchor
 
 **Joshua 24:15** - "Choose for yourselves this day whom you will serve, whether the gods your ancestors served beyond the Euphrates, or the gods of the Amorites, in whose land you are living. But as for me and my household, we will serve the LORD."
 
@@ -359,9 +361,11 @@ In that moment, the desire disappeared. I made a different choice—got coffee i
 
 That's what decision looks like in real time. Not perfection, but choosing life instead of returning to the swamp.
 
-**Biblical Parallels (2 pages):**
+---
 
-**The Israelites at the Red Sea (Exodus 14):**
+## Biblical Parallels
+
+**The Israelites at the Red Sea (Exodus 14)**
 
 Egypt's army behind them. Red Sea in front of them. Mountains on either side. They're trapped.
 

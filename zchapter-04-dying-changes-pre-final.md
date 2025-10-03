@@ -35,7 +35,9 @@ Paul said it: "I have been crucified with Christ and I no longer live, but Chris
 
 Before resurrection, there must be a tomb.
 
-**Key Themes (5-6 pages):**
+---
+
+## Key Themes
 
 **1. Death as Transformation**
 
@@ -173,9 +175,11 @@ This section affirms: The tomb is part of the journey. Saturday is necessary. Yo
 
 But Saturday doesn't last forever. Resurrection is coming.
 
-**Biblical Parallels (3-4 pages):**
+---
 
-**Jesus in Gethsemane (Luke 22:39-46):**
+## Biblical Parallels
+
+**Jesus in Gethsemane (Luke 22:39-46)**
 
 Jesus knows He's going to die. He's sweating blood, begging the Father, "If you are willing, take this cup from me."
 
@@ -221,7 +225,9 @@ One death. Much fruit.
 
 What's the seed in your life that needs to fall and die? What are you clutching that needs to be buried so it can multiply?
 
-**Theological Anchor (2 pages):**
+---
+
+## Theological Anchor
 
 **Galatians 2:20** - "I have been crucified with Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me."
 

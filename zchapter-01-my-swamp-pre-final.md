@@ -23,7 +23,9 @@ This isn’t necessarily a single moment of crisis—crisis might almost be easi
 
 ---
 
-## The Geography of the Swamp
+## Key Themes
+
+### The Geography of the Swamp
 
 The swamp is a place of disconnection. From God, from others, from ourselves. In the swamp, we ask painful questions:
 
@@ -91,7 +93,7 @@ You’re not imagining the abyss—it’s real. Nouwen says: yes, look at it. Th
 
 ---
 
-## The Honesty of Being Stuck
+### The Honesty of Being Stuck
 
 The swamp demands honesty because you're too tired to lie anymore.
 
@@ -140,7 +142,7 @@ The exhaustion that comes from performance-based faith is soul-crushing. It's un
 
 ---
 
-## Why We Stay in the Swamp
+### Why We Stay in the Swamp
 
 This is crucial—don't rush past it. People stay stuck for reasons. I stayed stuck for reasons.
 
@@ -263,7 +265,7 @@ Augustine and Jonah say: something's right with you. Your soul is refusing to se
 
 ---
 
-## The First Cry for Help
+### The First Cry for Help
 
 This is where hope glimmers, barely perceptible. Because even the cry for help is grace.
 
@@ -326,6 +328,43 @@ The cry for help—"God, if you're there, I can't do this anymore"—is the shif
 Rohr promises: "Necessary suffering breaks you open. And that breaking is grace." Lazarus's story confirms it: God's delays aren't God's denials. He's preparing resurrection. The swamp isn't punishment; it's preparation.
 
 And in that moment, grace begins.
+
+---
+
+## Biblical Parallels
+
+The Scripture gives voice to the swamp experience through multiple stories and psalms:
+
+**Psalm 88 - The Psalm of Darkness**
+
+> "LORD, you are the God who saves me; day and night I cry out to you... I am overwhelmed with troubles and my life draws near to death... You have put me in the lowest pit, in the darkest depths... Why, LORD, do you reject me and hide your face from me?... The darkness is my closest friend."
+> — Psalm 88:1-3, 6, 14, 18
+
+This is the only psalm that begins and ends in darkness, never resolving into hope. No "but God showed up." No happy resolution. God included it in Scripture because sometimes lament without resolution IS the prayer. The swamp is real, and God receives honest prayers from the pit.
+
+**Israel in Egypt (Exodus 2:23-25; 3:7-8)**
+
+> "During that long period, the king of Egypt died. The Israelites groaned in their slavery and cried out, and their cry for help because of their slavery went up to God. God heard their groaning and he remembered his covenant... The LORD said, 'I have indeed seen the misery of my people in Egypt. I have heard them crying out... So I have come down to rescue them.'"
+
+Four hundred years. Generational swamp. No one alive remembered freedom. They couldn't free themselves. So they groaned. They cried out. And God's response: heard, remembered, looked, concerned. Then: "I have come down to rescue them." Not "they worked their way out." God came down.
+
+**Jonah in the Fish (Jonah 2:1-9)**
+
+> "From inside the fish Jonah prayed... 'In my distress I called to the LORD, and he answered me. From deep in the realm of the dead I called for help, and you listened to my cry... The engulfing waters threatened me, the deep surrounded me; seaweed was wrapped around my head... But you, LORD my God, brought my life up from the pit... Those who cling to worthless idols turn away from God's love for them... Salvation comes from the LORD.'"
+
+From inside the ultimate swamp—the belly of a fish—Jonah prays. He names what he'd been doing: "clinging to worthless idols." The swamp is where you discover all your substitutes are worthless, and you cry out to God Himself.
+
+**Lazarus Raised from Death (John 11)**
+
+Lazarus got sick. His sisters sent urgent word to Jesus: "Lord, the one you love is sick." Jesus deliberately delayed. By the time He arrived, Lazarus had been dead four days. Both Mary and Martha confronted Him: "Lord, if you had been here, my brother would not have died."
+
+That's the swamp of grief. The delay felt like abandonment. But Jesus said, "This sickness will not end in death. No, it is for God's glory" (John 11:4). The delay had purpose. The swamp had purpose. Not arbitrary waiting, but preparation for resurrection. God's delays aren't God's denials.
+
+**David in the Cave (Psalm 142:1-7)**
+
+> "I cry aloud to the LORD; I lift up my voice to the LORD for mercy. I pour out before him my complaint; before him I tell my trouble... Look and see, there is no one at my right hand; no one is concerned for me. I have no refuge; no one cares for my life. I cry to you, LORD; I say, 'You are my refuge, my portion in the land of the living.'"
+
+David, hiding in a cave for his life, demonstrates brutal honesty. Vulnerable before God. No pretending. He names isolation, abandonment, desperation. And that honesty—that vulnerability—IS courage. The complaint IS the prayer.
 
 ---
 
