@@ -530,11 +530,54 @@ Oh, I will rise… I will rise.
 
 ### The Story Behind the Song
 
-I wrote this song sitting on my back porch at dawn. I hadn't slept. I'd spent the night wrestling with God, with myself, with everything I thought I believed. And as the sun came up, I grabbed my guitar—not to worship, but to lament. To tell the truth.
+I wrote this after my visit to Sawgrass Lake Park in St. Petersburg. The imagery of the gator floating, then diving, and returning to the surface reminded me of...well, me.  And the parallelism was dramatic.  But the song came AFTER the writing:
 
-The melody came first. Minor key, slow tempo. It felt like the swamp—heavy, dark, trudging. Each chord progression pulled downward, like feet sinking into muck. I didn't try to make it pretty. I let it be what it was: honest, raw, painful.
-
-And then the words poured out. Not pretty words. Not triumphant words. Honest words.
+>THIS is my swamp…
+>
+>My skin is thick and tough…
+>… so that I no longer have to be vulnerable to the pain that surrounds me.
+>
+>My fighting skills are honed and advanced…
+>… so that I can aggressively and fiercely shred any foe that attacks me.
+>
+>I can submerge and hide for long periods of time…
+>… to avoid uncomfortable confrontation.
+>
+>I can adapt to my surroundings here in my swamp…
+>…so that I can be…
+>…unaffected
+>…unmoved
+>…unshaken
+>…un-convicted
+>
+>…of what might otherwise appear to be a…
+>…murky
+>…dirty
+>…polluted environment.
+>
+>This is MY swamp…
+>
+>It is my sanctuary. It is my cocoon.
+>
+>It is…
+>…my death trap.
+>
+>I did not always live in my swamp.
+>In fact, I was not made to be able to survive in my swamp.
+>
+>I had to become…
+>…to adapt
+>…to adjust
+>…to evolve
+>
+>…into what I have become in order to survive the toxic conditions that exist in my swamp.
+>
+>This is my SWAMP…
+>
+>And only I can make the decision to continue dying here…
+>…or to choose life outside of my swamp.
+>
+>What’s it going to be?
 
 Words about feeling stuck. About prayers that go unanswered. About the exhaustion of maintaining an image. About the isolation of pretending. About the moment you finally admit you can't do this anymore.
 
@@ -542,13 +585,11 @@ When I finished, I sat there and wept. Not tears of relief. Tears of recognition
 
 I didn't know if I'd ever share it. It felt too raw. Too vulnerable. Too much like exposing the parts of myself I'd spent years hiding.
 
-But then I played it for a friend. Someone I trusted. Someone who'd walked their own swamp. And when I finished, they looked at me with tears in their eyes and said, "That's my story too."
+But then I shared it in my counseling sessions.
 
 That's when I realized: the swamp isn't as lonely as we think. It's crowded with honest people. And when one person has the courage to tell the truth, it gives others permission to tell theirs.
 
-So I recorded it. Shared it. And the response was overwhelming. Not because it's musically sophisticated (it's not). Not because it's lyrically clever (it's not). But because it's honest. And honesty resonates.
-
-People messaged me: "I thought I was the only one feeling this way." "I've been in the swamp for years and couldn't find words for it." "Thank you for telling the truth."
+So I posted it. And eventually hared it. And the response was overwhelming. Not because it's sophisticated (it's not). Not because it's lyrically clever (it's not). But because it's honest. And honesty resonates.
 
 That's the power of lament. It names what we're afraid to name. It gives voice to what we've been silencing. It tells the truth we've been avoiding.
 
