@@ -8,16 +8,6 @@
 
 ## Setting the Scene: The Parking Lot Confession
 
-It was a Sunday morning in the church parking lot. Services were over. The last stragglers were pulling out, honking goodbyes, discussing lunch plans. Inside, I'd just led the fifth service—guitar strapped across my chest, smile fixed in place, voice strong through every chorus. From the outside, everything looked perfect. The worship leader who had it all together.
-
-But now, alone in my car, I couldn't turn the key.
-
-The weight of the guitar strap still pressed into my shoulder—a phantom burden even after I'd set the instrument down. My throat was raw, not from singing, but from the effort of holding back what I really wanted to say. Five services of "God bless you" to people filing out, while inside I was screaming: *Does God even see me?*
-
-The church building had that specific smell—coffee, old hymnals, industrial carpet cleaner. It used to comfort me. Now it made me nauseous. A reminder of how many times I'd walked through those doors performing a role, maintaining an image, dying inside while looking alive outside.
-
-I sat there in silence. I couldn't turn on the radio. Couldn't face another worship song. Couldn't listen to another sermon podcast. The silence was oppressive, but the alternative was worse—more religious words I didn't believe, more spiritual platitudes I couldn't swallow.
-
 That's when I whispered it. The first honest prayer I'd prayed in months:
 
 *"God, I can't do this anymore."*
