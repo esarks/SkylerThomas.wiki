@@ -589,7 +589,7 @@ But then I shared it in my counseling sessions.
 
 That's when I realized: the swamp isn't as lonely as we think. It's crowded with honest people. And when one person has the courage to tell the truth, it gives others permission to tell theirs.
 
-So I posted it. And eventually hared it. And the response was overwhelming. Not because it's sophisticated (it's not). Not because it's lyrically clever (it's not). But because it's honest. And honesty resonates.
+So I posted it. And eventually shared it. And the response was overwhelming. Not because it's sophisticated (it's not). Not because it's lyrically clever (it's not). But because it's honest. And honesty resonates.
 
 That's the power of lament. It names what we're afraid to name. It gives voice to what we've been silencing. It tells the truth we've been avoiding.
 
