@@ -226,31 +226,135 @@ But here's what I didn't know then: Writing that song WAS the resurrection begin
 
 Dying does change everything. Because it's the only way to truly live."
 
-**Reflections for the Road (1-2 pages):**
-
-- What in you needs to die? What are you clinging to that God might be asking you to release?
-- What's your Saturday? Where are you stuck between death and resurrection?
-- Read Romans 6:1-14. What does it mean that you've already died with Christ?
-- What would resurrection look like for you? Not going back to the old life, but being raised to a new one?
-
-**Practice: The Burial Prayer**
-
-Find a quiet place. Bring something that represents what needs to die—an old journal, a symbol of a role you've outgrown, a picture of a dream you're surrendering.
-
-Hold it. Acknowledge it. Thank God for it, even.
-
-Then, pray a burial prayer:
-"God, I surrender this. I let it die. I trust You to resurrect what's meant to live and to bury what's meant to stay dead. Amen."
-
-If possible, literally bury the object or put it away somewhere you won't see it. A physical act of release.
-
-**Closing Image:**
-
-The tomb. Silent. Dark. Waiting. Saturday—between death and resurrection. The most honest place to be.
-
-You're in the tomb. But you're not alone. And Sunday is coming.
-
 **Length:** 16-18 pages
+
+---
+
+## Reflections for the Road
+
+These aren't homework. They're invitations. Gentle questions to help you engage with the deaths you're facing—or avoiding.
+
+Take as much time as you need. Saturday can't be rushed. But it also can't be avoided.
+
+### Questions to Consider:
+
+1. **What in you needs to die? Name it specifically.**
+
+   Not in general terms. Not "my sin" or "my brokenness." What specifically needs to die?
+
+   Maybe it's a relationship that's become toxic. Maybe it's a dream that's become an idol. Maybe it's the version of yourself you've been clinging to—the capable one, the strong one, the one who has it all together.
+
+   Maybe it's your need to be right. Your need to control. Your need to perform.
+
+   Name it. Write it down. Look at it. Acknowledge: This has to die.
+
+2. **What are you afraid of losing if it dies?**
+
+   Be brutally honest. Death feels like loss because it is loss. What will you lose if this thing dies?
+
+   Approval? Security? Identity? The future you planned? The person you thought you were?
+
+   Name the fear. Don't minimize it. Don't spiritualize it. Just name it.
+
+   Then ask: Is what I'm afraid of losing actually life? Or is it just familiar death?
+
+3. **What's your Saturday? Where are you stuck between death and resurrection?**
+
+   Maybe something has already died—a marriage, a ministry, a certainty, a self—and you're in the tomb. Between the death and whatever comes next.
+
+   Saturday is disorienting. You can't go back to Friday (that life is dead). You can't see Sunday yet (resurrection is still hidden). You're just... waiting.
+
+   If you're in Saturday, name it. You're not stuck. You're in passage. The tomb is part of the journey.
+
+4. **Read Romans 6:1-14 slowly. What does it mean that you've already died with Christ?**
+
+   Paul says you've already been crucified, buried, and raised with Christ. Past tense. Already happened.
+
+   So why does dying still feel so hard?
+
+   Because you're living into a reality that's already true. You've died. Now you get to keep choosing that death daily—dying to the old self, the false self, the self that's separated from God.
+
+   What would it look like to live as someone who's already died? What would you let go of? What would you stop protecting?
+
+5. **What would resurrection look like for you?**
+
+   Not going back to the old life. Not returning to what was. But being raised to something new.
+
+   You can't orchestrate resurrection. You can't force it. But you can imagine it. You can hope for it.
+
+   What new life might God be bringing out of this death? What new self might emerge from this tomb?
+
+---
+
+## Practice: The Burial Prayer
+
+Find a quiet place. Somewhere you can be honest. Somewhere you can grieve.
+
+Bring something that represents what needs to die. Maybe:
+- An old journal from a season you're releasing
+- A symbol of a role you've outgrown
+- A picture of a dream you're surrendering
+- An object that represents the false self you've been performing
+
+Hold it. Look at it. Acknowledge it.
+
+Thank God for it, even. For what it was. For what it taught you. For how it protected you when you needed protection.
+
+Then say out loud:
+
+**"God, I'm letting this die. I'm releasing it. I'm surrendering it to You."**
+
+Pause. Breathe. Let yourself feel the weight of it.
+
+Then pray this burial prayer:
+
+**"God, I surrender this. I let it die. I trust You to resurrect what's meant to live and to bury what's meant to stay dead. I trust that Saturday doesn't last forever. I trust that You are making all things new. Amen."**
+
+If possible, literally bury the object. Or put it away somewhere you won't see it—a box in the closet, a drawer you don't open. A physical act of release.
+
+You've named the death. You've released it. Now you wait. In the tomb. On Saturday.
+
+But you're not alone. And Sunday is coming.
+
+---
+
+## Closing Image: The Tomb
+
+The tomb. Silent. Dark. Waiting.
+
+Saturday—the day between death and resurrection. The most honest place to be.
+
+You've died. Or something in you has died. Or something needs to die and you're finally letting it.
+
+And now you're here. In the dark. In the silence. In the waiting.
+
+It doesn't feel like grace. It feels like loss. It feels like the end.
+
+But here's what the tomb teaches: Death is not the end. It's passage.
+
+Jesus spent Saturday in the grave. Silent. Still. Hidden.
+
+The disciples spent Saturday in despair, thinking it was over. Thinking Friday's death was final.
+
+They didn't know Sunday was coming. They couldn't see resurrection from inside Saturday.
+
+Neither can you.
+
+But it's coming anyway.
+
+The tomb is dark, but it's not empty. God is there. In the silence. In the waiting. In the dying.
+
+And God is the God who raises the dead.
+
+So you wait. You grieve. You trust.
+
+You let what needs to die stay dead.
+
+And you keep your face turned toward Sunday—toward resurrection you can't yet see but believe is coming.
+
+Because dying changes everything.
+
+And Sunday always comes.
 
 ---
 

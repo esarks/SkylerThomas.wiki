@@ -137,11 +137,13 @@ Don't lie to readers. Saying yes to God is costly:
 - It might cost you your plans
 - It might cost you everything
 
-Tell the stories:
-- Peter leaving his nets (Luke 5:11) - cost him his livelihood
-- Matthew leaving his tax booth (Matthew 9:9) - cost him his career
-- The disciples following Jesus (Mark 10:28-30) - cost them everything, but they gained everything
-- Paul on the Damascus Road (Acts 9) - cost him his identity, his community, his certainty
+**Peter leaving his nets (Luke 5:11)** - He was a fisherman. It wasn't just his job; it was his family business, his identity, his father's legacy. After a miraculous catch of fish, Jesus said, "Follow me." And Peter "left everything and followed him." Everything. The boats. The business. The security. The known future. He walked away from his livelihood—not because he had a backup plan, but because Jesus called.
+
+**Matthew leaving his tax booth (Matthew 9:9)** - Tax collectors were despised collaborators with Rome, but they made excellent money. Matthew had wealth, status (however hated), and financial security. Jesus said two words: "Follow me." And Matthew "got up and followed him." He abandoned his career mid-transaction. No two-week notice. No severance package. No retirement plan. He left the money on the table—literally—and walked away.
+
+**The disciples following Jesus (Mark 10:28-30)** - Peter says to Jesus, "We have left everything to follow you!" And he's not exaggerating. Homes. Families. Income. Security. Plans. Dreams. Everything. Jesus doesn't deny the cost. He acknowledges it: "Truly I tell you, no one who has left home or brothers or sisters or mother or father or children or fields for me and the gospel will fail to receive a hundred times as much in this present age... and in the age to come eternal life." They lost everything. But they gained everything that actually matters.
+
+**Paul on the Damascus Road (Acts 9)** - Saul was a Pharisee—elite, educated, zealous. He had status in the Jewish community, a clear mission (persecuting Christians), and absolute certainty he was serving God. Then Jesus appeared in blinding light and said, "Why do you persecute me?" In that moment, everything Saul knew shattered. His identity (persecutor became apostle). His community (from Pharisee to outcast). His certainty (from "I know I'm right" to "I was blind"). Saying yes to Jesus cost Paul everything he'd built his life on. He became an enemy to his former friends and spent the rest of his life suffering for the gospel.
 
 Saying yes to Jesus cost Jesus's first followers their lives—literally. Most of them died as martyrs.
 
