@@ -443,7 +443,7 @@ He promises soul rest and "the unforced rhythms of grace." Not more striving, bu
 
 ---
 
-## The Wayfarer Moment: Blessed in the Swamp
+## The Wayfarer Moment
 
 This is the shift. The insight. The grace-moment that changes everything.
 
@@ -500,9 +500,9 @@ That admission—that raw honesty—isn't defeat. It's the doorway to being trul
 
 ---
 
-## Song Integration: "I Will Rise"
+## Song Integration
 
-### Full Song Lyrics
+### Full Song Lyrics: "I Will Rise"
 
 **[Verse 1]**
 I built these walls, I learned to fight,
