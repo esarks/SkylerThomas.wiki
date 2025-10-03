@@ -53,7 +53,13 @@ Once I did see it, I didn't make an immediate decision. That took a while. But e
 
 The road stops here.
 
-Like the Velveteen Rabbit, change doesn't happen all at once. It's not like we make a decision and from that moment on everything in our life changes. Well it does, but that might be an oversimplification. It took many rounds. I fought some...reality fought back. But there were some what I would call watershed moments. Some of these I'll describe in future chapters.
+Like the Velveteen Rabbit, change doesn't happen all at once.
+
+> "It doesn't happen all at once," said the Skin Horse. "You become. It takes a long time. That's why it doesn't happen often to people who break easily, or have sharp edges, or who have to be carefully kept. Generally, by the time you are Real, most of your hair has been loved off, and your eyes drop out and you get loose in the joints and very shabby. But these things don't matter at all, because once you are Real you can't be ugly, except to people who don't understand."
+>
+> — Margery Williams, *The Velveteen Rabbit*
+
+It's not like we make a decision and from that moment on everything in our life changes. Well it does, but that might be an oversimplification. It took many rounds. I fought some...reality fought back. But there were some what I would call watershed moments. Some of these I'll describe in future chapters.
 
 The road ends here.
 My choice is simple:
