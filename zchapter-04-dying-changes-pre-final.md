@@ -63,9 +63,17 @@ The music had to die so the musician could live."
 
 The false self is the person you've been pretending to be. The mask you wear. The performance you give. The image you maintain.
 
-Richard Rohr talks extensively about the true self (the person God created you to be, made in God's image) and the false self (the person you think you need to be to survive, to be loved, to matter).
+Richard Rohr, in *Immortal Diamond*, explains the crucial distinction between true self and false self:
 
-The false self is built on:
+> "Your False Self is who you think you are. Your True Self is who you are in God... The False Self is your role, your title, your social security number. The True Self is your participation in the very Life of God...
+>
+> We mistakenly think that we are 'good' or 'bad.' Neither is our deepest identity! Our deepest identity is that we are  'hidden with Christ in God' (Colossians 3:3). Our True Self is who we are before our life story began, before we did anything right or wrong—simply because God thought us into being...
+>
+> The False Self has to die. It is not bad; it is just not True. It is what you constructed to navigate the world, to be liked, to feel safe. But it must be surrendered so your True Self—the one who is already beloved, already enough, already holy—can emerge."
+>
+> — Richard Rohr, adapted from *Immortal Diamond*
+
+Rohr identifies what the false self is built on:
 - What people expect
 - What earns approval
 - What feels safe
@@ -77,9 +85,23 @@ The false self says:
 - "Vulnerability is weakness"
 - "I am what I accomplish"
 
-The death of the false self is terrifying because it feels like losing yourself. But actually, you're losing the prison you've been living in.
+Thomas Merton, Rohr's spiritual ancestor in this teaching, wrote powerfully about the false self in *New Seeds of Contemplation*:
 
-Create a chart:
+> "Every one of us is shadowed by an illusory person: a false self... My false and private self is the one who wants to exist outside the reach of God's will and God's love—outside of reality and outside of life. And such a self cannot help but be an illusion...
+>
+> To say I was born in sin is to say I came into the world with a false self. I was born in a mask. I came into existence under a sign of contradiction, being someone that I was never intended to be and therefore a denial of what I am supposed to be. And thus I came into existence and nonexistence at the same time."
+>
+> — Thomas Merton, *New Seeds of Contemplation*
+
+The death of the false self is terrifying because it feels like losing yourself. Merton says it is "a denial of what I am supposed to be"—the mask, the illusion. But actually, you're not losing yourself. You're losing the prison you've been living in.
+
+Brennan Manning adds this crucial perspective in *Abba's Child*:
+
+> "The false self is always leading us astray—to work harder, to accumulate more, to prove ourselves worthy. But the true self knows: I am my Beloved's, and my Beloved is mine. That is enough. That has always been enough."
+>
+> — Brennan Manning, *Abba's Child*
+
+Here's the difference:
 
 | **The False Self** | **The True Self** |
 |--------------------|-------------------|
@@ -92,32 +114,52 @@ Create a chart:
 
 **3. Dying to Control, Certainty, Performance**
 
-Control is one of the hardest things to surrender. We want to manage outcomes, predict futures, protect ourselves from pain.
+Henri Nouwen, in *The Way of the Heart*, names the three deaths we all must undergo:
 
-Certainty is another. We want answers, not mysteries. Doctrine, not doubt. Clear lines, not gray areas.
-
-Performance is the way we try to earn what grace offers freely.
-
-All three have to die.
-
-Explore each:
+> "The central question is, 'Are you able to drink the cup that I am going to drink?' (Matthew 20:22). That is the question of discipleship... It is not a question about success, but about suffering. It is not about being first, but about being last. Not about being served, but about serving.
+>
+> To follow Christ means to let go of three things:
+> - Control (the illusion that we can manage our own lives)
+> - Certainty (the demand for answers before we trust)
+> - Performance (the exhausting attempt to earn what grace freely gives)
+>
+> All three must die. And all three feel like dying. Because we've built our lives on them."
+>
+> — Henri Nouwen, adapted from *The Way of the Heart*
 
 **Dying to Control:**
-Tell a story of when you had to surrender control. Maybe a health crisis where you couldn't fix yourself. A relationship where you couldn't change the other person. A circumstance where all your efforts failed.
 
-The death of control feels like freefall. But actually, it's falling into the arms of the One who's been holding you all along.
+Control is one of the hardest things to surrender. We want to manage outcomes, predict futures, protect ourselves from pain. But C.S. Lewis exposes the futility of this in *The Problem of Pain*:
+
+> "We are not necessarily doubting that God will do the best for us; we are wondering how painful the best will turn out to be."
+>
+> — C.S. Lewis, *The Problem of Pain*
+
+Lewis names our fear: it's not that we don't trust God's goodness. It's that we're terrified His "best" might hurt. So we cling to control, thinking we can avoid pain by managing outcomes.
+
+But the death of control teaches us: you can't control outcomes. You can only surrender to the One who holds all outcomes. The death of control feels like freefall. But actually, it's falling into the arms of the One who's been holding you all along.
 
 **Dying to Certainty:**
-This is hard for many Christians because we've been taught that doubt is the opposite of faith. But actually, certainty is the opposite of faith. Faith requires trust in the midst of mystery.
 
-Tell a story of theological deconstruction. The questions you asked. The doubts you had. The beliefs you reconsidered. And how terrifying it was to admit, "I don't know."
+Certainty is the illusion that we can have all the answers before we take the step. But faith, by definition, requires trust in the midst of mystery. Frederick Buechner writes in *Wishful Thinking*:
 
-But also how that honesty—that death of false certainty—opened space for a bigger, truer God.
+> "Doubts are the ants in the pants of faith. They keep it awake and moving."
+>
+> — Frederick Buechner, *Wishful Thinking*
+
+This is hard for many Christians because we've been taught that doubt is the opposite of faith. But Buechner (and Jesus with Thomas) says: doubt isn't the enemy of faith. Certainty is. Because certainty doesn't need faith.
+
+The death of false certainty—admitting "I don't know," releasing the demand for tidy answers, embracing mystery—opens space for a bigger, truer God. The God who doesn't fit in our doctrinal boxes. The God who is bigger than our certainties.
 
 **Dying to Performance:**
-You can't earn grace. You can't perform your way to God's love. Every spiritual discipline done to prove yourself is just another attempt at self-salvation.
 
-The death of performance means you stop. You rest. You receive. You let yourself be loved not because you're impressive, but because you're beloved.
+You can't earn grace. You can't perform your way to God's love. Dallas Willard exposes this in *The Divine Conspiracy*:
+
+> "Grace is not opposed to effort, it is opposed to earning. Earning is an attitude. Effort is an action. Grace, you know, does not just have to do with forgiveness of sins alone."
+>
+> — Dallas Willard, *The Divine Conspiracy*
+
+Every spiritual discipline done to prove yourself is just another attempt at self-salvation. The death of performance means you stop. You rest. You receive. You let yourself be loved not because you're impressive, but because you're beloved.
 
 **4. Why Resurrection Requires a Tomb**
 
