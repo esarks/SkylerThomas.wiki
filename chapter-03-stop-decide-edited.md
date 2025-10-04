@@ -11,7 +11,7 @@ Stop scrolling. Stop numbing. Stop pretending. Stop performing. Stop running fro
 
 Just. Stop.
 
-This chapter breaks format. It's urgent. Confrontational. Written partially in rap/spoken word style. Why? Because you can't keep doing this. You can't keep living in the swamp and pretending you're okay. You can't keep dying slow deaths and calling it "life."
+This chapter breaks format. It's urgent. Confrontational. The song is written in rap/spoken word style. Why? Because you can't keep doing this. You can't keep living in the swamp and pretending you're okay. You can't keep dying slow deaths and calling it "life."
 
 You're at a crossroads. And you have to choose.
 
