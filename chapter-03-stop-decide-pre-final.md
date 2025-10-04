@@ -344,81 +344,6 @@ Nothing external changed that night. But everything internal shifted. I'd made a
 
 ---
 
-## Song Integration
-
-### Song: "STOP!!! And Make a Decision"
-
-**(Intro)**
-Yo, I'm trapped in the noise, I'm lost in my mind,
-Skeletons creeping, they're crossing the line.
-Doubts keep spinning, I'm running in place,
-But I hear Your voice calling, cutting through the haze.
-
-**(Verse 1)**
-I can't fake it, no, I can't shake it,
-The pain in my chest, I just can't take it.
-Voices screaming, got me stuck in my head,
-Skeletons dancing where the angels once tread.
-
-What's sleek? What's weak? Who's real? Who's fake?
-I'm drowning in the questions I can't seem to shake.
-I'm shouting to the sky, "God, show me the way,
-I'm tired of the chaos; I'm begging You today."
-
-**(Hook)**
-STOP! Gotta make a decision,
-Your voice breaks through with a crystal vision.
-The fear fades out, now I see You're near,
-All I gotta do is turn and let You steer.
-
-**(Verse 2)**
-You said, "Lay it down, I'll carry the weight,
-Let Me take your struggle, it's never too late."
-Step by step, yeah, I'm walking the light,
-The chains fall off as I step in the fight.
-
-The lies I believed, now they crumble and fall,
-Your love lifts me higher, breaking through it all.
-I was lost in my shame, but You called my name,
-Now I'm running toward You, never the same.
-
-**(Hook)**
-STOP! Gotta make a decision,
-Your voice breaks through with a crystal vision.
-The fear fades out, now I see You're near,
-All I gotta do is turn and let You steer.
-
-**(Bridge)**
-Grace, grace, it's greater than sin,
-It pulls me from the darkness I was living within.
-Hell on Earth? That's the weight of my shame,
-But Heaven is Your love, now I'm praising Your name.
-
-You whispered to me, "Give me your pain,
-I'll take what's broken and make you whole again."
-Eternal peace, yeah, it's all that I need,
-So I follow Your voice, let it take the lead.
-
-**(Chorus)**
-Grace, grace, God's grace,
-Pulling me out of my darkest place.
-Grace, grace, it's a holy embrace,
-Now I'm running with Your love, set a brand-new pace.
-
-**(Outro)**
-So I STOP, and I make the decision,
-To follow Your path, walk the perfect vision.
-The shame is gone, my heart feels new,
-I'm stepping in faith, God, I'm trusting in You.
-
----
-
-### The Story Behind the Song
-
-The rhythm matters. The urgency matters. This isn't a calm, contemplative moment. This is a crisis point. The beat is your heartbeat, pounding, insisting: Choose. Now.
-
----
-
 ## Original Writing from the Blog
 
 I can't fake it
@@ -498,6 +423,89 @@ Grace, grace, God's grace,
 Grace that will pardon and cleanse within;
 Grace, grace, God's grace,
 Grace that is greater than all my sin!
+
+---
+
+## Song Integration
+
+This writing captures the chaos—the internal war of voices, the confusion, the desperate plea to God: "Please, help me... release me from the fray."
+
+And then that moment: "STOP!! And make a decision."
+
+That's God breaking through the noise. Not with a complex theological answer. Not with a three-step process. Just: STOP. Right now. Make a decision.
+
+The writing walks through the paralysis—the inability to sort it out, the confusion about who I am, the voices pulling me in every direction. It's raw. Frantic. Real.
+
+The rap song takes that same urgency and turns it into a declaration. The rhythm matters. The beat is relentless because the choice is urgent. You can't stay in the swamp forever. You can't live at the crossroads indefinitely. You have to choose.
+
+The writing is the internal struggle. The song is the external proclamation—STOP! Choose. Move.
+
+It's not about having all the answers. It's about making the decision to turn toward God even when everything in you is screaming confusion. The writing ends with grace. The song echoes it: "Grace, grace, God's grace, pulling me out of my darkest place."
+
+### Song: "STOP!!! And Make a Decision"
+
+**(Intro)**
+Yo, I'm trapped in the noise, I'm lost in my mind,
+Skeletons creeping, they're crossing the line.
+Doubts keep spinning, I'm running in place,
+But I hear Your voice calling, cutting through the haze.
+
+**(Verse 1)**
+I can't fake it, no, I can't shake it,
+The pain in my chest, I just can't take it.
+Voices screaming, got me stuck in my head,
+Skeletons dancing where the angels once tread.
+
+What's sleek? What's weak? Who's real? Who's fake?
+I'm drowning in the questions I can't seem to shake.
+I'm shouting to the sky, "God, show me the way,
+I'm tired of the chaos; I'm begging You today."
+
+**(Hook)**
+STOP! Gotta make a decision,
+Your voice breaks through with a crystal vision.
+The fear fades out, now I see You're near,
+All I gotta do is turn and let You steer.
+
+**(Verse 2)**
+You said, "Lay it down, I'll carry the weight,
+Let Me take your struggle, it's never too late."
+Step by step, yeah, I'm walking the light,
+The chains fall off as I step in the fight.
+
+The lies I believed, now they crumble and fall,
+Your love lifts me higher, breaking through it all.
+I was lost in my shame, but You called my name,
+Now I'm running toward You, never the same.
+
+**(Hook)**
+STOP! Gotta make a decision,
+Your voice breaks through with a crystal vision.
+The fear fades out, now I see You're near,
+All I gotta do is turn and let You steer.
+
+**(Bridge)**
+Grace, grace, it's greater than sin,
+It pulls me from the darkness I was living within.
+Hell on Earth? That's the weight of my shame,
+But Heaven is Your love, now I'm praising Your name.
+
+You whispered to me, "Give me your pain,
+I'll take what's broken and make you whole again."
+Eternal peace, yeah, it's all that I need,
+So I follow Your voice, let it take the lead.
+
+**(Chorus)**
+Grace, grace, God's grace,
+Pulling me out of my darkest place.
+Grace, grace, it's a holy embrace,
+Now I'm running with Your love, set a brand-new pace.
+
+**(Outro)**
+So I STOP, and I make the decision,
+To follow Your path, walk the perfect vision.
+The shame is gone, my heart feels new,
+I'm stepping in faith, God, I'm trusting in You.
 
 ---
 

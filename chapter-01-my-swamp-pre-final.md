@@ -215,9 +215,70 @@ That admission—that raw honesty—isn't defeat. It's the doorway to being trul
 
 ---
 
+## Original Writing from the Blog
+
+THIS is my swamp…
+
+My skin is thick and tough…
+… so that I no longer have to be vulnerable to the pain that surrounds me.
+
+My fighting skills are honed and advanced…
+… so that I can aggressively and fiercely shred any foe that attacks me.
+
+I can submerge and hide for long periods of time…
+… to avoid uncomfortable confrontation.
+
+I can adapt to my surroundings here in my swamp…
+…so that I can be…
+…unaffected
+…unmoved
+…unshaken
+…un-convicted
+
+…of what might otherwise appear to be a…
+…murky
+…dirty
+…polluted environment.
+
+This is MY swamp…
+
+It is my sanctuary. It is my cocoon.
+
+It is…
+…my death trap.
+
+I did not always live in my swamp.
+In fact, I was not made to be able to survive in my swamp.
+
+I had to become…
+…to adapt
+…to adjust
+…to evolve
+
+…into what I have become in order to survive the toxic conditions that exist in my swamp.
+
+This is my SWAMP…
+
+And only I can make the decision to continue dying here…
+…or to choose life outside of my swamp.
+
+What's it going to be?
+
+---
+
 ## Song Integration
 
-### Full Song Lyrics: "I Will Rise"
+I wrote this piece after visiting Sawgrass Lake Park in St. Petersburg, where I watched a gator floating in the murky water—sometimes visible, sometimes submerged, always waiting. The imagery struck me: that's exactly what I'd been doing. Floating in my own toxic environment, adapting to survive rather than choosing to leave.
+
+When I finished writing it, I sat there and wept. Not tears of relief. Tears of recognition. I'd finally told the truth. And somehow, that felt sacred.
+
+This raw writing became the foundation for the song "I Will Rise." The prose captures the moment of recognition—seeing the swamp for what it is, naming the adaptations I'd made to survive in it. But a song needed more than recognition. It needed movement. Hope. The decision to leave.
+
+So the song takes that brutal honesty about the swamp and adds what the writing couldn't yet say: the voice calling me out. The choice to step toward life. The declaration that I won't stay where shadows grow.
+
+The writing is the confession. The song is the response.
+
+### Song: "I Will Rise"
 
 **[Verse 1]**
 I built these walls, I learned to fight,
@@ -277,75 +338,6 @@ No turning back, I'm walking free,
 The past is gone, Your love in me.
 The past is gone, Your love in me.
 Oh, I will rise… I will rise.
-
-*Copyright © 2025 by SkylerThomas*
-
----
-
-### The Story Behind the Song
-
-I wrote this after my visit to Sawgrass Lake Park in St. Petersburg. The imagery of the gator floating, then diving, and returning to the surface reminded me of...well, me. The parallelism was dramatic. But the song came AFTER the writing.
-
----
-
-## Original Writing from the Blog
-
->THIS is my swamp…
->
->My skin is thick and tough…
->… so that I no longer have to be vulnerable to the pain that surrounds me.
->
->My fighting skills are honed and advanced…
->… so that I can aggressively and fiercely shred any foe that attacks me.
->
->I can submerge and hide for long periods of time…
->… to avoid uncomfortable confrontation.
->
->I can adapt to my surroundings here in my swamp…
->…so that I can be…
->…unaffected
->…unmoved
->…unshaken
->…un-convicted
->
->…of what might otherwise appear to be a…
->…murky
->…dirty
->…polluted environment.
->
->This is MY swamp…
->
->It is my sanctuary. It is my cocoon.
->
->It is…
->…my death trap.
->
->I did not always live in my swamp.
->In fact, I was not made to be able to survive in my swamp.
->
->I had to become…
->…to adapt
->…to adjust
->…to evolve
->
->…into what I have become in order to survive the toxic conditions that exist in my swamp.
->
->This is my SWAMP…
->
->And only I can make the decision to continue dying here…
->…or to choose life outside of my swamp.
->
->What's it going to be?
-
-When I finished writing this, I sat there and wept. Not tears of relief. Tears of recognition. I'd finally told the truth. And somehow, that felt sacred.
-
-I didn't know if I'd ever share it. It felt too raw. Too vulnerable. Too much like exposing the parts of myself I'd spent years hiding.
-
-But when I did share it, the response was overwhelming. Not because it's sophisticated. Not because it's lyrically clever. But because it's honest. And honesty resonates.
-
-That's the power of lament. It names what we're afraid to name. It gives voice to what we've been silencing.
-
-And in the telling, something shifts. The swamp doesn't disappear. But you're no longer alone in it.
 
 ---
 

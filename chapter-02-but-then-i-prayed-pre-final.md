@@ -268,7 +268,65 @@ And when we do, we discover something astonishing: God's been waiting for this p
 
 ---
 
+## Original Writing from the Blog
+
+I wrestle through the night. Rest evades my grasp. The burdens seem to multiply, mountains rising fast.
+
+Before my weary eyes, the avalanche descends. I find myself ensnared, with nowhere to transcend.
+
+In stasis I remain, frozen in my plight, caught within the shadows of an endless, silent night.
+
+I can't move another inch. Resignation takes its toll. Oh, I surrender now—I yield, my weary soul.
+
+**But then... I prayed.**
+
+Oh Lord, don't let the darkness take my life today.
+
+You promised, "Trust in Me." You said, "Lay your burdens down." Yet it seems the weight I bear is the cage that holds me bound.
+
+Wherever I may wander, there, I find my woe. Unlock the door before me, release the chains I know. Please, oh please, move that mountain, with just a swipe of Your hand.
+
+Today, I seek a fresh start. You've freed me from my bonds, yet as I gaze around me, I see a world of pain. Hope seems so elusive; my heart sinks in despair.
+
+What kind of God are You, when suffering reigns everywhere? Countless cry out in anguish, many will perish today. If You don't care for their plight, why should I hope in Your way?
+
+I wring my hands in grief for those I hold so dear. Doubts creep in my spirit and linger ever near.
+
+**But then... I prayed.**
+
+Place Your healing hand, Lord, upon my loved ones' souls. Let their pain be lifted, restore them, make them whole. If it is Your will, give new life a chance. Spare them from the grave, allow them one more dance.
+
+I falter time and again—no other way to say. I can't evade the truth; this mess I've made today. I'll fix it, take control, with my own two hands I'll strive, to navigate the chaos, to keep this hope alive.
+
+**But then... I prayed.**
+
+Oh God, let not my will, but Yours alone be done. I'll step aside in reverence and humbly seek Your sun. I'll ask, and seek, and knock, trusting You with all my strife. Regardless of the outcome, I'll remain within Your life.
+
+We're built for community, not meant to walk alone. The prayer of the righteous has power, great and known. Elijah, a man like us, prayed fervently for rain. For three long years and more, the skies withheld their grain. Then he prayed once more, and the heavens opened wide. With faith like his, may we receive the blessings You provide.
+
+May our prayers be faithful, diligent and true, that in the long, hard journey, we shine brightly in You.
+
+---
+
 ## Song Integration
+
+I wrote this prose in the middle of one of the longest seasons of my soul. Sleep had become impossible. My mind was a battlefield—every worry, every fear, every doubt staging an assault. I'd tried everything: deep breathing, reading Scripture, listening to worship music. Nothing helped.
+
+The burdens kept building. Mountains rising before my eyes. And then the avalanche—that moment when you realize you're not just overwhelmed; you're buried. Frozen. Unable to move in any direction.
+
+I'd like to tell you I immediately turned to prayer. But I didn't. I wrestled. I tried to solve it myself. I ran through mental calculations—if this, then that; if I just...
+
+But every solution led to a dead end. And I found myself in a place I'd never been before: complete resignation. "I can't fix this. I can't even manage this. I have nothing."
+
+That's when I prayed. Not a beautiful prayer. Just a cry: "God, don't let the darkness take my life today."
+
+And something shifted. Not externally—the circumstances were exactly the same. But internally, a presence. A nearness. A voice that didn't speak in words but communicated in comfort: *I'm here. You're not alone. I've got you.*
+
+This raw writing captures the pattern I kept discovering: the wrestling, the trying to fix it myself, the eventual resignation, and then—finally—prayer. Not the polished prayers I'd been taught. Desperate prayers. Honest prayers. Prayers that admitted I had nothing left.
+
+The song grew out of this recognition. The prose walks through the valleys—the night, the avalanche, the stasis, the resignation. But the song adds what happened next: "But then I prayed." That refrain became my lifeline. In different swamps, with different burdens, the turning point was always the same.
+
+The song is the testimony. Not that prayer magically fixes everything, but that prayer connects us to the One who is present—even when we can't feel Him, and especially then.
 
 ### Song: "But Then I Prayed"
 
@@ -330,64 +388,6 @@ But then I prayed, and You were near,
 Your light of hope erased my fear.
 
 ---
-
-### The Story Behind the Song
-
-The song was an outgrowth of the blog post below—a yearning for greater and more meaningful prayers. Not the kind of prayers we've been taught to recite, polished and theologically correct, but prayers that actually connect us to God in our deepest need. Prayers that are raw, honest, and desperate. Prayers that acknowledge our utter dependence rather than masking our struggles with religious language. I was longing for the kind of prayer that breaks through the noise of our anxieties and meets God in the reality of our pain—the kind that moves beyond performance and into genuine relationship.
-
-I wrote this song in the middle of one of the longest seasons of my soul. Sleep had become impossible. My mind was a battlefield—every worry, every fear, every doubt staging an assault. I'd tried everything: deep breathing, reading Scripture, listening to worship music. Nothing helped.
-
-The burdens kept building. Mountains rising before my eyes. And then the avalanche—that moment when you realize you're not just overwhelmed; you're buried. Frozen. Unable to move in any direction.
-
-I'd like to tell you I immediately turned to prayer. But I didn't. I wrestled. I tried to solve it myself. I ran through mental calculations—if this, then that; if I just...
-
-But every solution led to a dead end. And I found myself in a place I'd never been before: complete resignation. "I can't fix this. I can't even manage this. I have nothing."
-
-That's when I prayed. Not a beautiful prayer. Just a cry: "God, don't let the darkness take my life today."
-
-And something shifted. Not externally—the circumstances were exactly the same. But internally, a presence. A nearness. A voice that didn't speak in words but communicated in comfort: *I'm here. You're not alone. I've got you.*
-
-The song poured out after that. Because I recognized the pattern: I'd been here before. In different swamps, with different burdens. And every time, the turning point was the same: *But then I prayed.*
-
-Not because prayer is magic, but because prayer connects us to the One who is present—even when we can't feel Him, and especially then.
-
-## Original Writing from the Blog
-
-I wrestle through the night. Rest evades my grasp. The burdens seem to multiply, mountains rising fast.
-
-Before my weary eyes, the avalanche descends. I find myself ensnared, with nowhere to transcend.
-
-In stasis I remain, frozen in my plight, caught within the shadows of an endless, silent night.
-
-I can't move another inch. Resignation takes its toll. Oh, I surrender now—I yield, my weary soul.
-
-**But then... I prayed.**
-
-Oh Lord, don't let the darkness take my life today.
-
-You promised, "Trust in Me." You said, "Lay your burdens down." Yet it seems the weight I bear is the cage that holds me bound.
-
-Wherever I may wander, there, I find my woe. Unlock the door before me, release the chains I know. Please, oh please, move that mountain, with just a swipe of Your hand.
-
-Today, I seek a fresh start. You've freed me from my bonds, yet as I gaze around me, I see a world of pain. Hope seems so elusive; my heart sinks in despair.
-
-What kind of God are You, when suffering reigns everywhere? Countless cry out in anguish, many will perish today. If You don't care for their plight, why should I hope in Your way?
-
-I wring my hands in grief for those I hold so dear. Doubts creep in my spirit and linger ever near.
-
-**But then... I prayed.**
-
-Place Your healing hand, Lord, upon my loved ones' souls. Let their pain be lifted, restore them, make them whole. If it is Your will, give new life a chance. Spare them from the grave, allow them one more dance.
-
-I falter time and again—no other way to say. I can't evade the truth; this mess I've made today. I'll fix it, take control, with my own two hands I'll strive, to navigate the chaos, to keep this hope alive.
-
-**But then... I prayed.**
-
-Oh God, let not my will, but Yours alone be done. I'll step aside in reverence and humbly seek Your sun. I'll ask, and seek, and knock, trusting You with all my strife. Regardless of the outcome, I'll remain within Your life.
-
-We're built for community, not meant to walk alone. The prayer of the righteous has power, great and known. Elijah, a man like us, prayed fervently for rain. For three long years and more, the skies withheld their grain. Then he prayed once more, and the heavens opened wide. With faith like his, may we receive the blessings You provide.
-
-May our prayers be faithful, diligent and true, that in the long, hard journey, we shine brightly in You.
 
 ## Reflections for the Road
 

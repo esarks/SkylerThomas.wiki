@@ -239,7 +239,80 @@ But slowly, painfully, I started to see: God wasn't destroying me. He was libera
 
 ---
 
+## Original Writing from the Blog
+
+THUMP thump...THUMP thump...thump... thump...thum
+
+I gasp for air
+This is it
+My last breath
+As I exhale slowly
+
+My eyelids close
+My vision fades
+Silence crashes into the room
+Like rolling thunder
+
+The walls melt
+Like ice cream on a hot summer day
+
+What is that noise?
+What is that blinding light?
+As the thin veil between this life and the next
+Is split from top to bottom
+
+Tick tock...Tick tock...tock...tock...toc
+
+*Chronos – time stops now*
+
+They're standing around me
+Some busy
+Some just watching
+
+And some…
+...aren't flesh and blood
+
+Who are they?
+These orbs of light
+Floating around my bed
+As if preparing me for flight
+Seeing if I am dead?
+Pulling me through the veil without a fight
+
+*Kairos – His time is now*
+
+"CLEAR!" ...&nbsp;BAMB!!!
+
+My head jerks back
+I'm thrust as if shot out of a canon
+I'm traveling through a tunnel
+Swirling flashes
+Faster...faster...at the speed of light
+I gasp for air
+The veil is sealed once again
+
+Where am I, now???
+
+Some things cannot be unseen...
+...unheard
+...unfelt
+
+And I will never be the same...because...
+
+Almost dying changes nothing
+Dying changes everything
+
+---
+
 ## Song Integration
+
+I wrote this piece trying to capture what it feels like when everything stops—when you're at the edge of life itself. The slowing heartbeat. The fading vision. The silence that crashes like thunder. I wanted to feel the moment when chronos time—clock time, our measured existence—finally stops.
+
+But as I sat with this writing, I realized it wasn't complete. Death is supposed to change us, but what comes after? The prose captured the dying moment, but a song could capture the transformation. What happens when you go through that death and discover it wasn't the end—it was the beginning? When the veil tears and you see what's on the other side?
+
+That's when "Dying Changes Everything" took shape. The heartbeat imagery became the song's pulse. The "tick tock" of time fading became the pre-chorus. And the silence that crashes? That became the moment when God's voice breaks through: "Child, you will be found."
+
+The song needed to go where the prose couldn't—from dying to rising. From the waters closing over to the Spirit lifting from the waters. From the last breath exhaled to heaven's holy breath filling new lungs.
 
 ### Song: "Dying Changes Everything"
 
@@ -320,38 +393,6 @@ Tick… tock… time is gone
 Eternal life has just begun
 Jesus, You're my only song
 Dying changed it all
-
----
-
-### The Story Behind the Song
-
----
-
-## Original Writing from the Blog
-
-THUMP thump...THUMP thump...thump... thump...thum
-
-I gasp for air
-This is it
-My last breath
-As I exhale slowly
-
-My eyelids close
-My vision fades
-Silence crashes into the room
-Like rolling thunder
-
-The walls melt
-Like ice cream on a hot summer day
-
-What is that noise?
-What is that blinding light?
-As the thin veil between this life and the next
-Is split from top to bottom
-
-Tick tock...Tick tock...tock...tock...toc
-
-*Chronos – time stops now*
 
 ---
 
