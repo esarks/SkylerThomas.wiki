@@ -213,9 +213,13 @@ Unpack every phrase:
 >
 > — Romans 6:3-4
 
-In Romans 6:3-4, Paul says we're baptized into Christ's death so we can be raised to new life. Baptism is a death ritual. You go under the water (death, burial), you come up out of the water (resurrection).
+Paul says we're baptized into Christ's death so we can be raised to new life. Baptism is a death ritual. You go under the water (death, burial), you come up out of the water (resurrection).
 
 Every Christian has already died. Already been buried. Already been raised. Now we're living into that reality.
+
+But here's what we must understand: this isn't a once-for-all event that happened when we were a child and never needs to happen again. The symbolic death in baptism points to an ongoing reality we live out across our entire lives. As we grow from childhood into adulthood, as we experience the complexities and harsh realities of life, we discover new layers of the false self that need to die. New illusions about God that need to be shattered. New areas of control we must surrender.
+
+The child who went under the water believed. The teenager questioned. The young adult faced new temptations. The adult confronted failure. The mature believer learned to let go. Each stage of life requires its own deaths, its own resurrections. We're not repeating salvation—we're living into the fullness of what that salvation means, layer by layer, death by death, resurrection by resurrection.
 
 ---
 
@@ -239,25 +243,87 @@ But slowly, painfully, I started to see: God wasn't destroying me. He was libera
 
 ### Song: "Dying Changes Everything"
 
-I wrote this song in the tomb. Between the death and the resurrection. On a Saturday.
+**Verse 1**
+I'm sinking deep, the waters rising
+Lost inside this broken place
+Breathing in the weight of silence
+Drowning in my own disgrace
+My eyes grow dim, my strength is failing
+Shadows closing all around
+But in the stillness I hear You whisper
+"Child, you will be found"
 
-Everything I'd built my life on had crumbled. My marriage was hanging by a thread. My ministry had imploded. My faith was in question. I didn't know who I was anymore.
+**Pre-Chorus**
+Tick tock… time fades out
+Your voice breaks through the doubt
 
-I sat with my guitar, and this song poured out. Not a triumphant resurrection song. A Saturday song. A tomb song. A 'I'm dying and I don't know if I'll ever live again' song.
+**Chorus**
+Almost dying changes nothing
+Dying changes everything
+I release the chains I'm clutching
+Now I rise on eagle's wings
+Spirit lifts me from the waters
+Breath of heaven fills my lungs
+In surrender I discover
+New life rising with the Son
 
-But here's what I didn't know then: Writing that song WAS the resurrection beginning. Admitting the death. Naming the loss. Trusting that somehow, in ways I couldn't see, God was making all things new.
+**Verse 2**
+The veil is torn, the light is breaking
+Your time has forever come
+Flames of mercy burn around me
+Pulling me to Kingdom's throne
+Grace like lightning strikes my spirit
+Love restores my heart again
+No more running, no more hiding
+I am free in Jesus' name
 
-Dying does change everything. Because it's the only way to truly live.
+**Pre-Chorus**
+Tick tock… time fades out
+Your voice breaks through the doubt
+
+**Chorus (Big)**
+Almost dying changes nothing
+Dying changes everything
+I release the chains I'm clutching
+Now I rise on eagle's wings
+Spirit lifts me from the waters
+Breath of heaven fills my lungs
+In surrender I discover
+New life rising with the Son
+
+**Bridge (Build)**
+I have crossed from death to life
+You're the fire, You're the light
+Nothing stands but Jesus Christ
+Dying changes everything
+*(Repeat as needed, rising each time)*
+
+**Verse 3**
+Now I stand, my chains are broken
+Every shadow swept away
+Hope is rising, faith has spoken
+Night has turned to brighter day
+I will sing of resurrection
+Testify to what You've done
+From the grave into Your glory
+All my battles now are won
+
+**Final Chorus / Tag**
+Almost dying changes nothing
+Dying changes everything
+I am living in Your presence
+Breathing heaven's holy breath
+
+**Outro (Soft, reflective)**
+Heartbeat slows.
+Tick… tock… time is gone
+Eternal life has just begun
+Jesus, You're my only song
+Dying changed it all
 
 ---
 
 ### The Story Behind the Song
-
-The music career I'd built—the identity I'd wrapped around myself like armor—had to die. Not because music was bad, but because I'd made it ultimate. I'd turned my gift into my god.
-
-When that idol crumbled, I thought I was losing everything. But I was actually being freed. The death of that false self—the performer, the one who needed applause to feel alive—made space for my true self to emerge.
-
-The song came from that place of surrender. From finally letting go of what I thought I needed to be and accepting who God created me to be.
 
 ---
 
