@@ -3,6 +3,9 @@
 
 ---
 
+[I Will Rise](https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3)
+
+
 Picture this: It's 2 AM on a Tuesday. You're lying on your bedroom floor because the bed feels too comfortable for how you feel inside. The ceiling fan circles overhead—same rotation, same sound it makes every night—but tonight it feels like mockery. Everything keeps spinning while you've been stuck for months. Maybe years.
 
 Your phone sits next to you, lit up with notifications you can't bring yourself to answer. Someone from church asking if you're okay because you missed small group again. A text from a friend sharing another worship song that's "really blessed" them. A reminder about the prayer you're supposed to lead next Sunday.
