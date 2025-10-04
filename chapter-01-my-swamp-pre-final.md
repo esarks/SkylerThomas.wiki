@@ -46,7 +46,7 @@ This isn’t only depression (though it might include that). It isn’t only spi
 
 ### The Abyss Within
 
-Henri Nouwen, writing from his own season of darkness, named what the swamp-dweller feels. He wrote in his secret journal during a period of severe depression:
+Henri Nouwen, writing from his own season of darkness, named what the swamp-dweller feels:
 
 > "There is a deep hole in your being, like an abyss. You will never succeed in filling that hole, because your needs are inexhaustible. You have to work around it so that gradually the abyss closes.
 >
@@ -74,9 +74,11 @@ The swamp demands honesty because you're too tired to lie anymore.
 
 ### The Impostor Dies in the Swamp
 
-Brennan Manning gave a name to what was happening: the impostor. The false self shaped by others' expectations rather than authentic inner promptings.
+Brennan Manning gave a name to what was happening:
 
-Manning writes that the impostor thrives in religious settings—churches reward the compliant, the performing, the image-maintaining. The impostor whispers: "If they knew the real you—the doubting, struggling, messy you—they'd reject you." So you hide. You perform. You maintain the image. And you die inside while looking alive outside.
+> "The impostor is the false self shaped by others' expectations rather than authentic inner promptings. The impostor thrives in religious settings—churches reward the compliant, the performing, the image-maintaining. The impostor whispers: 'If they knew the real you—the doubting, struggling, messy you—they'd reject you.' So you hide. You perform. You maintain the image. And you die inside while looking alive outside."
+>
+> — Brennan Manning, *Abba's Child*
 
 The impostor. That's who I'd been. Not intentionally deceitful, but shaped by expectations, driven by the need for approval, terrified of being truly known. I was the adult class leader who felt nothing. The small group leader giving advice I didn't believe. The Christian quoting Bible verses while drowning in doubt. The "strong one" who was actually drowning.
 
@@ -147,15 +149,9 @@ You're so tired. Moving takes energy you don't have. The swamp is terrible, but 
 
 Dallas Willard exposes why the swamp is so exhausting:
 
-> "The most important thing in your life is not what you do; it's who you become. And the person you become is the result of the thoughts you dwell on, the choices you make, and the character you cultivate.
+> "The most important thing in your life is not what you do; it's who you become. And the person you become is the result of the thoughts you dwell on, the choices you make, and the character you cultivate. But here's the problem: we cannot transform ourselves. We cannot make ourselves into the people we need to be. Every self-help program, every spiritual technique, every religious discipline—pursued as self-salvation—will fail. Not because the practices are bad, but because we're asking them to do something they cannot do: save us. Grace is not opposed to effort; it is opposed to earning. Earning is an attitude. Effort is an action. You cannot earn transformation by trying harder. But you can position yourself where transformation happens—in the stream of God's grace. The spiritual life is not about trying to be good enough for God. It's about learning to abide in God's goodness. Not striving to earn love, but learning to receive it. Not proving you're worthy, but trusting you're beloved."
 >
-> But here's the problem: we cannot transform ourselves. We cannot make ourselves into the people we need to be. Every self-help program, every spiritual technique, every religious discipline—pursued as self-salvation—will fail. Not because the practices are bad, but because we're asking them to do something they cannot do: save us.
->
-> Grace is not opposed to effort; it is opposed to earning. Earning is an attitude. Effort is an action. You cannot earn transformation by trying harder. But you can position yourself where transformation happens—in the stream of God's grace.
->
-> The spiritual life is not about trying to be good enough for God. It's about learning to abide in God's goodness. Not striving to earn love, but learning to receive it. Not proving you're worthy, but trusting you're beloved."
->
-> — Dallas Willard, adapted from *The Divine Conspiracy* and *The Great Omission*
+> — Dallas Willard, *The Divine Conspiracy* and *The Great Omission*
 
 Willard says: every self-salvation project fails because we're asking effort to do what only grace can do. Israel learned this after 400 years in the swamp of Egyptian slavery:
 
@@ -193,13 +189,9 @@ The impostor had become so integrated into my sense of self that killing the imp
 
 But there's something deeper happening in the swamp. Augustine, writing 1600 years ago looking back on his own swamp years, named it:
 
-> "You have made us for yourself, O Lord, and our hearts are restless until they rest in you.
+> "You have made us for yourself, O Lord, and our hearts are restless until they rest in you. I carried my shattered self through streets and squares looking for something to fill the void. I tried honor, I tried pleasure, I tried philosophy, I tried religion. I threw myself into each with desperate intensity, hoping it would finally satisfy. But nothing did. Nothing could. The soul is restless not because it lacks things, but because it lacks the One Thing. We are designed for God. Anything less—no matter how good, how noble, how religious—will leave us empty. The restlessness is a mercy. It's the soul refusing to settle for substitutes."
 >
-> I carried my shattered self through streets and squares looking for something to fill the void. I tried honor, I tried pleasure, I tried philosophy, I tried religion. I threw myself into each with desperate intensity, hoping it would finally satisfy. But nothing did. Nothing could.
->
-> The soul is restless not because it lacks things, but because it lacks the One Thing. We are designed for God. Anything less—no matter how good, how noble, how religious—will leave us empty. The restlessness is a mercy. It's the soul refusing to settle for substitutes."
->
-> — Augustine of Hippo, adapted from *Confessions*, Book 1
+> — Augustine of Hippo, *Confessions*
 
 Augustine tried everything—intellectual achievement, sexual pleasure, philosophical systems, even religious performance. None of it satisfied. He named the problem: the soul is restless not because it lacks things, but because it lacks the One Thing.
 
@@ -256,17 +248,9 @@ The swamp is your arena. Being honest about it—that's daring greatly.
 
 Richard Rohr teaches that there are two kinds of suffering:
 
-> "There are two kinds of suffering: necessary suffering and unnecessary suffering.
+> "There are two kinds of suffering: necessary suffering and unnecessary suffering. Unnecessary suffering is when you fight reality, blame others, stay in victimhood, and refuse to let the pain teach you. It's suffering that embitters rather than transforms. Necessary suffering is when you enter the pain consciously, asking 'What is this teaching me? How is this changing me? Where is God in this?' It's suffering you accept, not as punishment, but as the path of transformation. The same suffering—the same swamp, the same darkness, the same loss—can be either necessary or unnecessary. The difference isn't the suffering itself; it's how you engage it. Do you resist and stay stuck? Or do you enter it, trusting that on the other side is resurrection? Necessary suffering breaks you open. And that breaking is grace, because only the broken can be filled with God."
 >
-> Unnecessary suffering is when you fight reality, blame others, stay in victimhood, and refuse to let the pain teach you. It's suffering that embitters rather than transforms.
->
-> Necessary suffering is when you enter the pain consciously, asking 'What is this teaching me? How is this changing me? Where is God in this?' It's suffering you accept, not as punishment, but as the path of transformation.
->
-> The same suffering—the same swamp, the same darkness, the same loss—can be either necessary or unnecessary. The difference isn't the suffering itself; it's how you engage it. Do you resist and stay stuck? Or do you enter it, trusting that on the other side is resurrection?
->
-> Necessary suffering breaks you open. And that breaking is grace, because only the broken can be filled with God."
->
-> — Richard Rohr, adapted from *Falling Upward*
+> — Richard Rohr, *Falling Upward*
 
 Rohr asks: will you resist the swamp and become bitter, or enter it consciously, trusting resurrection is coming? Jesus demonstrated this in the story of Lazarus in John 11.
 
@@ -363,10 +347,11 @@ Not when we finally believed hard enough.
 
 In the swamp. In the muck. In the middle of our mess.
 
-This is the scandal of grace that C.S. Lewis captures:
+This is the scandal of grace:
 
 > "Fallen man is not simply an imperfect creature who needs improvement: he is a rebel who must lay down his arms. Laying down your arms, surrendering, saying you are sorry, realising that you have been on the wrong track and getting ready to start life over again from the ground up—that is the only way out of our 'hole.'
 >
+> — C.S. Lewis
 > This process of surrender—this movement full speed astern—is what Christians call repentance. Now repentance is no fun at all. It is something much harder than merely eating humble pie. It means unlearning all the self-conceit and self-will that we have been training ourselves into for thousands of years. It means drowning your old self.
 >
 > But here is the scandal and the glory: God comes to you in the muck. Not after you've cleaned yourself up. Not once you've proven yourself worthy. In the muck. While you're still a rebel. While you're still in the swamp. That's where grace finds you."

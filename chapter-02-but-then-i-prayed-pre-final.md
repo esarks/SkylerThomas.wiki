@@ -3,7 +3,7 @@
 
 **Opening Scene (2-3 pages):**
 
-It's 3 AM and sleep has become a stranger. You lie there in the dark, eyes wide open, counting the ways your life is unraveling. The relationship that's fracturing. The medical diagnosis that changed everything. The financial pressure that won't let up.
+It's 3 AM and sleep has become a stranger. You lie there in the dark, eyes wide open, counting the ways your life is unraveling. The relationship that's fracturing. The medical diagnosis that changed everything. The financial pressure that won't let up. The loss of a job because of your undoing.
 
 Your mind races through solutions. If I just... If they would... If this changes... If, if, if.
 
@@ -24,6 +24,7 @@ This is where breakthrough begins. Not through eloquence, but through desperatio
 Prayer in the swamp doesn’t look like prayer on the mountaintop. Mountaintop prayer is full of praise and gratitude, hands raised, voice strong. Swamp prayer is different.
 
 Swamp prayer is:
+
 - Groaning when words won't come (Romans 8:26)
 - Crying out instead of composing (Psalm 142:1)
 - Complaining honestly instead of pretending piously (the entire book of Lamentations)
@@ -32,6 +33,7 @@ Swamp prayer is:
 In the swamp, you learn that prayer isn't about saying the right things. It's about saying the real things.
 
 You learn to pray like:
+
 - **David in the cave**: "I cry aloud to the LORD... I pour out my complaint before him... no one cares for my life" (Psalm 142)
 - **Jesus in the garden**: "My Father, if it is possible, may this cup be taken from me" (Matthew 26:39)
 
@@ -57,9 +59,9 @@ And now you're sweating. And you can't handle it. And the problems aren't yieldi
 
 For me, it was the moment I realized I couldn't think my way out. I couldn't work my way out. I couldn't perform my way out. I'd tried everything in my toolkit, and nothing was working. The avalanche was descending, and I was frozen in place.
 
-Henri Nouwen, in *Life of the Beloved*, writes:
-
 > "The spiritual life is not a life before, after, or beyond our everyday existence. No, the spiritual life can only be real when it is lived in the midst of the pains and joys of the here and now."
+
+> - Henri Nouwen, in *Life of the Beloved*
 
 This is the paradox of the swamp: it's not where God is absent—it's where we finally stop pretending we don't need God. Nouwen spent years teaching at Harvard, presenting polished lectures on spirituality. But it was only when he left academia to serve people with intellectual disabilities at L'Arche that he learned what he'd been teaching. In the mess, in the vulnerability, in the daily grind of caring for those the world deemed "broken," he discovered that God meets us not in our competence but in our need. The swamp isn't punishment—it's invitation.
 
@@ -98,7 +100,11 @@ The Spirit works for God's glory and my transformation—character growth (Galat
 
 This framework shifts prayer from "Will God give me what I want?" to "How is God already at work, and how can I cooperate?" It's not about getting God to do what we want. It's about aligning ourselves with what God is already doing.
 
-Richard Foster, in "Prayer: Finding the Heart's True Home," writes: "Real prayer comes not from gritting our teeth but from falling in love." The Three R's help us fall in love with God's work rather than our agenda.
+> "Real prayer comes not from gritting our teeth but from falling in love."
+>
+> — Richard Foster, *Prayer: Finding the Heart's True Home*
+
+The Three R's help us fall in love with God's work rather than our agenda.
 
 God always says "Yes" to this kind of prayer. Yes, I'm present in your reality. Yes, I'll work through your response. Yes, I'll produce results for my glory and your good.
 
@@ -115,7 +121,11 @@ The phrase "but then I prayed" marks that hinge.
 
 The circumstances don't immediately change. The storm doesn't instantly calm. The problem doesn't magically resolve. But something shifts internally.
 
-Brené Brown talks about the importance of naming our emotions, of bringing them into the light rather than stuffing them in the dark. She writes: "We can't selectively numb emotions. When we numb the painful emotions, we also numb the positive emotions."
+Brené Brown talks about the importance of naming our emotions:
+
+> "We can't selectively numb emotions. When we numb the painful emotions, we also numb the positive emotions."
+>
+> — Brené Brown
 
 Prayer does something similar—but deeper. It doesn't just name the emotion; it offers it to God. It moves pain from isolation to communion. From "I'm alone in this" to "God, I'm bringing this to You."
 
@@ -189,7 +199,9 @@ The broken. The crushed. The desperate.
 
 This is the scandal of the gospel: God doesn't love us because we're strong. He loves us when we're weak. He doesn't come to the healthy; He comes to the sick (Mark 2:17).
 
-Tim Keller writes: "The gospel is this: We are more sinful and flawed in ourselves than we ever dared believe, yet at the very same time we are more loved and accepted in Jesus Christ than we ever dared hope."
+> "The gospel is this: We are more sinful and flawed in ourselves than we ever dared believe, yet at the very same time we are more loved and accepted in Jesus Christ than we ever dared hope."
+>
+> — Tim Keller
 
 We come to prayer not as those who have it all together, but as those who are falling apart. And that's exactly where God meets us.
 

@@ -55,9 +55,7 @@ The music had to die so the musician could live."
 
 ### 2. The Death of the False Self
 
-The false self is the person you've been pretending to be. The mask you wear. The performance you give. The image you maintain.
-
-Richard Rohr talks extensively about the true self (the person God created you to be, made in God's image) and the false self (the person you think you need to be to survive, to be loved, to matter).
+The false self is the person you've been pretending to be. The mask you wear. The performance you give. The image you maintain. Richard Rohr contrasts the true self (the person God created you to be, made in God's image) with the false self (the person you think you need to be to survive, to be loved, to matter).
 
 The false self is built on:
 - What people expect
