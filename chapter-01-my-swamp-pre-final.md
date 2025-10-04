@@ -27,7 +27,8 @@ The swamp is a place of disconnection. From God, from others, from ourselves. In
 
 - Do I feel connected? 
 - Do I even want to be connected anymore?
-- When do I feel most loved? When do I feel most unlovable?
+- When do I feel most loved?
+- When do I feel most unlovable?
 - When do the pieces of my life come together in congruence, rather than feeling like scattered fragments that don't fit?
 
 As far as I can tell, connection is life. Without it, we die—if not physically (though possibly), at least within. And yet, in the swamp, connection feels utterly elusive.
