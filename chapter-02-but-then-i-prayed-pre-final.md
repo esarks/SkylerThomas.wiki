@@ -125,9 +125,9 @@ The circumstances don't immediately change. The storm doesn't instantly calm. Th
 
 Brené Brown talks about the importance of naming our emotions:
 
-> "We can't selectively numb emotions. When we numb the painful emotions, we also numb the positive emotions."
+> "We can't selectively numb emotions. When we numb the painful emotions, we also numb the positive emotions. When we close our hearts to vulnerability, we close them to joy, belonging, creativity, empathy, and love. The armor we wear to protect ourselves from hurt also prevents us from feeling the very things that make us fully alive."
 >
-> — Brené Brown
+> — Brené Brown, adapted from *Daring Greatly*
 
 Prayer does something similar—but deeper. It doesn't just name the emotion; it offers it to God. It moves pain from isolation to communion. From "I'm alone in this" to "God, I'm bringing this to You."
 
@@ -171,9 +171,19 @@ These aren't tidy prayers. They're messy, raw, sometimes angry. And they're Scri
 
 Why? Because God wants truth more than performance. He wants relationship more than religion.
 
-As John Newton wrote: "I am not what I ought to be, I am not what I want to be... but still I am not what I once used to be, and by the grace of God I am what I am." Growth happens in honesty, not pretense.
+John Newton, the former slave trader who wrote "Amazing Grace," captured this tension:
+
+> "I am not what I ought to be, I am not what I want to be... but still I am not what I once used to be, and by the grace of God I am what I am."
+>
+> — John Newton
+
+Growth happens in honesty, not pretense.
 
 **Peter Sinking (Matthew 14:22-33):**
+
+> "Shortly before dawn Jesus went out to them, walking on the lake. When the disciples saw him walking on the lake, they were terrified... But Jesus immediately said to them: 'Take courage! It is I. Don't be afraid.' 'Lord, if it's you,' Peter replied, 'tell me to come to you on the water.' 'Come,' he said. Then Peter got down out of the boat, walked on the water and came toward Jesus. But when he saw the wind, he was afraid and, beginning to sink, cried out, 'Lord, save me!' Immediately Jesus reached out his hand and caught him."
+>
+> — Matthew 14:25-31
 
 Peter steps out of the boat, walking on water toward Jesus. For a moment, he's doing the impossible. Then he sees the wind, feels the waves, remembers how crazy this is—and he starts to sink.
 
@@ -189,7 +199,9 @@ That's the pattern. Not "get yourself together and then call on Jesus." But "cal
 
 ## Theological Anchor
 
-**Psalm 34:17-18** - "The righteous cry out, and the LORD hears them; he delivers them from all their troubles. The LORD is close to the brokenhearted and saves those who are crushed in spirit."
+> "The righteous cry out, and the LORD hears them; he delivers them from all their troubles. The LORD is close to the brokenhearted and saves those who are crushed in spirit."
+>
+> — Psalm 34:17-18
 
 Let this sink in slowly.
 
@@ -201,9 +213,9 @@ The broken. The crushed. The desperate.
 
 This is the scandal of the gospel: God doesn't love us because we're strong. He loves us when we're weak. He doesn't come to the healthy; He comes to the sick (Mark 2:17).
 
-> "The gospel is this: We are more sinful and flawed in ourselves than we ever dared believe, yet at the very same time we are more loved and accepted in Jesus Christ than we ever dared hope."
+> "The gospel is this: We are more sinful and flawed in ourselves than we ever dared believe, yet at the very same time we are more loved and accepted in Jesus Christ than we ever dared hope. This is the only kind of relationship that can truly change us—one where we're fully known and fully loved. When we grasp this, we can finally be honest about our brokenness without fear of rejection, because our acceptance doesn't depend on our goodness but on His grace."
 >
-> — Tim Keller
+> — Tim Keller, adapted from *The Meaning of Marriage*
 
 We come to prayer not as those who have it all together, but as those who are falling apart. And that's exactly where God meets us.
 
