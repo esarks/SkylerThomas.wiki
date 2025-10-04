@@ -19,17 +19,19 @@ Maybe it's your understanding of God—the tame, predictable, manageable God you
 
 Something has to die. And you know it. But knowing it and accepting it are very different things.
 
-Paint a specific scene: Maybe it's you in a counseling session, finally admitting out loud that the ministry you've poured your life into is killing you. Or it's you on your knees in the bathroom, sobbing, because the marriage you thought would save you is ending. Or it's you staring at an email that changes everything—the job loss, the diagnosis, the betrayal.
-
 Death feels like defeat—like failure, like the end.
 
 But what if death is actually the beginning?
 
 "I died twice—once to my old self, once to my illusions about God. Both deaths were grace."
 
-Paul said it: "I have been crucified with Christ and I no longer live, but Christ lives in me" (Galatians 2:20).
+> "I have been crucified with Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me."
+>
+> — Galatians 2:20
 
 Before resurrection, there must be a tomb.
+
+---
 
 ## Key Themes
 
@@ -43,9 +45,7 @@ Explore different kinds of death:
 - Death to control
 - Death to the life you planned so you can live the life God has for you
 
-Tell a personal story of one of these deaths. Make it specific, visceral, painful. Maybe:
-
-"The death of my music career felt like the death of myself. I'd poured everything into it—my identity, my worth, my purpose. When it crumbled, I didn't know who I was.
+The death of my music career felt like the death of myself. I'd poured everything into it—my identity, my worth, my purpose. When it crumbled, I didn't know who I was.
 
 I remember the night I finally admitted it was over. I was alone in my studio, looking at equipment I couldn't afford and songs that nobody wanted. I sat at the piano and couldn't play. Literally couldn't. My hands just sat on the keys.
 
@@ -53,7 +53,7 @@ And I whispered to God, 'If this is dying, I hate it.'
 
 But here's what I didn't understand then: God wasn't killing my music. He was killing my addiction to success. He was killing the idol I'd made of my gift. He was killing the version of me that needed applause to feel alive.
 
-The music had to die so the musician could live."
+The music had to die so the musician could live.
 
 ### 2. The Death of the False Self
 
@@ -91,21 +91,18 @@ Performance is the way we try to earn what grace offers freely.
 
 All three have to die.
 
-Explore each:
-
 **Dying to Control:**
-Tell a story of when you had to surrender control. Maybe a health crisis where you couldn't fix yourself. A relationship where you couldn't change the other person. A circumstance where all your efforts failed.
 
 The death of control feels like freefall. But actually, it's falling into the arms of the One who's been holding you all along.
 
 **Dying to Certainty:**
-This is hard for many Christians because we've been taught that doubt is the opposite of faith. But actually, certainty is the opposite of faith. Faith requires trust in the midst of mystery.
 
-Tell a story of theological deconstruction. The questions you asked. The doubts you had. The beliefs you reconsidered. And how terrifying it was to admit, "I don't know."
+This is hard for many Christians because we've been taught that doubt is the opposite of faith. But actually, certainty is the opposite of faith. Faith requires trust in the midst of mystery.
 
 But also how that honesty—that death of false certainty—opened space for a bigger, truer God.
 
 **Dying to Performance:**
+
 You can't earn grace. You can't perform your way to God's love. Every spiritual discipline done to prove yourself is just another attempt at self-salvation.
 
 The death of performance means you stop. You rest. You receive. You let yourself be loved not because you're impressive, but because you're beloved.
@@ -118,9 +115,15 @@ Jesus spent Saturday in the grave. Between the death on Friday and the resurrect
 
 Most of us live on Saturday. We've experienced death—of dreams, relationships, certainties, selves—and we're waiting in the tomb. We know about Easter Sunday theologically, but we're living in Saturday emotionally. The tomb is part of the journey. You can't skip from Friday to Sunday. But Saturday doesn't last forever.
 
+---
+
 ## Biblical Parallels
 
 **Jesus in Gethsemane (Luke 22:39-46):**
+
+> "Jesus went out as usual to the Mount of Olives, and his disciples followed him. On reaching the place, he said to them, 'Pray that you will not fall into temptation.' He withdrew about a stone's throw beyond them, knelt down and prayed, 'Father, if you are willing, take this cup from me; yet not my will, but yours be done.' An angel from heaven appeared to him and strengthened him. And being in anguish, he prayed more earnestly, and his sweat was like drops of blood falling to the ground."
+>
+> — Luke 22:39-46
 
 Jesus knows He's going to die. He's sweating blood, begging the Father, "If you are willing, take this cup from me."
 
@@ -132,17 +135,25 @@ That's the death that changes everything. The death of His will, His preference,
 
 And because Jesus died that death in the garden before He died the death on the cross, resurrection was possible.
 
-Explore what it means for us: What needs to die in us? What cup are we begging God to take away? And what would it mean to pray, "Not my will, but Yours"?
-
 **Paul's Testimony (1 Corinthians 15:31, Galatians 2:20, Philippians 3:7-11):**
 
 Paul talks about dying constantly.
 
-"I die daily" (1 Corinthians 15:31) - Every day, a death to self. Every day, a surrender.
+> "I face death daily—yes, just as surely as I boast about you in Christ Jesus our Lord."
+>
+> — 1 Corinthians 15:31
 
-"I have been crucified with Christ and I no longer live, but Christ lives in me" (Galatians 2:20) - The old Paul is dead. Saul, the persecutor, is gone. A new creation lives.
+Every day, a death to self. Every day, a surrender.
 
-"I consider everything a loss because of the surpassing worth of knowing Christ Jesus my Lord, for whose sake I have lost all things. I consider them garbage, that I may gain Christ" (Philippians 3:7-8).
+> "I have been crucified with Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me."
+>
+> — Galatians 2:20
+
+The old Paul is dead. Saul, the persecutor, is gone. A new creation lives.
+
+> "But whatever were gains to me I now consider loss for the sake of Christ. What is more, I consider everything a loss because of the surpassing worth of knowing Christ Jesus my Lord, for whose sake I have lost all things. I consider them garbage, that I may gain Christ and be found in him, not having a righteousness of my own that comes from the law, but that which is through faith in Christ—the righteousness that comes from God on the basis of faith. I want to know Christ—yes, to know the power of his resurrection and participation in his sufferings, becoming like him in his death, and so, somehow, attaining to the resurrection from the dead."
+>
+> — Philippians 3:7-11
 
 Paul had to die to:
 - His reputation (from respected Pharisee to rejected apostle)
@@ -154,7 +165,9 @@ But every death brought resurrection. Every loss brought gain. Every tomb preced
 
 **The Grain of Wheat (John 12:24):**
 
-"Very truly I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a single seed. But if it dies, it produces many seeds."
+> "Very truly I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a single seed. But if it dies, it produces many seeds."
+>
+> — John 12:24
 
 Jesus says this right before His own death. He's explaining the principle: Death is how life multiplies.
 
@@ -166,9 +179,13 @@ One death. Much fruit.
 
 What's the seed in your life that needs to fall and die? What are you clutching that needs to be buried so it can multiply?
 
+---
+
 ## Theological Anchor
 
-**Galatians 2:20** - "I have been crucified with Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me."
+> "I have been crucified with Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me."
+>
+> — Galatians 2:20
 
 Unpack every phrase:
 - **"I have been crucified with Christ"** - Past tense. It's already happened. When Christ died, you died. The old self, the false self, the self that's separated from God—dead.
@@ -177,9 +194,15 @@ Unpack every phrase:
 - **"The life I now live in the body"** - Still human. Still here. Still embodied. But transformed.
 - **"I live by faith in the Son of God, who loved me and gave himself for me"** - The foundation. Not your performance. His love. His sacrifice.
 
-Connect this to baptism: In Romans 6:3-4, Paul says we're baptized into Christ's death so we can be raised to new life. Baptism is a death ritual. You go under the water (death, burial), you come up out of the water (resurrection).
+> "Or don't you know that all of us who were baptized into Christ Jesus were baptized into his death? We were therefore buried with him through baptism into death in order that, just as Christ was raised from the dead through the glory of the Father, we too may live a new life."
+>
+> — Romans 6:3-4
+
+In Romans 6:3-4, Paul says we're baptized into Christ's death so we can be raised to new life. Baptism is a death ritual. You go under the water (death, burial), you come up out of the water (resurrection).
 
 Every Christian has already died. Already been buried. Already been raised. Now we're living into that reality.
+
+---
 
 ## The Wayfarer Moment
 
@@ -187,23 +210,21 @@ Every Christian has already died. Already been buried. Already been raised. Now 
 
 This is the scariest wayfarer moment yet. Because death feels like loss. Like failure. Like the end.
 
-But the wayfarer learns: Death is passage. The tomb isn’t the end; it’s the womb of new life. What feels like dying is actually being born.
+But the wayfarer learns: Death is passage. The tomb isn't the end; it's the womb of new life. What feels like dying is actually being born.
 
-Tell your story: What died in you that needed to die? How did you resist? How did you finally surrender? What resurrection came on the other side?
-
-Maybe: "I didn't want the old me to die. I liked him. He was successful. Respected. Put-together. Sure, he was exhausted and empty inside, but at least he looked good.
+I didn't want the old me to die. I liked him. He was successful. Respected. Put-together. Sure, he was exhausted and empty inside, but at least he looked good.
 
 When God started dismantling that version of me—taking away the platforms, the approval, the certainties—I fought. Hard. I was furious. I felt abandoned.
 
-But slowly, painfully, I started to see: God wasn't destroying me. He was liberating me. The old me was a prison. And He loved me too much to leave me there."
+But slowly, painfully, I started to see: God wasn't destroying me. He was liberating me. The old me was a prison. And He loved me too much to leave me there.
+
+---
 
 ## Song Integration
 
-**Full lyrics to "Dying Changes Everything"**
+### Song: "Dying Changes Everything"
 
-Tell the story of writing it. Maybe:
-
-"I wrote this song in the tomb. Between the death and the resurrection. On a Saturday.
+I wrote this song in the tomb. Between the death and the resurrection. On a Saturday.
 
 Everything I'd built my life on had crumbled. My marriage was hanging by a thread. My ministry had imploded. My faith was in question. I didn't know who I was anymore.
 
@@ -211,7 +232,45 @@ I sat with my guitar, and this song poured out. Not a triumphant resurrection so
 
 But here's what I didn't know then: Writing that song WAS the resurrection beginning. Admitting the death. Naming the loss. Trusting that somehow, in ways I couldn't see, God was making all things new.
 
-Dying does change everything. Because it's the only way to truly live."
+Dying does change everything. Because it's the only way to truly live.
+
+---
+
+### The Story Behind the Song
+
+The music career I'd built—the identity I'd wrapped around myself like armor—had to die. Not because music was bad, but because I'd made it ultimate. I'd turned my gift into my god.
+
+When that idol crumbled, I thought I was losing everything. But I was actually being freed. The death of that false self—the performer, the one who needed applause to feel alive—made space for my true self to emerge.
+
+The song came from that place of surrender. From finally letting go of what I thought I needed to be and accepting who God created me to be.
+
+---
+
+## Original Writing from the Blog
+
+THUMP thump...THUMP thump...thump... thump...thum
+
+I gasp for air
+This is it
+My last breath
+As I exhale slowly
+
+My eyelids close
+My vision fades
+Silence crashes into the room
+Like rolling thunder
+
+The walls melt
+Like ice cream on a hot summer day
+
+What is that noise?
+What is that blinding light?
+As the thin veil between this life and the next
+Is split from top to bottom
+
+Tick tock...Tick tock...tock...tock...toc
+
+*Chronos – time stops now*
 
 ---
 
@@ -342,4 +401,3 @@ Because dying changes everything.
 And Sunday always comes.
 
 ---
-

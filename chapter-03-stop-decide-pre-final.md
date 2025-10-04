@@ -11,7 +11,7 @@ Stop scrolling. Stop numbing. Stop pretending. Stop performing. Stop running fro
 
 Just. Stop.
 
-This chapter breaks format. It's urgent. Confrontational. Written partially in rap/spoken word style. Why? Because you can't keep doing this. You can't keep living in the swamp and pretending you're okay. You can't keep dying slow deaths and calling it "life."
+This chapter breaks format. It's urgent. Confrontational. The song is written in rap/spoken word style. Why? Because you can't keep doing this. You can't keep living in the swamp and pretending you're okay. You can't keep dying slow deaths and calling it "life."
 
 You're at a crossroads. And you have to choose.
 
@@ -27,7 +27,9 @@ You can't stay in the swamp forever. You physically can. People do. They build l
 
 And now you're at the moment Joshua described to Israel:
 
-"Choose for yourselves this day whom you will serve... But as for me and my household, we will serve the LORD" (Joshua 24:15).
+> "Choose for yourselves this day whom you will serve, whether the gods your ancestors served beyond the Euphrates, or the gods of the Amorites, in whose land you are living. But as for me and my household, we will serve the LORD."
+>
+> — Joshua 24:15
 
 Choose. This day. Whom you will serve.
 
@@ -51,7 +53,7 @@ I stewed in it for a time, working through my next steps. But eventually those I
 
 **1. The Paralysis of Neutrality**
 
-We like to think that not deciding is a safe middle ground—that we can wait, observe, keep our options open. But C.S. Lewis dismantles this illusion in *Mere Christianity*:
+We like to think that not deciding is a safe middle ground—that we can wait, observe, keep our options open. But C.S. Lewis dismantles this illusion:
 
 > "Christianity is a statement which, if false, is of no importance, and if true, of infinite importance. The one thing it cannot be is moderately important... I am trying here to prevent anyone saying the really foolish thing that people often say about Him: 'I'm ready to accept Jesus as a great moral teacher, but I don't accept His claim to be God.' That is the one thing we must not say. A man who was merely a man and said the sort of things Jesus said would not be a great moral teacher... You must make your choice. Either this man was, and is, the Son of God: or else a madman or something worse."
 >
@@ -60,6 +62,20 @@ We like to think that not deciding is a safe middle ground—that we can wait, o
 Lewis forces the issue: you can't stay neutral. Either Christ is who He says He is, or He isn't. Either you choose Him, or you choose something else. The middle ground doesn't exist.
 
 This applies to the swamp. You can't stay indefinitely in the place between drowning and swimming. Every day you don't choose to leave is a day you've chosen to stay. Neutrality is a myth. It's just another word for "status quo."
+
+Jesus said it plainly:
+
+> "Whoever is not with me is against me, and whoever does not gather with me scatters."
+>
+> — Matthew 12:30
+
+There is no neutral ground. The book of Revelation reinforces this:
+
+> "I know your deeds, that you are neither cold nor hot. I wish you were either one or the other! So, because you are lukewarm—neither hot nor cold, I am about to spit you out of my mouth."
+>
+> — Revelation 3:15-16
+
+God doesn't want your indecision. Your hedging. Your "let me think about it." He wants you. All of you. Now. Not because He's demanding. Because He's desperate for you to live.
 
 **2. The Cost of Comfort**
 
@@ -101,24 +117,30 @@ The decision this chapter demands isn't "work harder." It's "release your grip."
 
 **5. The Two Paths**
 
-The road stops here.
+The road turns into a "Y" here. But it's your choice.'
 
-Like the Velveteen Rabbit, change doesn't happen all at once.
+But like the Velveteen Rabbit, change doesn't happen all at once.
 
 > "It doesn't happen all at once," said the Skin Horse. "You become. It takes a long time. That's why it doesn't happen often to people who break easily, or have sharp edges, or who have to be carefully kept. Generally, by the time you are Real, most of your hair has been loved off, and your eyes drop out and you get loose in the joints and very shabby. But these things don't matter at all, because once you are Real you can't be ugly, except to people who don't understand."
 >
 > — Margery Williams, *The Velveteen Rabbit*
 
-It's not like we make a decision and from that moment on everything in our life changes. Well it does, but that might be an oversimplification. It took many rounds. I fought some...reality fought back. But there were some what I would call watershed moments. Some of these I'll describe in future chapters.
+It's not like we make a decision and from that moment on everything in our life changes. Well it does, but that might be an oversimplification. It took many rounds. I fought some...reality fought back. But there were some, what I would call watershed, moments. Some of these I'll describe in future chapters.
 
-The road ends here.
+The hard road to the swamp can end here.
 My choice is simple:
 Turn around and go back to the swamp,
 Or continue and take the path that leads to the water.
 
-But you can't stay here. You have to choose.
+This is your red pill moment. Like Neo facing Morpheus in *The Matrix*, you're being offered a choice that changes everything. The blue pill lets you return to comfortable illusion—stay in the swamp, keep performing, keep numbing, keep pretending everything is normal. You know the script. You've rehearsed the lines. The pain is familiar, manageable, predictable.
 
-**Path 1: Staying in the Swamp**
+The red pill shows you reality as it actually is—no filters, no pretense, no self-deception. It's the harder choice because truth burns away illusions. But it's also the only path to genuine freedom and transformation. Once you see reality clearly, you can't unsee it. Once you know the truth about your swamp, you can't go back to calling it normal.
+
+The choice is yours. No one can make it for you.
+
+You have to choose.
+
+**Path 1: Staying in the Swamp (the blue pill)**
 
 What you get if you choose to stay stuck:
 - Familiarity (you know this pain)
@@ -134,7 +156,7 @@ What you lose if you choose to stay stuck:
 
 "You'll keep showing up. Keep performing. Keep going through the motions. And one day you'll be 60, looking back at a life of perfect attendance and perfect performance, and you'll realize: you never actually lived. You played the part. You followed the script. You died a thousand small deaths and called it faithfulness."
 
-**Path 2: Stepping Toward the Water**
+**Path 2: Stepping Toward the Water (the red pill)**
 
 What you get if you choose grace:
 - Uncertainty (you don't know where this leads)
@@ -154,15 +176,7 @@ But you'll be alive. Actually alive. You'll know what it means to be loved for w
 
 You'll become who you were always meant to be."
 
-**6. Why Neutrality is a Myth**
-
-Jesus said, "Whoever is not with me is against me" (Matthew 12:30). Harsh? Maybe. But true.
-
-There is no neutral ground. Revelation 3:15-16: "I know your deeds, that you are neither cold nor hot. I wish you were either one or the other! So, because you are lukewarm—neither hot nor cold—I am about to spit you out of my mouth."
-
-God doesn't want your indecision. Your hedging. Your "let me think about it." He wants you. All of you. Now.
-
-Not because He's demanding. Because He's desperate for you to live.
+---
 
 ## Biblical Parallels
 
@@ -175,17 +189,45 @@ Don't lie to readers. Saying yes to God is costly:
 - It might cost you your plans
 - It might cost you everything
 
-**Peter leaving his nets (Luke 5:11)** - He was a fisherman. It wasn't just his job; it was his family business, his identity, his father's legacy. After a miraculous catch of fish, Jesus said, "Follow me." And Peter "left everything and followed him." Everything. The boats. The business. The security. The known future. He walked away from his livelihood—not because he had a backup plan, but because Jesus called.
+**Peter leaving his nets (Luke 5:11)**
 
-**Matthew leaving his tax booth (Matthew 9:9)** - Tax collectors were despised collaborators with Rome, but they made excellent money. Matthew had wealth, status (however hated), and financial security. Jesus said two words: "Follow me." And Matthew "got up and followed him." He abandoned his career mid-transaction. No two-week notice. No severance package. No retirement plan. He left the money on the table—literally—and walked away.
+> "So they pulled their boats up on shore, left everything and followed him."
+>
+> — Luke 5:11
 
-**The disciples following Jesus (Mark 10:28-30)** - Peter says to Jesus, "We have left everything to follow you!" And he's not exaggerating. Homes. Families. Income. Security. Plans. Dreams. Everything. Jesus doesn't deny the cost. He acknowledges it: "Truly I tell you, no one who has left home or brothers or sisters or mother or father or children or fields for me and the gospel will fail to receive a hundred times as much in this present age... and in the age to come eternal life." They lost everything. But they gained everything that actually matters.
+He was a fisherman. It wasn't just his job; it was his family business, his identity, his father's legacy. After a miraculous catch of fish, Jesus said, "Follow me." And Peter "left everything and followed him." Everything. The boats. The business. The security. The known future. He walked away from his livelihood—not because he had a backup plan, but because Jesus called.
 
-**Paul on the Damascus Road (Acts 9)** - Saul was a Pharisee—elite, educated, zealous. He had status in the Jewish community, a clear mission (persecuting Christians), and absolute certainty he was serving God. Then Jesus appeared in blinding light and said, "Why do you persecute me?" In that moment, everything Saul knew shattered. His identity (persecutor became apostle). His community (from Pharisee to outcast). His certainty (from "I know I'm right" to "I was blind"). Saying yes to Jesus cost Paul everything he'd built his life on. He became an enemy to his former friends and spent the rest of his life suffering for the gospel.
+**Matthew leaving his tax booth (Matthew 9:9)**
+
+> "As Jesus went on from there, he saw a man named Matthew sitting at the tax collector's booth. 'Follow me,' he told him, and Matthew got up and followed him."
+>
+> — Matthew 9:9
+
+Tax collectors were despised collaborators with Rome, but they made excellent money. Matthew had wealth, status (however hated), and financial security. Jesus said two words: "Follow me." And Matthew "got up and followed him." He abandoned his career mid-transaction. No two-week notice. No severance package. No retirement plan. He left the money on the table—literally—and walked away.
+
+**The disciples following Jesus (Mark 10:28-30)**
+
+> "Then Peter spoke up, 'We have left everything to follow you!' 'Truly I tell you,' Jesus replied, 'no one who has left home or brothers or sisters or mother or father or children or fields for me and the gospel will fail to receive a hundred times as much in this present age: homes, brothers, sisters, mothers, children and fields—along with persecutions—and in the age to come eternal life.'"
+>
+> — Mark 10:28-30
+
+Peter says to Jesus, "We have left everything to follow you!" And he's not exaggerating. Homes. Families. Income. Security. Plans. Dreams. Everything. Jesus doesn't deny the cost. He acknowledges it. They lost everything. But they gained everything that actually matters.
+
+**Paul on the Damascus Road (Acts 9)**
+
+> "As he neared Damascus on his journey, suddenly a light from heaven flashed around him. He fell to the ground and heard a voice say to him, 'Saul, Saul, why do you persecute me?' 'Who are you, Lord?' Saul asked. 'I am Jesus, whom you are persecuting,' he replied. 'Now get up and go into the city, and you will be told what you must do.'"
+>
+> — Acts 9:3-6
+
+Saul was a Pharisee—elite, educated, zealous. He had status in the Jewish community, a clear mission (persecuting Christians), and absolute certainty he was serving God. Then Jesus appeared in blinding light and said, "Why do you persecute me?" In that moment, everything Saul knew shattered. His identity (persecutor became apostle). His community (from Pharisee to outcast). His certainty (from "I know I'm right" to "I was blind"). Saying yes to Jesus cost Paul everything he'd built his life on. He became an enemy to his former friends and spent the rest of his life suffering for the gospel.
 
 Saying yes to Jesus cost Jesus's first followers their lives—literally. Most of them died as martyrs.
 
-We're not promised ease. We're promised presence. "I am with you always" (Matthew 28:20).
+We're not promised ease. We're promised presence:
+
+> "And surely I am with you always, to the very end of the age."
+>
+> — Matthew 28:20
 
 **The Bigger Cost of Saying No**
 
@@ -193,7 +235,9 @@ But here's the deeper truth: Saying no costs more.
 
 It costs you your life. Maybe not biologically. But spiritually. Emotionally. Existentially.
 
-Jesus said, "Whoever wants to save their life will lose it, but whoever loses their life for me will find it" (Matthew 16:25).
+> "For whoever wants to save their life will lose it, but whoever loses their life for me will find it."
+>
+> — Matthew 16:25
 
 The person who clings to control loses control. The person who protects their heart loses their heart. The person who plays it safe never truly lives.
 
@@ -203,21 +247,27 @@ Or you can risk everything and discover what life actually is.
 
 **The Israelites at the Red Sea (Exodus 14)**
 
+> "Moses answered the people, 'Do not be afraid. Stand firm and you will see the deliverance the LORD will bring you today... The LORD will fight for you; you need only to be still.' Then the LORD said to Moses, 'Why are you crying out to me? Tell the Israelites to move on. Raise your staff and stretch out your hand over the sea to divide the water so that the Israelites can go through the sea on dry ground.'"
+>
+> — Exodus 14:13-16
+
 Egypt's army behind them. Red Sea in front of them. Mountains on either side. They're trapped.
 
-And Moses says, "Do not be afraid. Stand firm and you will see the deliverance the LORD will bring you today" (Exodus 14:13).
+And Moses says, "Do not be afraid. Stand firm and you will see the deliverance the LORD will bring you today."
 
-Then God says to Moses, "Why are you crying out to me? Tell the Israelites to move on" (Exodus 14:15).
+Then God says to Moses, "Why are you crying out to me? Tell the Israelites to move on."
 
 Stop crying. Stop deliberating. Move.
-
-Then the famous command: "Raise your staff and stretch out your hand over the sea to divide the water" (Exodus 14:16).
 
 Moses had to raise his staff before the sea split. He had to move in obedience before he saw the miracle.
 
 That's the decision: Move. Before you see how it's going to work out. Move.
 
-**Peter Stepping Out of the Boat (Matthew 14:28-29)**
+**Peter Stepping Out of the Boat (Matthew 14:28-31)**
+
+> "'Lord, if it's you,' Peter replied, 'tell me to come to you on the water.' 'Come,' he said. Then Peter got down out of the boat, walked on the water and came toward Jesus. But when he saw the wind, he was afraid and, beginning to sink, cried out, 'Lord, save me!' Immediately Jesus reached out his hand and caught him."
+>
+> — Matthew 14:28-31
 
 Storm. Waves. Disciples terrified. Jesus walking on the water (because of course He is).
 
@@ -233,9 +283,15 @@ The point: He had to step before he knew it would hold him.
 
 **The Lame Man at Bethesda (John 5:1-9)**
 
+> "One who was there had been an invalid for thirty-eight years. When Jesus saw him lying there and learned that he had been in this condition for a long time, he asked him, 'Do you want to get well?' 'Sir,' the invalid replied, 'I have no one to help me into the pool when the water is stirred. While I am trying to get in, someone else goes down ahead of me.' Then Jesus said to him, 'Get up! Pick up your mat and walk.' At once the man was cured; he picked up his mat and walked."
+>
+> — John 5:5-9
+
 38 years this man had been paralyzed. Lying by the pool of Bethesda, waiting for healing.
 
 Jesus asks him the strangest question: "Do you want to get well?"
+
+Just like the sign in the doctors office that reads: "Do you want to be right?  Or do you want to get well?"
 
 Seems obvious. But Jesus knows: Sometimes we get comfortable with our paralysis. Sometimes we'd rather stay sick than face the risk of healing.
 
@@ -249,23 +305,29 @@ He chose. He stood. He walked.
 
 What about you?
 
+---
+
 ## Theological Anchor
 
-**Joshua 24:15** - "Choose for yourselves this day whom you will serve, whether the gods your ancestors served beyond the Euphrates, or the gods of the Amorites, in whose land you are living. But as for me and my household, we will serve the LORD."
+> "Choose for yourselves this day whom you will serve, whether the gods your ancestors served beyond the Euphrates, or the gods of the Amorites, in whose land you are living. But as for me and my household, we will serve the LORD."
+>
+> — Joshua 24:15
 
-Context: Israel is in the Promised Land. They've seen God's faithfulness. They've experienced miracles. They've been delivered from slavery, led through the wilderness, given a land.
+Israel is in the Promised Land. They've seen God's faithfulness. They've experienced miracles. They've been delivered from slavery, led through the wilderness, given a land.
 
 And Joshua, old and near death, gathers them and says: Choose. You have to choose.
 
 The gods of Egypt? The gods of the Amorites? Or the LORD?
 
-You'd think it's an obvious choice. But it's not. Because the gods of Egypt and Amorr offered something: Control. Power. Predictability. Fertility rites. Transactional religion. "Do this, get that."
+You'd think it's an obvious choice. But it's not. Because the gods of Egypt and Amorites offered something: Control. Power. Predictability. Fertility rites. Transactional religion. "Do this, get that."
 
 The LORD offered relationship. Covenant. Love. Grace. But also mystery. Holiness. A call to be different.
 
 Joshua doesn't force them. He just says: Choose. And then he makes his choice public: "As for me and my household, we will serve the LORD."
 
 That public declaration matters. Say it out loud: "I choose grace. I choose surrender. I choose God."
+
+---
 
 ## The Wayfarer Moment
 
@@ -275,79 +337,168 @@ The wayfarer stands at the crossroads. Two paths. Both real. Both possible.
 
 And the wayfarer chooses: "I don't know where this path leads. But I know Who's calling me. And I'm going."
 
-Tell your decision story. The specific moment when you stopped deliberating and started walking. Maybe:
+I didn't have a thunderbolt moment. I had a whisper moment. I was lying in bed, exhausted from another day of performing, and I just said quietly, "Okay. I'm done. I choose You. Even if it costs me everything. I choose You."
 
-"I didn't have a thunderbolt moment. I had a whisper moment. I was lying in bed, exhausted from another day of performing, and I just said quietly, 'Okay. I'm done. I choose You. Even if it costs me everything. I choose You.'
+Nothing external changed that night. But everything internal shifted. I'd made a decision. And wayfarers know: Once you choose the path, you start walking.
 
-Nothing external changed that night. But everything internal shifted. I'd made a decision. And wayfarers know: Once you choose the path, you start walking."
+---
 
 ## Song Integration
 
-This is where you include the actual spoken-word/rap verses from the original song. Format it differently—indented, maybe bold, rhythm visible on the page.
+### Song: "STOP!!! And Make a Decision"
 
-Example structure (use your actual lyrics):
+**(Intro)**
+Yo, I'm trapped in the noise, I'm lost in my mind,
+Skeletons creeping, they're crossing the line.
+Doubts keep spinning, I'm running in place,
+But I hear Your voice calling, cutting through the haze.
 
-**[BEAT DROPS]**
+**(Verse 1)**
+I can't fake it, no, I can't shake it,
+The pain in my chest, I just can't take it.
+Voices screaming, got me stuck in my head,
+Skeletons dancing where the angels once tread.
 
-**STOP! Right now, no more delay**
-**Can't keep living in the swamp another day**
-**You been sinking, thinking, waiting for a sign**
-**But the sign is this moment, this decision, this line**
+What's sleek? What's weak? Who's real? Who's fake?
+I'm drowning in the questions I can't seem to shake.
+I'm shouting to the sky, "God, show me the way,
+I'm tired of the chaos; I'm begging You today."
 
-**Grace is calling, can you hear the sound?**
-**Or you gonna keep your feet stuck in the ground?**
-**I know it's scary, I know it's hard**
-**But staying in the swamp will leave you scarred**
+**(Hook)**
+STOP! Gotta make a decision,
+Your voice breaks through with a crystal vision.
+The fear fades out, now I see You're near,
+All I gotta do is turn and let You steer.
 
-**Choose life, choose light, choose the narrow road**
-**Drop the weight, let go of the heavy load**
-**This ain't about religion, this ain't about a rule**
-**This is about surrender—letting God be God and grace be your fuel.**
+**(Verse 2)**
+You said, "Lay it down, I'll carry the weight,
+Let Me take your struggle, it's never too late."
+Step by step, yeah, I'm walking the light,
+The chains fall off as I step in the fight.
 
-**So what's it gonna be? You staying or you leaving?**
-**You drowning or you breathing? You doubting or believing?**
-**STOP!!! Make a decision, make it now, make it real**
-**Step toward the water, learn how grace can heal**
+The lies I believed, now they crumble and fall,
+Your love lifts me higher, breaking through it all.
+I was lost in my shame, but You called my name,
+Now I'm running toward You, never the same.
+
+**(Hook)**
+STOP! Gotta make a decision,
+Your voice breaks through with a crystal vision.
+The fear fades out, now I see You're near,
+All I gotta do is turn and let You steer.
+
+**(Bridge)**
+Grace, grace, it's greater than sin,
+It pulls me from the darkness I was living within.
+Hell on Earth? That's the weight of my shame,
+But Heaven is Your love, now I'm praising Your name.
+
+You whispered to me, "Give me your pain,
+I'll take what's broken and make you whole again."
+Eternal peace, yeah, it's all that I need,
+So I follow Your voice, let it take the lead.
+
+**(Chorus)**
+Grace, grace, God's grace,
+Pulling me out of my darkest place.
+Grace, grace, it's a holy embrace,
+Now I'm running with Your love, set a brand-new pace.
+
+**(Outro)**
+So I STOP, and I make the decision,
+To follow Your path, walk the perfect vision.
+The shame is gone, my heart feels new,
+I'm stepping in faith, God, I'm trusting in You.
+
+---
 
 ### The Story Behind the Song
 
-After the rap section, pause. Let it sit. Then write a paragraph:
+The rhythm matters. The urgency matters. This isn't a calm, contemplative moment. This is a crisis point. The beat is your heartbeat, pounding, insisting: Choose. Now.
 
-"The rhythm matters. The urgency matters. This isn't a calm, contemplative moment. This is a crisis point. The beat is your heartbeat, pounding, insisting: Choose. Now."
+---
 
 ## Original Writing from the Blog
 
-Help the reader process their own decision:
+I can't fake it
+I can't shake it
+I can't make them... go away
+The voices in my head screaming
+Skeletons I can't slay
 
-**What you're leaving:**
-- Control (or the illusion of it)
-- Performance (the exhausting charade)
-- The false self (the mask you've worn)
-- The swamp (familiar misery)
-- Fear (of rejection, exposure, failure)
+It's as it should be
+It's my fate to disown me
 
-**What you're stepping into:**
-- Mystery (not knowing how it all works out)
-- Grace (unearned, unmerited, unconditional)
-- The unknown (faith requires walking into fog)
-- The water's edge (where healing begins)
-- Freedom (terrifying and glorious)
+Am I up or am I chic
+Am I in or am I meek
+What's right, what's sleek
+What's good, what's weak
+What's pure, who's the freak
+... it's me
 
-**What decides for you:**
-- Not worthiness (you're not worthy—none of us are)
-- Not readiness (you'll never feel ready)
-- Not certainty (you can't have all the answers first)
-- **Willingness** (just say yes)
+I can't seem to sort it out
+I just want to shout...
 
-I remember the first time I successfully navigated a trigger. I was walking through a space where music was playing—music that brought back memories of times when I'd used drinking to relax and enjoy the ambiance.
+"Please God, help me...I pray
+...Release me from the fray
+......Of the choices that I weigh
+........Of the voices leading me to stray... away"
 
-And I asked myself: "Would it be so bad? No one would know."
+That's the chaos of my life
+It's the result of my strife
+To not know where to turn
+Toward the peace that I yearn
+So what should I do
+How can I be true... to myself and to you
 
-But then I reasoned: "But I would know. And I couldn't honestly say I'd succeeded if I gave in now."
+And then your voice... the only sane voice... says to me...
+"STOP!! And make a decision."
 
-In that moment, the desire disappeared. I made a different choice—got coffee instead, enjoyed the evening fully present and clear-headed. And I fell asleep with tremendous peace.
+Silence... now I can hear
+Your voice alone is clear
+Lifted is the fear
+I can feel you... for you are near
 
-That's what decision looks like in real time. Not perfection, but choosing life instead of returning to the swamp.
+All I have to do
+Is turn toward you
+And get untangled from the view
+That I'm not loved by you
+But that you do love me, it's true
+No matter what.
+I know what I need to do...
+I just need to... STOP!! And make a decision.
+
+When I see life from your view.
+I realize it wasn't you... who flew... away.
+
+Again I hear Your voice
+Just the whisper of Your voice
+Pleading with me to turn away from the mess I created
+To simply turn around and walk toward Your Truth
+
+I just need to... STOP!! And make a decision.
+
+And so I did turn
+I took one step, just one step...and then another...
+I heard You say, "Give me your burden
+And I will take care of you"
+
+How do I trust after all these years of hardness
+For my shame is great, my faith is weak, and I'm tired
+But I heard You say, "Come to Me
+And I will give you rest"
+
+Eternal rest. THAT is what I want. THAT is what I need.
+
+There is Hell on Earth...and it's called separation from You.
+There is Heaven on Earth...and it's called Your Grace.
+
+Grace, grace, God's grace,
+Grace that will pardon and cleanse within;
+Grace, grace, God's grace,
+Grace that is greater than all my sin!
+
+---
 
 ## Reflections for the Road
 
@@ -355,7 +506,7 @@ These aren't homework. They're invitations. Gentle questions to help you engage 
 
 Take as much time as you need. This isn't rushed. But it is urgent. There's a difference.
 
-### Questions for the Journey:
+**Questions for the Journey:**
 
 1. **What's your decision? Right now, in this moment—are you choosing the swamp or the water?**
 
@@ -391,7 +542,9 @@ Take as much time as you need. This isn't rushed. But it is urgent. There's a di
 
    Try it. Say it out loud. See what it feels like to declare it.
 
-### Practice: The Public Declaration
+---
+
+## Practice: The Public Declaration
 
 Find a piece of paper. Or open a note on your phone. Or use the back page of this book.
 
@@ -414,6 +567,8 @@ Say out loud: "I've made a decision. I'm choosing grace."
 The declaration matters. It makes it real. It gives it weight. It creates accountability.
 
 You've chosen. Now walk.
+
+---
 
 ## Closing Image
 
