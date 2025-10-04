@@ -208,18 +208,6 @@ Richard Rohr describes this wayfaring faith:
 
 ---
 
-## Song Reference: "My Swamp"
-
-Before you read Chapter 1, I invite you to listen to "My Swamp." [QR code or link would go here]
-
-Let the song take you to the swamp. Let it name what you've been afraid to name. Let it give voice to what you've been silencing.
-
-It's a lament. It's a confession. It's a cry for help.
-
-And it's the beginning of the journey.
-
----
-
 ## Closing Image: The Traveler at the Trailhead
 
 Picture a traveler at the beginning of a long road. Pack on their back, mud on their boots, questions in their hearts.
