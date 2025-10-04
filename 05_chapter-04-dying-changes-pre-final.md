@@ -60,6 +60,12 @@ Here are the different kinds of death:
 - Death to control - "Yet not my will, but yours be done" (Luke 22:42)
 - Death to the life you planned so you can live the life God has for you - "For I know the plans I have for you, declares the LORD, plans to prosper you and not to harm you, plans to give you hope and a future" (Jeremiah 29:11)
 
+Dallas Willard taught that transformation requires this kind of death:
+
+> "The greatest issue facing the world today, with all its heartbreaking needs, is whether those who, by profession or culture, are identified as 'Christians' will become disciples—students, apprentices, practitioners—of Jesus Christ, steadily learning from him how to live the life of the Kingdom of the Heavens into every corner of human existence. Will they break out of the churches to be his Church—to be, without human force or violence, his mighty force for good on earth, drawing the hearts and bodies of the world to him with the irresistible power of love?"
+>
+> — Dallas Willard, *The Divine Conspiracy*
+
 The death of my ministry felt like the death of myself. I'd poured everything into it—my identity, my worth, my purpose. When it crumbled under the weight of my own moral failure, I didn't know who I was.
 
 My moral decay didn't just end a ministry. It severed me completely from the church family I'd grown so close to. The people who knew me, trusted me, looked to me—gone. Not because they abandoned me, but because my sin had consequences. Real, devastating, life-altering consequences.
@@ -74,6 +80,10 @@ The false self had to die so the true self could begin to live.
 
 The false self is the person you've been pretending to be. The mask you wear. The performance you give. The image you maintain. Richard Rohr contrasts the true self (the person God created you to be, made in God's image) with the false self (the person you think you need to be to survive, to be loved, to matter).
 
+> "The false self is who we think we are. It is our mental self-image and social agreement, which most people spend their whole lives living up to—or down to. It is all a fictional creation. The true self is who we objectively are from the beginning, in the mind and heart of God. It is our substantial self, who we are in our unique DNA, created in the image of God, and our absolute core, where the divine indwelling occurs. Thus, for the True Self, there is nothing to prove and nothing to protect. It lives in conscious communion with God."
+>
+> — Richard Rohr, *Immortal Diamond*
+
 The false self is built on:
 - What people expect
 - What earns approval
@@ -85,6 +95,12 @@ The false self says:
 - "I have to perform to be loved"
 - "Vulnerability is weakness"
 - "I am what I accomplish"
+
+Thomas Merton understood this deeply:
+
+> "Every one of us is shadowed by an illusory person: a false self. We are not very good at recognizing illusions, least of all the ones we cherish about ourselves. This is the man I want myself to be but who cannot exist, because God does not know anything about him. And to be unknown of God is altogether too much privacy. My false and private self is the one who wants to exist outside the reach of God's will and God's love—outside of reality and outside of life. And such a self cannot help but be an illusion."
+>
+> — Thomas Merton, *New Seeds of Contemplation*
 
 The death of the false self is terrifying because it feels like losing yourself. But actually, you're losing the prison you've been living in.
 
@@ -110,6 +126,12 @@ All three have to die.
 
 The death of control feels like freefall. But actually, it's falling into the arms of the One who's been holding you all along.
 
+Henri Nouwen, in his own descent into vulnerability, wrote:
+
+> "The spiritual life is not a life before, after, or beyond our everyday existence. No, the spiritual life can only be real when it is lived in the midst of the pains and joys of the here and now. We cannot search for spiritual things as if they had nothing to do with the material world. All things - a glass of water, a walk in the woods, a chair, a table - are spiritual. God is visible and present in all things. To live a spiritual life means to fully claim our daily existence."
+>
+> — Henri Nouwen, *The Inner Voice of Love*
+
 **Dying to Certainty:**
 
 This is hard for many Christians because we've been taught that doubt is the opposite of faith. But actually, certainty is the opposite of faith. Faith requires trust in the midst of mystery.
@@ -120,6 +142,12 @@ But also how that honesty—that death of false certainty—opened space for a b
 
 You can't earn grace. You can't perform your way to God's love. Every spiritual discipline done to prove yourself is just another attempt at self-salvation.
 
+Brennan Manning exposed this religious trap:
+
+> "My deepest awareness of myself is that I am deeply loved by Jesus Christ and I have done nothing to earn it or deserve it. The impostor is the false self shaped by others' expectations. The death of the impostor is the beginning of life. We don't have to be smart, successful, or spiritual enough. We simply have to be His beloved."
+>
+> — Brennan Manning, *Abba's Child*
+
 The death of performance means you stop. You rest. You receive. You let yourself be loved not because you're impressive, but because you're beloved.
 
 ### 4. Why Resurrection Requires a Tomb
@@ -127,6 +155,12 @@ The death of performance means you stop. You rest. You receive. You let yourself
 You can't be raised unless you've died. You can't experience resurrection unless you've been in the tomb.
 
 Jesus spent Saturday in the grave. Between the death on Friday and the resurrection on Sunday, there was a tomb. Dark. Silent. Seemingly final.
+
+C.S. Lewis understood this paradox of death and life:
+
+> "The principle runs through all life from top to bottom. Give up yourself, and you will find your real self. Lose your life and you will save it. Submit to death, death of your ambitions and favourite wishes every day and death of your whole body in the end: submit with every fibre of your being, and you will find eternal life. Keep back nothing. Nothing that you have not given away will ever be really yours. Nothing in you that has not died will ever be raised from the dead. Look for yourself, and you will find in the long run only hatred, loneliness, despair, rage, ruin, and decay. But look for Christ and you will find Him, and with Him everything else thrown in."
+>
+> — C.S. Lewis, *Mere Christianity*
 
 Most of us live on Saturday. We've experienced death—of dreams, relationships, certainties, selves—and we're waiting in the tomb. We know about Easter Sunday theologically, but we're living in Saturday emotionally. The tomb is part of the journey. You can't skip from Friday to Sunday. But Saturday doesn't last forever.
 
@@ -230,6 +264,12 @@ The child who went under the water believed. The teenager questioned. The young 
 This is the scariest wayfarer moment yet. Because death feels like loss. Like failure. Like the end.
 
 But the wayfarer learns: Death is passage. The tomb isn't the end; it's the womb of new life. What feels like dying is actually being born.
+
+Richard Rohr describes this transformative death:
+
+> "We do not think ourselves into new ways of living, we live ourselves into new ways of thinking. The most courageous thing we will ever do is to bear humbly the mystery of our own reality. Your False Self is who you think you are. Your True Self is who you are in God. The goal is to die before you die, so that when you finally do die, you've learned how to die. This dying isn't death, it's freedom."
+>
+> — Richard Rohr, *Falling Upward*
 
 I didn't want the old me to die. I liked him. He was successful. Respected. Put-together. Sure, he was exhausted and empty inside, but at least he looked good.
 
