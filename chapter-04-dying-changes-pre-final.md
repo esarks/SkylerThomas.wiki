@@ -11,6 +11,20 @@ Dying does.
 
 I'm not talking about biological death. I'm talking about the spiritual deaths we all must undergo if we're going to truly live.
 
+If you grew up in church, you understand baptism's symbolism—going under the water represents death and burial, rising up represents resurrection to new life. We learned this at twelve, maybe younger. We nodded along in Sunday School. We got baptized. We thought we understood.
+
+But here's what they didn't tell us: that single moment in the baptismal pool wasn't the end of dying. It was the beginning.
+
+> "I face death daily—yes, just as surely as I boast about you in Christ Jesus our Lord."
+>
+> — 1 Corinthians 15:31
+
+Paul didn't die once and call it done. He died daily. Every day brought another death—to self, to ego, to control, to certainty.
+
+The truth is, spiritual death isn't a one-time childhood event. It's a journey that unfolds across our entire lives—physically, spiritually, mentally. The swamp many of us find ourselves in has nothing to do with that twelve-year-old standing in the baptismal waters. That child believed. That child meant it.
+
+But life happened. Pain accumulated. False selves formed. Idols crept in. And the death that needs to happen now is different from the death we symbolized back then.
+
 There's a moment in every spiritual journey when you realize: something has to die.
 
 Maybe it's a relationship that's turned toxic. Maybe it's a dream that's become an idol. Maybe it's the version of yourself you've been clinging to—the capable one, the strong one, the one who has it all together.
@@ -23,7 +37,7 @@ Death feels like defeat—like failure, like the end.
 
 But what if death is actually the beginning?
 
-"I died twice—once to my old self, once to my illusions about God. Both deaths were grace."
+I died twice—once to my old self, once to my illusions about God. Both deaths were grace.
 
 > "I have been crucified with Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me."
 >
@@ -39,21 +53,21 @@ Before resurrection, there must be a tomb.
 
 Death in Scripture is rarely just about biological cessation. It's about transformation, passage, transition.
 
-Explore different kinds of death:
-- Death to the false self
-- Death to illusions
-- Death to control
-- Death to the life you planned so you can live the life God has for you
+Here are the different kinds of death:
+- Death to the false self - "I have been crucified with Christ and I no longer live, but Christ lives in me" (Galatians 2:20)
+- Death to illusions - "Now we see only a reflection as in a mirror; then we shall see face to face. Now I know in part; then I shall know fully" (1 Corinthians 13:12)
+- Death to control - "Yet not my will, but yours be done" (Luke 22:42)
+- Death to the life you planned so you can live the life God has for you - "For I know the plans I have for you, declares the LORD, plans to prosper you and not to harm you, plans to give you hope and a future" (Jeremiah 29:11)
 
-The death of my music career felt like the death of myself. I'd poured everything into it—my identity, my worth, my purpose. When it crumbled, I didn't know who I was.
+The death of my ministry felt like the death of myself. I'd poured everything into it—my identity, my worth, my purpose. When it crumbled under the weight of my own moral failure, I didn't know who I was.
 
-I remember the night I finally admitted it was over. I was alone in my studio, looking at equipment I couldn't afford and songs that nobody wanted. I sat at the piano and couldn't play. Literally couldn't. My hands just sat on the keys.
+My moral decay didn't just end a ministry. It severed me completely from the church family I'd grown so close to. The people who knew me, trusted me, looked to me—gone. Not because they abandoned me, but because my sin had consequences. Real, devastating, life-altering consequences.
 
-And I whispered to God, 'If this is dying, I hate it.'
+I remember the night I finally admitted it was over. The ministry I'd built. The reputation I'd cultivated. The leader I'd pretended to be. All of it—dead.
 
-But here's what I didn't understand then: God wasn't killing my music. He was killing my addiction to success. He was killing the idol I'd made of my gift. He was killing the version of me that needed applause to feel alive.
+But here's what I didn't understand then: God wasn't destroying me out of anger. He was dismantling the false version of me I'd built. He was killing the performer who wore righteousness like a costume. He was killing my addiction to approval, to respect, to being seen as the spiritual one.
 
-The music had to die so the musician could live.
+The false self had to die so the true self could begin to live.
 
 ### 2. The Death of the False Self
 
