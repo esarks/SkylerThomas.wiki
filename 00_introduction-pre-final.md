@@ -236,9 +236,3 @@ And the Wayfarer's Anthem is this: **I can't do this alone. But I don't have to.
 Let's walk together.
 
 ---
-
-**[END OF INTRODUCTION]**
-
-**Next:** Chapter 1 - My Swamp
-**Movement:** The Swamp (Chapters 1-5)
-**Theme:** The honesty of being stuck and the first cry for help
