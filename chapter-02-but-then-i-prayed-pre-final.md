@@ -27,10 +27,10 @@ Prayer in the swamp doesn’t look like prayer on the mountaintop. Mountaintop p
 
 Swamp prayer is:
 
-- Groaning when words won't come (Romans 8:26)
-- Crying out instead of composing (Psalm 142:1)
-- Complaining honestly instead of pretending piously (the entire book of Lamentations)
-- Questioning God instead of defending God (Job's raw honesty vs. his friends' tidy theology)
+- Groaning when words won't come: "The Spirit helps us in our weakness. We do not know what we ought to pray for, but the Spirit himself intercedes for us through wordless groans" (Romans 8:26)
+- Crying out instead of composing: "I cry aloud to the LORD; I lift up my voice to the LORD for mercy" (Psalm 142:1)
+- Complaining honestly instead of pretending piously: "How long, LORD? Will you forget me forever? How long will you hide your face from me?" (Psalm 13:1; see also the entire book of Lamentations)
+- Questioning God instead of defending God: "Why do the wicked live on, growing old and increasing in power?" (Job 21:7—Job's raw honesty vs. his friends' tidy theology)
 
 In the swamp, you learn that prayer isn't about saying the right things. It's about saying the real things.
 
@@ -79,7 +79,13 @@ It's: "God, I'm out of plans. I'm placing this in Your hands because mine are em
 
 There's a profound difference between praying *for God to help us accomplish our will* and praying *for God's will to be accomplished*. The first keeps us in control (we're still writing the script; we just need God's assistance). The second surrenders control (we acknowledge God's script might look different from ours—and we're willing to trust it).
 
-Jesus models this in Gethsemane: "Not my will, but yours be done" (Luke 22:42). That's not resignation. That's trust at its deepest level. It's saying: "Father, I want this cup to pass. I'm being honest about that. But I trust You more than I trust my own desires. So I yield."
+Jesus models this in Gethsemane:
+
+> "He withdrew about a stone's throw beyond them, knelt down and prayed, 'Father, if you are willing, take this cup from me; yet not my will, but yours be done.'"
+>
+> — Luke 22:41-42
+
+That's not resignation. That's trust at its deepest level. It's saying: "Father, I want this cup to pass. I'm being honest about that. But I trust You more than I trust my own desires. So I yield."
 
 This is the prayer the swamp teaches: not manipulating God, but yielding to Him. Not demanding answers, but trusting the One who holds all answers.
 
@@ -102,9 +108,9 @@ The Spirit works for God's glory and my transformation—character growth (Galat
 
 This framework shifts prayer from "Will God give me what I want?" to "How is God already at work, and how can I cooperate?" It's not about getting God to do what we want. It's about aligning ourselves with what God is already doing.
 
-> "Real prayer comes not from gritting our teeth but from falling in love."
+> "Real prayer comes not from gritting our teeth but from falling in love. When we see prayer as a burden, a duty, something we have to grit our teeth to accomplish, we've missed the point entirely. Prayer is not about spiritual calisthenics or religious performance. It's about relationship. It's about learning to notice God's presence, to recognize His voice, to trust His heart. The Three R's framework helps us shift from trying harder to loving deeper—from striving to abiding."
 >
-> — Richard Foster, *Prayer: Finding the Heart's True Home*
+> — Richard Foster, adapted from *Prayer: Finding the Heart's True Home*
 
 The Three R's help us fall in love with God's work rather than our agenda.
 
@@ -139,7 +145,11 @@ One of the most profound lines in the original writing says: "We're built for co
 
 The swamp lies to us. It tells us: *No one else feels this way. You're uniquely broken. If people knew the truth, they'd reject you.*
 
-But James 5:16 flips that script: "Therefore confess your sins to each other and pray for each other so that you may be healed. The prayer of a righteous person is powerful and effective."
+But James flips that script:
+
+> "Therefore confess your sins to each other and pray for each other so that you may be healed. The prayer of a righteous person is powerful and effective."
+>
+> — James 5:16
 
 Notice: confession comes before healing. Vulnerability precedes power. We have to let others in—not just into our victories, but into our valleys—before we experience the full power of communal prayer.
 
@@ -185,7 +195,11 @@ Growth happens in honesty, not pretense.
 >
 > — Matthew 14:25-31
 
-Peter steps out of the boat, walking on water toward Jesus. For a moment, he's doing the impossible. Then he sees the wind, feels the waves, remembers how crazy this is—and he starts to sink.
+Peter steps out of the boat, walking on water toward Jesus. For a moment, he's doing the impossible.
+
+How far did Peter walk? Scripture doesn't tell us. Was it a few steps? A few yards? Further? We don't know. But here's what we do know: Peter walked on water. However far it was, it was further than anyone else in that boat. While the others stayed safe and dry, Peter experienced the impossible—even if only briefly.
+
+Then he sees the wind, feels the waves, remembers how crazy this is—and he starts to sink.
 
 And he cries out: "Lord, save me!"
 
@@ -219,7 +233,9 @@ This is the scandal of the gospel: God doesn't love us because we're strong. He 
 
 We come to prayer not as those who have it all together, but as those who are falling apart. And that's exactly where God meets us.
 
-**Romans 8:26** - "In the same way, the Spirit helps us in our weakness. We do not know what we ought to pray for, but the Spirit himself intercedes for us through wordless groans."
+> "In the same way, the Spirit helps us in our weakness. We do not know what we ought to pray for, but the Spirit himself intercedes for us through wordless groans."
+>
+> — Romans 8:26
 
 Even when we don't know how to pray, the Spirit prays for us. Our groaning is enough. Our tears are enough. Our whispered "help" is enough.
 
@@ -239,7 +255,11 @@ But when I finally stopped performing and started being real—when I prayed the
 
 Not because God suddenly started listening (He'd been listening all along). But because I finally started being honest. And honesty is the language of relationship.
 
-C.S. Lewis wrote: "We must lay before Him what is in us, not what ought to be in us." God doesn't need our pretense. He already knows the truth. What He wants is for us to know the truth—and to bring that truth to Him.
+> "We must lay before Him what is in us, not what ought to be in us."
+>
+> — C.S. Lewis, *Letters to Malcolm: Chiefly on Prayer*
+
+God doesn't need our pretense. He already knows the truth. What He wants is for us to know the truth—and to bring that truth to Him.
 
 The swamp teaches us to pray without pretense. To cry out without composing. To pour out our souls without editing.
 
@@ -308,11 +328,11 @@ Forevermore, I'll sing and say:
 But then I prayed, and You were near,
 Your light of hope erased my fear.
 
-*Copyright © 2025 by SkylerThomas*
-
 ---
 
 ### The Story Behind the Song
+
+The song was an outgrowth of the blog post below—a yearning for greater and more meaningful prayers. Not the kind of prayers we've been taught to recite, polished and theologically correct, but prayers that actually connect us to God in our deepest need. Prayers that are raw, honest, and desperate. Prayers that acknowledge our utter dependence rather than masking our struggles with religious language. I was longing for the kind of prayer that breaks through the noise of our anxieties and meets God in the reality of our pain—the kind that moves beyond performance and into genuine relationship.
 
 I wrote this song in the middle of one of the longest seasons of my soul. Sleep had become impossible. My mind was a battlefield—every worry, every fear, every doubt staging an assault. I'd tried everything: deep breathing, reading Scripture, listening to worship music. Nothing helped.
 
@@ -328,29 +348,45 @@ And something shifted. Not externally—the circumstances were exactly the same.
 
 The song poured out after that. Because I recognized the pattern: I'd been here before. In different swamps, with different burdens. And every time, the turning point was the same: *But then I prayed.*
 
-Not because prayer is magic, but because prayer connects us to the One who is present—even when we can’t feel Him, and especially then.
+Not because prayer is magic, but because prayer connects us to the One who is present—even when we can't feel Him, and especially then.
 
 ## Original Writing from the Blog
 
-The original piece included this powerful imagery of the wrestling night:
+I wrestle through the night. Rest evades my grasp. The burdens seem to multiply, mountains rising fast.
 
-*I wrestle through the night,*
-*Rest evades my grasp,*
-*The burdens seem to multiply,*
-*Mountains rising fast.*
+Before my weary eyes, the avalanche descends. I find myself ensnared, with nowhere to transcend.
 
-*Before my weary eyes,*
-*The avalanche descends,*
-*I find myself ensnared,*
-*With nowhere to transcend.*
+In stasis I remain, frozen in my plight, caught within the shadows of an endless, silent night.
 
-This captures the physical reality of the swamp—the sleeplessness, the mounting pressure, the sense of being trapped. It's not metaphorical. When you're in the swamp, your body feels it. Your sleep suffers. Your appetite changes. Your chest tightens. The swamp isn't just spiritual—it's visceral.
+I can't move another inch. Resignation takes its toll. Oh, I surrender now—I yield, my weary soul.
 
-And the prayer that breaks through isn't polished. It's primal:
+**But then... I prayed.**
 
-*Oh Lord, don't let the darkness take my life today.*
+Oh Lord, don't let the darkness take my life today.
 
-Seven words of desperate honesty. And that's enough. Because God doesn’t need eloquence. He desires honesty.
+You promised, "Trust in Me." You said, "Lay your burdens down." Yet it seems the weight I bear is the cage that holds me bound.
+
+Wherever I may wander, there, I find my woe. Unlock the door before me, release the chains I know. Please, oh please, move that mountain, with just a swipe of Your hand.
+
+Today, I seek a fresh start. You've freed me from my bonds, yet as I gaze around me, I see a world of pain. Hope seems so elusive; my heart sinks in despair.
+
+What kind of God are You, when suffering reigns everywhere? Countless cry out in anguish, many will perish today. If You don't care for their plight, why should I hope in Your way?
+
+I wring my hands in grief for those I hold so dear. Doubts creep in my spirit and linger ever near.
+
+**But then... I prayed.**
+
+Place Your healing hand, Lord, upon my loved ones' souls. Let their pain be lifted, restore them, make them whole. If it is Your will, give new life a chance. Spare them from the grave, allow them one more dance.
+
+I falter time and again—no other way to say. I can't evade the truth; this mess I've made today. I'll fix it, take control, with my own two hands I'll strive, to navigate the chaos, to keep this hope alive.
+
+**But then... I prayed.**
+
+Oh God, let not my will, but Yours alone be done. I'll step aside in reverence and humbly seek Your sun. I'll ask, and seek, and knock, trusting You with all my strife. Regardless of the outcome, I'll remain within Your life.
+
+We're built for community, not meant to walk alone. The prayer of the righteous has power, great and known. Elijah, a man like us, prayed fervently for rain. For three long years and more, the skies withheld their grain. Then he prayed once more, and the heavens opened wide. With faith like his, may we receive the blessings You provide.
+
+May our prayers be faithful, diligent and true, that in the long, hard journey, we shine brightly in You.
 
 ## Reflections for the Road
 
