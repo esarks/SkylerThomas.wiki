@@ -1,6 +1,8 @@
 ### Chapter 4: Dying Changes Everything
 **Based on:** "Dying Changes Everything"
 
+[Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
+
 Someone once said: "Almost dying changes little. Dying changes everything."
 
 It's true. You can come close to the edge, peek over, and walk back unchanged. You can almost hit bottom and still cling to the old life. Almost-dying gives you a scare, maybe even a wake-up call. But it doesn't transform you.
