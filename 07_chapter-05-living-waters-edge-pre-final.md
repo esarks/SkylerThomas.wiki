@@ -76,15 +76,15 @@ Water destroys and preserves in Noah's flood. It parts to deliver in the Red Sea
 
 Jesus is baptized in water, beginning His public ministry. He walks on water, demonstrating His authority over creation. He offers living water to a Samaritan woman at a well. He washes His disciples' feet with water, modeling servant leadership. Water and blood flow from His side on the cross. And in the final vision of Revelation, John sees "the river of the water of life, as clear as crystal, flowing from the throne of God and of the Lamb."
 
-Water is life. Without it, everything dies—plants, animals, humans. Our bodies are mostly water. We can survive weeks without food, but only days without water. It's essential. Irreplaceable. Fundamental to existence.
+**Water is life.** Without it, everything dies—plants, animals, humans. Our bodies are mostly water. We can survive weeks without food, but only days without water. It's essential. Irreplaceable. Fundamental to existence.
 
-Water is cleansing. It washes. When you're dirty, you don't wipe yourself with a dry cloth and call it clean. You need water. Water lifts away the grime, the stain, the contamination. It does what nothing else can.
+**Water is cleansing.** It washes. When you're dirty, you don't wipe yourself with a dry cloth and call it clean. You need water. Water lifts away the grime, the stain, the contamination. It does what nothing else can.
 
-Water is healing. It soothes. It cools fever. It softens wounds. Ancient peoples built their civilizations around water sources not just for survival but for health. Healing springs and sacred waters dot the landscape of human history because we've always known: water heals.
+**Water is healing.** It soothes. It cools fever. It softens wounds. Ancient peoples built their civilizations around water sources not just for survival but for health. Healing springs and sacred waters dot the landscape of human history because we've always known: water heals.
 
-Water is transformation. In baptism, we go under—a death, a burial of the old self. And we come up—a resurrection, a new creation. Water doesn't just clean the outside; it marks an internal shift. "I am not who I was. I have passed through water and emerged different."
+**Water is transformation.** In baptism, we go under—a death, a burial of the old self. And we come up—a resurrection, a new creation. Water doesn't just clean the outside; it marks an internal shift. "I am not who I was. I have passed through water and emerged different."
 
-Water is abundance. When God provides water, He doesn't give a trickle. He gives rivers. Streams that never run dry. Wells that never empty. Water that flows "to eternal life," as Jesus tells the woman at the well.
+**Water is abundance.** When God provides water, He doesn't give a trickle. He gives rivers. Streams that never run dry. Wells that never empty. Water that flows "to eternal life," as Jesus tells the woman at the well.
 
 Grace is all of this.
 
@@ -102,7 +102,13 @@ The water's edge is where we come face to face with grace. Not as a concept. Not
 
 Edges matter in Scripture. Thresholds. Boundaries. The places where one thing ends and another begins. The water's edge is one of those sacred thresholds—a place where heaven and earth seem to touch, where the ordinary becomes extraordinary, where people meet God.
 
-Consider the Samaritan woman at the well in John 4. This encounter happens at high noon—the hottest, harshest part of the day when no one with any sense comes to draw water. But she comes then precisely because she's avoiding everyone else. She's carrying shame like a second skin. Five marriages have failed. She's now living with a man who isn't her husband. The whole town knows. They whisper. They judge. So she comes when she won't have to face them.
+Consider the Samaritan woman at the well in John 4:
+
+> "When a Samaritan woman came to draw water, Jesus said to her, 'Will you give me a drink?' (His disciples had gone into the town to buy food.) The Samaritan woman said to him, 'You are a Jew and I am a Samaritan woman. How can you ask me for a drink?' (For Jews do not associate with Samaritans.)"
+>
+> — John 4:7-9
+
+This encounter happens at high noon—the hottest, harshest part of the day when no one with any sense comes to draw water. But she comes then precisely because she's avoiding everyone else. She's carrying shame like a second skin. Five marriages have failed. She's now living with a man who isn't her husband. The whole town knows. They whisper. They judge. So she comes when she won't have to face them.
 
 And there, at the well—at the water's edge—she finds Jesus.
 
@@ -230,13 +236,13 @@ Baptism is not a work that saves you. Salvation is by grace through faith, not b
 
 Baptism is a sign. A statement. A declaration.
 
-It's a death—to the old self, the false self, the self that was separated from God and trying to save itself through performance and pretense.
+**It's a death**—to the old self, the false self, the self that was separated from God and trying to save itself through performance and pretense.
 
-It's a statement of faith—"I believe Jesus died and rose, and I'm united with Him in that death and resurrection."
+**It's a statement of faith**—"I believe Jesus died and rose, and I'm united with Him in that death and resurrection."
 
-It's a public declaration—"I'm not hiding anymore. I'm claiming my identity as a child of God, washed clean by grace."
+**It's a public declaration**—"I'm not hiding anymore. I'm claiming my identity as a child of God, washed clean by grace."
 
-It's a new identity—"I am in Christ; Christ is in me. My old identity—defined by shame, failure, and performance—is gone. My new identity is beloved child of God."
+**It's a new identity**—"I am in Christ; Christ is in me. My old identity—defined by shame, failure, and performance—is gone. My new identity is beloved child of God."
 
 Even if you were baptized years ago—maybe as a child, maybe as a new believer, maybe in a season when you only partly understood what it meant—this chapter invites you to remember. To re-enter that moment. To live into what it means.
 
@@ -252,7 +258,7 @@ Dietrich Bonhoeffer speaks to this profound reality:
 >
 > — Dietrich Bonhoeffer, *The Cost of Discipleship*
 
-Baptism isn't about our pledge to God—it's about God's pledge to us. The water's edge is where we receive what Christ offers, not where we prove we're worthy to receive it.
+Baptism isn't only about our pledge to God—it's also about God's pledge to us. The water's edge is where we receive what Christ offers, not where we prove we're worthy to receive it.  What we give is ourselves, just as we are.
 
 ### 5. The Vulnerability of Letting Yourself Be Washed
 
@@ -260,7 +266,13 @@ There's something deeply vulnerable about being washed. To be washed, you have t
 
 This is the tender, terrifying heart of the chapter.
 
-Think about Jesus washing the disciples' feet in John 13. It's the night before His crucifixion. He knows what's coming. And He takes off His outer garment, wraps a towel around His waist, pours water into a basin, and begins washing their feet.
+Think about Jesus washing the disciples' feet in John 13:
+
+> "He came to Simon Peter, who said to him, 'Lord, are you going to wash my feet?' Jesus replied, 'You do not realize now what I am doing, but later you will understand.' 'No,' said Peter, 'you shall never wash my feet.' Jesus answered, 'Unless I wash you, you have no part with me.' 'Then, Lord,' Simon Peter replied, 'not just my feet but my hands and my head as well!' Jesus answered, 'Those who have had a bath need only to wash their feet; their whole person is clean.'"
+>
+> — John 13:6-10
+
+It's the night before His crucifixion. Jesus knows what's coming. And He takes off His outer garment, wraps a towel around His waist, pours water into a basin, and begins washing their feet.
 
 Peter's reaction is classic: "No, you shall never wash my feet!"
 
