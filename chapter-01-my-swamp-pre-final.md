@@ -3,7 +3,7 @@
 
 ---
 
-[I Will Rise](https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3)
+<a href="https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3" target="_blank">I Will Rise</a>
 
 
 Picture this: It's 2 AM on a Tuesday. You're lying on your bedroom floor because the bed feels too comfortable for how you feel inside. The ceiling fan circles overhead—same rotation, same sound it makes every night—but tonight it feels like mockery. Everything keeps spinning while you've been stuck for months. Maybe years.
