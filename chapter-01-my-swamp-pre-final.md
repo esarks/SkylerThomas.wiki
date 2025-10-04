@@ -25,19 +25,21 @@ This isn’t necessarily a single moment of crisis—crisis might almost be easi
 
 The swamp is a place of disconnection. From God, from others, from ourselves. In the swamp, we ask painful questions:
 
-- Do I feel connected? Do I even want to be connected anymore?
+- Do I feel connected? 
+- Do I even want to be connected anymore?
 - When do I feel most loved? When do I feel most unlovable?
 - When do the pieces of my life come together in congruence, rather than feeling like scattered fragments that don't fit?
 
-As far as I can tell, connection is life. Without it, we die—if not physically, at least within. And yet, in the swamp, connection feels utterly elusive.
+As far as I can tell, connection is life. Without it, we die—if not physically (though possibly), at least within. And yet, in the swamp, connection feels utterly elusive.
 
 Let's be honest about what the swamp actually is:
 
 Dark water, murky and opaque. You can't see the way out. The muck clings to you, pulls at you. Everything feels heavy—your clothes, your limbs, your thoughts. And you can taste it in the back of your throat. Bitter. Like swallowing failure.
 
 This isn’t only depression (though it might include that). It isn’t only spiritual dryness (though that’s part of it). This is the accumulated weight of:
+
 - Years of performing instead of being
-- Prayers that bounced off the ceiling
+- Prayers that bounced off the ceiling, never making it higher
 - Worship that felt like work
 - Community that felt like critique
 - Faith that became a burden instead of a gift
@@ -341,7 +343,7 @@ David demonstrates brutal honesty. Vulnerable before God. No pretending. That ho
 
 Romans 5:8 is often quoted in isolation: "While we were still sinners, Christ died for us."
 
-But let me read the full passage, Romans 5:6-11:
+But let's consider the full passage, Romans 5:6-11:
 
 > "You see, at just the right time, when we were still powerless, Christ died for the ungodly. Very rarely will anyone die for a righteous person, though for a good person someone might possibly dare to die. But God demonstrates his own love for us in this: While we were still sinners, Christ died for us.
 >
@@ -356,6 +358,7 @@ Paul doesn't soften reality. He names it. And then he says: WHILE we were still 
 Not after we cleaned up.
 Not once we got our act together.
 Not when we finally believed hard enough.
+
 **While we were still.**
 
 In the swamp. In the muck. In the middle of our mess.
