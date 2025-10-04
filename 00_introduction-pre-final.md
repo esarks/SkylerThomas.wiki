@@ -98,6 +98,8 @@ The Psalmist knew this place:
 
 Worn out calling for help. That's the swamp.
 
+Why spend so many chapters talking about the swamp? Because it isn’t a niche struggle; it’s epidemic. The swamp shows up everywhere—in the writings of Nouwen, Manning, Lewis, Willard, Rohr, Augustine—because it is the universal human condition. It’s so common that many never even stop to name it. For some, it becomes the assumed backdrop of life: heavy, stagnant, normal. Others spiritualize it, assuming that true depth with God requires long seasons of despair. And candidly, there are millions who don’t even realize life doesn’t have to be this way. They’ve made peace with the swamp because they’ve never glimpsed the possibility of another kind of life. That’s why it matters to pause here. Because until we name the swamp for what it is, we can’t imagine leaving it.
+
 ### Movement 2: The Water's Edge
 
 The transition space. You've dragged yourself (or been dragged) out of the swamp. Now you're at the edge of something clean, something clear. Living water. The kind Jesus offered the woman at the well: *"Whoever drinks the water I give them will never thirst. Indeed, the water I give them will become in them a spring of water welling up to eternal life"* (John 4:14).
