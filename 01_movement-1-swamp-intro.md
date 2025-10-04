@@ -30,19 +30,31 @@ The swamp is not the enemy. The swamp is where pretending dies so that truth can
 
 **Chapter 1: My Swamp** - You recognize where you are. Stuck. Sinking. No longer able to pretend you're okay. This is the moment of brutal honesty: naming the swamp for what it is.
 
-<a href="https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3" target="_blank">I Will Rise</a>
+<audio controls>
+  <source src="https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
 
 **Chapter 2: But Then I Prayed** - In your desperation, you cry out. Not eloquent prayers—raw, honest, desperate prayers. And you discover that honest prayer is the language of relationship with God.
 
-<a href="https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3" target="_blank">But Then I Prayed</a>
+<audio controls>
+  <source src="https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
 
 **Chapter 3: STOP!!! And Make a Decision** - You reach the crossroads. You can't stay in the swamp forever. Grace is offered, but it must be received. You have to choose: the swamp or the water's edge.
 
-<a href="https://www.skylerthomas.com/wp-content/uploads/2024/12/STOP-a-Rap.mp3" target="_blank">STOP!! And Make a Decision</a>
+<audio controls>
+  <source src="https://www.skylerthomas.com/wp-content/uploads/2024/12/STOP-a-Rap.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
 
 **Chapter 4: Dying Changes Everything** - Something has to die. The false self. The illusions. The control. Death feels like the end, but it's actually the beginning. Before resurrection, there must be a tomb.
 
-<a href="https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3" target="_blank">Dying Changes Everything</a>
+<audio controls>
+  <source src="https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
 
 ---
 

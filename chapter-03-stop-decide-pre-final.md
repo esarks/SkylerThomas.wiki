@@ -1,7 +1,10 @@
 ### Chapter 5: STOP!!! And Make a Decision
 **Based on:** "STOP!!! And Make a Decision (Devotional & Rap)"
 
-<a href="https://www.skylerthomas.com/wp-content/uploads/2024/12/STOP-a-Rap.mp3" target="_blank">STOP!! And Make a Decision</a>
+<audio controls>
+  <source src="https://www.skylerthomas.com/wp-content/uploads/2024/12/STOP-a-Rap.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
 
 STOP.
 

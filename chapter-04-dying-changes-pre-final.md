@@ -1,7 +1,10 @@
 ### Chapter 4: Dying Changes Everything
 **Based on:** "Dying Changes Everything"
 
-<a href="https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3" target="_blank">Dying Changes Everything</a>
+<audio controls>
+  <source src="https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
 
 Someone once said: "Almost dying changes little. Dying changes everything."
 
