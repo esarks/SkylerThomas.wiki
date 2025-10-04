@@ -1,10 +1,8 @@
 ### Chapter 2: But Then I Prayed
 **Based on:** "But then I prayed (Devotional and Song)"
 
-<audio controls>
-  <source src="https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3" type="audio/mpeg">
-  Your browser does not support the audio element.
-</audio>
+[But Then I Prayed](https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3)
+*(Right-click to open in new tab)*
 
 **Opening Scene (2-3 pages):**
 
