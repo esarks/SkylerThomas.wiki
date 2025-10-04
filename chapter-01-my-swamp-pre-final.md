@@ -355,7 +355,6 @@ This is the scandal of grace:
 
 > "Fallen man is not simply an imperfect creature who needs improvement: he is a rebel who must lay down his arms. Laying down your arms, surrendering, saying you are sorry, realising that you have been on the wrong track and getting ready to start life over again from the ground up—that is the only way out of our 'hole.'
 >
-> — C.S. Lewis
 > This process of surrender—this movement full speed astern—is what Christians call repentance. Now repentance is no fun at all. It is something much harder than merely eating humble pie. It means unlearning all the self-conceit and self-will that we have been training ourselves into for thousands of years. It means drowning your old self.
 >
 > But here is the scandal and the glory: God comes to you in the muck. Not after you've cleaned yourself up. Not once you've proven yourself worthy. In the muck. While you're still a rebel. While you're still in the swamp. That's where grace finds you."
