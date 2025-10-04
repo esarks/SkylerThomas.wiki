@@ -1,6 +1,8 @@
 ### Chapter 2: But Then I Prayed
 **Based on:** "But then I prayed (Devotional and Song)"
 
+[But Then I Prayed](https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3)
+
 **Opening Scene (2-3 pages):**
 
 It's 3 AM and sleep has become a stranger. You lie there in the dark, eyes wide open, counting the ways your life is unraveling. The relationship that's fracturing. The medical diagnosis that changed everything. The financial pressure that won't let up. The loss of a job because of your undoing.
