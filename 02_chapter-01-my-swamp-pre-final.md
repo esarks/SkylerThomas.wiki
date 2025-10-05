@@ -14,17 +14,17 @@ last_updated: 2025-10-05 08:57:30
 [I Will Rise](https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3)
 *(Right-click to open in new tab)*
 
-There's an old story about a frog placed in a pot of water. If you drop the frog into boiling water, it jumps out immediately—the danger is obvious, the response instinctive. But if you place the frog in cool water and slowly turn up the heat, degree by degree, the frog never jumps. It adapts. Adjusts. Accommodates. Until one day, it realizes it's dying—but by then, it's too weak to escape.
+You know you're in the swamp when you start defending it.
 
-The swamp works the same way.
+When someone asks if you're okay and you snap back, "I'm fine." When a friend gently suggests you might need help and you list all the reasons why your situation is different, more complicated, not what it looks like from the outside. When you catch yourself explaining why you have to stay—why leaving isn't an option, why this is just how life is, why everyone else simply doesn't understand.
 
-Nobody wakes up one morning and decides, "Today I'll build my life in a toxic environment." It happens gradually. A compromise here. A numbing behavior there. A relationship that slowly drains you. A performance you maintain because it's easier than being honest. A shame you carry that becomes so familiar you forget what freedom felt like.
+The swamp doesn't announce itself with a sign. It's not marked on any map. You don't wake up one day and think, "Ah yes, I've arrived at my personal hell." It creeps in. A compromise here. A numbing behavior there. A toxic relationship you've learned to navigate. A performance you maintain because it's easier than being honest. A shame you carry that's become so familiar you can't imagine living without its weight.
 
-You adapt. You learn to survive where you should never have stayed. And the most dangerous part? You get good at it. You function. You smile at church. You lead the meeting. You show up for others while dying on the inside. The water's been heating for years, and you've been adjusting to survive.
+And here's what makes the swamp so dangerous: you get functional in it. You learn to breathe the toxic air. You figure out where to step to avoid sinking deeper. You develop a routine, a rhythm, a way of existing that looks normal from the outside while you're dying on the inside.
 
-This chapter is about recognizing the swamp for what it is. Not to shame you for being there—shame is what keeps you stuck. But to name the truth: you're in a place that was never meant to sustain life. And the first step toward freedom is admitting you can't keep living this way.
+This chapter is about the moment you stop defending and start seeing. When the explanations fall away and you're left with the raw truth: this place was never meant to sustain life. And you can't keep pretending it does.
 
-The writing that follows came from the moment I finally stopped adapting and started seeing. When I looked around and realized: this isn't just a hard season. This is a swamp. And I'm drowning in it.
+The writing that follows came from my moment of seeing. Not in a flash of revelation, but in a slow, painful recognition that I'd built a life in a place that was killing me. And the first step toward freedom wasn't a grand gesture—it was simply admitting the truth: This is my swamp. And I'm drowning in it.
 
 ---
 
