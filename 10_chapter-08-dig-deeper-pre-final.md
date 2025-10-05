@@ -12,27 +12,25 @@ last_updated: 2025-10-05 08:57:55
 [Great Is Your Faithfulness](https://www.skylerthomas.com/wp-content/uploads/2025/01/Great-is-Your-Faithfulness.mp3)
 *(Right-click to open in new tab)*
 
-You're standing at the water's edge, and you've taken your first steps in. The water is cool. Clean. Refreshing. And you can feel it beginning to wash away the surface mud—the obvious filth, the visible stains, the stuff everyone can see.
+There's a difference between clean and healed.
 
-But there's something else. Deeper. Underneath.
+You can wash off the surface mud—the visible stains, the obvious filth, the stuff everyone can see. The water does that work quickly. You step in, the dirt rinses away, and you look clean.
 
-Scar tissue.
+But underneath? That's where the real work begins.
 
-You've been wounded before. Many times. And over the years, you've developed layers of protection. Emotional scar tissue that formed over the original pain. Coping mechanisms. Defense strategies. Ways of numbing, avoiding, performing, pretending.
+Underneath the surface are the wounds you've carried for years. The scar tissue that formed over the original pain. The coping mechanisms you developed to survive. The defense strategies that became so automatic you forgot you were using them. The ways of numbing, avoiding, performing, pretending that protected you from feeling the full weight of what happened.
 
-The surface dirt is washing away, but the scar tissue remains. And you're starting to realize: if you want real healing—not just cleaning, but healing—you're going to have to go deeper.
+The surface dirt washes away easily. The scar tissue? That requires excavation.
 
-You're going to have to dig.
+This chapter is about the moment you realize: if you want real healing—not just cleaning, but healing—you're going to have to go deeper. You're going to have to dig.
 
-And digging is terrifying. Because underneath the scar tissue is the original wound. The one you've been protecting, avoiding, medicating for years. The one that still hurts like hell when you accidentally brush against it in the middle of the night.
+And digging is terrifying. Because underneath the scar tissue is the original wound. The one you've been protecting for years. The one that still hurts when you accidentally brush against it in the middle of the night.
 
-To heal that wound, you have to open it again. You have to cut through the scar tissue, drain the toxins, let the air and light reach the infection that's been festering in the dark.
+To heal that wound, you have to open it again. You have to cut through the scar tissue, drain the toxins, let air and light reach the infection that's been festering in the dark.
 
-You can't numb this pain. You can't tip the bottle dry, swallow the pill, inhale the drag, snort the line. Those things just add more scar tissue. They don't heal—they hide.
+You can't numb this. Real healing requires you to feel. To face. To dig.
 
-Real healing requires you to feel. To face. To dig a little deeper.
-
-And here's the terrifying, beautiful truth: you don't have to do it alone. In fact, you can't do it alone.
+The writing that follows came from my season of excavation. When I discovered that time doesn't heal all wounds—it just buries them deeper. And the only way to true healing was through the pain I'd been avoiding for years.
 
 Grace doesn't just wash the surface. Grace goes deep. All the way down to the bedrock truth of who you are beneath the wounds, beneath the scars, beneath the lies you've believed about yourself.
 

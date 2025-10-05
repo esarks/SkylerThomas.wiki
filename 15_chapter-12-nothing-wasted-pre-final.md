@@ -15,25 +15,21 @@ last_updated: 2025-10-04 22:30:00
 [Nothing is Wasted (Remastered)](https://www.skylerthomas.com/wp-content/uploads/2025/08/Nothing-is-Wasted-Remastered.mp3)
 *(Right-click to open in new tab)*
 
-You've been walking in the unforced rhythms long enough now to look back and see something remarkable: the landscape has changed. The swamp is behind you. The water's edge is behind you. Even the first steps into rhythm are behind you.
+There's a peculiar grief that comes from looking back at your life and seeing waste.
 
-And as you look back, a question emerges—one that's been quietly forming in your heart for a while now: *Was any of it wasted?*
+Not just mistakes—those are forgivable. Not just failures—those can be redeemed. But waste. Time lost that you can never recover. Years spent in patterns that brought nothing but destruction. Relationships damaged beyond repair. Potential squandered. Opportunities missed.
 
-The years in the swamp. The mistakes. The wrong turns. The seasons of wandering when you couldn't see the path. The relationships that broke. The dreams that died. The prayers that seemed to go unanswered. The pain that felt pointless.
+You look at your timeline and see seasons that feel like black holes—years where nothing good grew, nothing valuable was learned, nothing redemptive emerged. Just waste.
 
-Was it all just lost time? Wasted years you can never get back?
+And the question haunts you: *Can God really redeem this? Or are some things just... lost?*
 
-This is where the deeper truth of grace reveals itself. Not just that grace rescues you from the swamp. Not just that grace cleanses you at the water's edge. Not even just that grace provides sustainable rhythms for living.
+This is where grace reveals one of its most scandalous promises: in God's economy, nothing is wasted.
 
-But this: **In the economy of God, nothing is wasted.**
+Not "almost nothing." Not "most things." Nothing. Every tear. Every failure. Every lost year. Every broken relationship. Every season you wish you could erase from your story—God can redeem it all.
 
-Every tear. Every trial. Every moment of surrender. Every broken piece. Grace redeems it all. Repurposes it all. Transforms it all into something eternally valuable.
+This doesn't mean the pain wasn't real or the consequences don't matter. It means God specializes in turning crucifixions into resurrections. He takes what looks like absolute waste and transforms it into raw material for redemption.
 
-You're learning to look at your timeline not with regret, but with wonder. Not asking "Why did I waste so much time?" but seeing "How has grace been weaving through it all?"
-
-This is the work of integration. Of redemption. Of discovering that the very things you thought were wasted have become the raw material for transformation.
-
-Nothing is wasted. Not in God's hands.
+This chapter is about learning to see your timeline through the lens of grace. Not with denial that pretends the waste wasn't real. But with faith that believes God can redeem even what seems irredeemable. That the years you thought were lost have been woven into a larger story of transformation. That nothing—absolutely nothing—is wasted in His hands.
 
 ---
 

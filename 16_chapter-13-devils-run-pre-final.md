@@ -15,27 +15,19 @@ last_updated: 2025-10-04 22:35:00
 [Devil's On The Run III (Remix)](https://www.skylerthomas.com/wp-content/uploads/2025/07/Devils-On-The-Run-III-Remix-Remastered-Remix.mp3)
 *(Right-click to open in new tab)*
 
-There's a moment in every wayfarer's journey when you realize something profound: you're not fighting for victory. You're fighting from victory.
+There's a fundamental shift that happens when you stop fighting for victory and start fighting from victory.
 
-For so long, the battle felt desperate. The enemy seemed to have the upper hand. Every temptation was a test you might fail. Every accusation felt like it might stick. Every lie whispered in the darkness seemed to carry weight.
+For years, spiritual warfare felt desperate. Every temptation was a potential defeat. Every accusation felt like it might be true. Every battle left you wondering if you'd survive the next one. You were fighting for freedom, struggling to earn it, trying to prove you deserved it.
 
-You were fighting for victory—trying to earn it, prove it, secure it through your effort and willpower.
+But then you discover something that changes everything: the war is already over. The victory isn't something you have to win—it's something Christ already won. The enemy isn't as powerful as he pretends. He's a defeated foe, stripped of authority, running from the very power that now lives in you.
 
-But somewhere along the way, the truth broke through: the victory is already won. Jesus didn't just defeat the enemy—he disarmed him. Stripped him of authority. Made a public spectacle of him. The war is over. The devil lost.
+This isn't positive thinking or spiritual bravado. This is the reality of the cross. Jesus didn't just survive the enemy's attack—He disarmed him. Made a public spectacle of him. Triumphed over every power of darkness.
 
-And that changes everything about how you fight.
+And because you're in Christ, that victory is yours. Not someday. Right now.
 
-You're not desperately clawing for victory. You're walking in the victory that's already been secured. You're not hoping to win. You're enforcing the win that's already happened.
+This chapter is about learning to fight from rest instead of from fear. To resist from confidence instead of from desperation. To understand that when you stand in truth, the enemy has no choice but to flee—not because you're strong, but because the One in you has already defeated him.
 
-The devil isn't chasing you anymore. You're chasing him. Because in Christ, the devil is on the run.
-
-This is spiritual warfare from a posture of rest. Of confidence. Of knowing that the outcome is already decided. You're not fighting to survive. You're fighting from the strength of one who's already overcome.
-
-And when you understand this—when you really get it—everything shifts. The enemy's lies lose their power. His accusations fall flat. His threats ring hollow.
-
-Because he's already been defeated. And in Christ, you're on the winning side.
-
-The devil is on the run. And you're learning to live in the freedom of that victory.
+The devil is on the run. And you're learning to live in the freedom of that finished victory.
 
 ---
 

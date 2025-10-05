@@ -15,25 +15,21 @@ last_updated: 2025-10-04 22:40:00
 [This Moment is Enough](https://www.skylerthomas.com/wp-content/uploads/2025/09/This-Moment-is-Enough.mp3)
 *(Right-click to open in new tab)*
 
-You've walked through the swamp. You've been washed at the water's edge. You've learned the unforced rhythms of grace. You've discovered that nothing is wasted and that the devil is on the run.
+Most of us live everywhere except the present moment.
 
-And now, you arrive at perhaps the simplest truth of all—and the hardest to live: this moment is enough.
+We replay yesterday's conversations, regretting what we said or didn't say. We rehearse tomorrow's scenarios, anxious about what might happen or what we'll need. We carry the weight of past mistakes into today and borrow future worries to make today even heavier.
 
-Not tomorrow. Not yesterday. This moment. Right here. Right now.
+But we're rarely here. Fully present. Fully alive to this moment.
 
-This breath you're taking. This heartbeat. This present instant where grace is available, where God is near, where life is happening.
+And we wonder why we're exhausted. Why anxiety feels constant. Why life feels like it's always somewhere else—either behind us in regret or ahead of us in fear.
 
-For so long, you lived either in regret of the past or anxiety about the future. You carried yesterday's failures into today. You borrowed tomorrow's worries and made them today's burden.
+Here's the truth that changes everything: this moment is enough.
 
-But the unforced rhythms have been teaching you something different: life is lived in moments. And each moment—when received as a gift, when stewarded with intention, when grounded in God's presence—is enough.
+Not because it's perfect. Not because all your questions are answered or your problems are solved. But because God's name is "I AM"—present tense—and His grace meets you here, now, in this breath, in this step, in this exact moment you're living.
 
-You don't need tomorrow's grace today. You just need today's grace. And it's here. Sufficient. Complete. Enough.
+You don't need tomorrow's grace today. You can't access yesterday's moments anymore. All you have—all you've ever had—is this moment. And when you stop running from it and start receiving it as the gift it is, you discover something remarkable: it's enough.
 
-This is the heart of living in the moment. Not denying tomorrow or ignoring yesterday. But trusting that this present moment is exactly where God meets you. Where transformation happens. Where life is truly lived.
-
-You're learning to fix your eyes. Not on what was or what might be. But on Jesus. On this breath. On the grace that's present right now.
-
-And in this moment—this sacred, sufficient, grace-filled moment—you're discovering something profound: this moment is enough.
+This chapter is about learning to be present. To fix your eyes on Jesus instead of on what was or what might be. To trust that God's provision for this moment is sufficient. To stop living in two time zones—regret and anxiety—and come home to the only time zone that's real: right now.
 
 ---
 
