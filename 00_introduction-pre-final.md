@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1516
-last_updated: 2025-10-05 14:03:03
+last_updated: 2025-10-05 15:26:14
 ---
 
 # Dying Changes Everything: A Wayfarers Journey (Introduction)
-*Last updated: 2025-10-05 14:03:03*
+*Last updated: 2025-10-05 15:26:14*
 
 ## The Wayfarer's Anthem
 

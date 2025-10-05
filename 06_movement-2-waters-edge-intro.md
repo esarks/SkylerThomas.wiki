@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1551
-last_updated: 2025-10-05 14:03:23
+last_updated: 2025-10-05 15:12:37
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Movement 2)
-*Last updated: 2025-10-05 14:03:23*
+*Last updated: 2025-10-05 15:12:37*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 
