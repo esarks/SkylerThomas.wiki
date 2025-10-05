@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1593
-last_updated: 2025-10-05 15:12:47
+last_updated: 2025-10-05 15:26:43
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 7)
-*Last updated: 2025-10-05 15:12:47*
+*Last updated: 2025-10-05 15:26:43*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Amazing Grace I Did Receive

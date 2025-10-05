@@ -1,13 +1,16 @@
 ---
 wp_post_id: 1518
-last_updated: 2025-10-05 15:26:20
+last_updated: 2025-10-05 15:35:07
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 1)
-*Last updated: 2025-10-05 15:26:20*
+*Last updated: 2025-10-05 15:35:07*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp
+
+<img src="https://www.skylerthomas.com/wp-content/uploads/2015/01/IMG_0589_tonemapped.jpg" alt="Alligator in Sawgrass Lake Park" />
+<em>Sawgrass Lake Park, St. Petersburg, FL, Copyright © 2014 by SkylerThomas</em>
 
 ---
 
