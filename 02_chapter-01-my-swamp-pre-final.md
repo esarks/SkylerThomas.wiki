@@ -6,9 +6,8 @@ last_updated: 2025-10-04 22:07:34
 #Dying Changes Everything: A Wayfarers Journey (Chapter 1)
 *Last updated: 2025-10-04 22:07:34*
 
+##Movement 1: The Swamp**
 ### Chapter 1: My Swamp
-
-**Movement 1: The Swamp**
 
 ---
 

@@ -354,6 +354,10 @@ We don't come to grace because we're good enough. We come because we're desperat
 
 You can know the theology of grace—memorize Ephesians 2:8-9, understand justification by faith, articulate the difference between cheap and costly grace—and still not experience grace.
 
+> "For it is by grace you have been saved, through faith—and this is not from yourselves, it is the gift of God—not by works, so that no one can boast."
+>
+> — Ephesians 2:8-9
+
 Because grace isn't just a doctrine. It's an encounter.
 
 The wayfarer moment is when you stop understanding grace in the abstract and start experiencing it in the specific. When it's not just "God loves the world" but "God loves me." Not just "Jesus died for sinners" but "Jesus died for me."
