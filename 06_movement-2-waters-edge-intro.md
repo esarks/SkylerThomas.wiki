@@ -7,8 +7,6 @@ last_updated: 2025-10-04 22:07:46
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 
-*Last updated: 2025-10-04 22:07:46*
-
 > "Let anyone who is thirsty come to me and drink. Whoever believes in me, as Scripture has said, rivers of living water will flow from within them."
 >
 > — John 7:37-38

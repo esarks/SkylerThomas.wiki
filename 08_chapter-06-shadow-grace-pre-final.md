@@ -5,12 +5,8 @@ last_updated: 2025-10-04 22:07:53
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 6)
 
+### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 6: In the Shadow of Your Grace
-
-*Last updated: 2025-10-04 22:07:53*
-**Movement 2: At the Water's Edge**
-
----
 
 [In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
 *(Right-click to open in new tab)*

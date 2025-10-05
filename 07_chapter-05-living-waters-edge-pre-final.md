@@ -5,12 +5,8 @@ last_updated: 2025-10-04 22:07:49
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 5)
 
+### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: Living Waters Edge
-
-*Last updated: 2025-10-04 22:07:49*
-**Movement 1: The Swamp**
-
----
 
 [Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3)
 *(Right-click to open in new tab)*

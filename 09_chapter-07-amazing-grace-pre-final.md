@@ -5,12 +5,8 @@ last_updated: 2025-10-04 22:07:56
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 7)
 
+### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Amazing Grace I Did Receive
-
-*Last updated: 2025-10-04 22:07:56*
-**Movement 2: At the Water's Edge**
-
----
 
 [Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Amazing-Grace-Male-2.mp3)
 *(Right-click to open in new tab)*

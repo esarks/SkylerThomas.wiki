@@ -5,12 +5,8 @@ last_updated: 2025-10-04 22:07:59
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 8)
 
+### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper
-
-*Last updated: 2025-10-04 22:07:59*
-**Movement 2: At the Water's Edge**
-
----
 
 [Great Is Your Faithfulness](https://www.skylerthomas.com/wp-content/uploads/2025/01/Great-is-Your-Faithfulness.mp3)
 *(Right-click to open in new tab)*
