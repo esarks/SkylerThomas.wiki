@@ -1,9 +1,10 @@
 ---
 wp_post_id: 1589
-last_updated: 2025-10-04 22:07:49
+last_updated: 2025-10-05 08:57:46
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 5)
+*Last updated: 2025-10-05 08:57:46*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: Living Waters Edge
