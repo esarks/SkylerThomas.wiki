@@ -14,19 +14,19 @@ last_updated: 2025-10-05 08:57:33
 
 Here's the pattern most of us follow when life falls apart:
 
-First, we try to fix it ourselves. We strategize, problem-solve, make lists, work harder. We're competent people—we've handled crises before. Surely we can handle this one too.
+First, we try to fix it ourselves. We strategize, problem-solve, work harder. We're competent—we've handled crises before.
 
-When that doesn't work, we try to manage it. We numb the pain, distract ourselves, stay busy enough that we don't have to feel the weight. We medicate with work, Netflix, food, shopping, scrolling—whatever keeps the darkness at bay for a few more hours.
+When that doesn't work, we try to manage it. We numb the pain, stay busy, medicate with work, Netflix, food, scrolling—whatever keeps the darkness at bay.
 
-When that stops working, we start bargaining. If I just... If they would... If this changes... We make deals with God, with ourselves, with the universe. Desperate negotiations from a position of no power.
+When that stops working, we start bargaining. *If I just... If they would... If this changes...* Desperate negotiations from a position of no power.
 
-And finally—only finally—when we've exhausted every other option, when we're flat on our backs with nothing left, we pray. Not the polished prayers we learned in Sunday school. Not the performance prayers we offer in public. But the raw, desperate, honest prayers that are barely more than groans: "Help."
+And finally—only finally—when we've exhausted every other option, when we're flat on our backs with nothing left, we pray. Not the polished prayers we learned in Sunday school, but the raw, honest prayers that are barely more than groans: "Help."
 
-This chapter is about that moment. The moment when self-sufficiency collapses. When all our strategies fail. When we run out of moves and discover that maybe—just maybe—running out of moves was the point all along.
+This chapter is about that moment. When self-sufficiency collapses. When all our strategies fail. When we run out of moves and discover that running out of moves was the point all along.
 
-Because prayer isn't the last resort when everything else fails. Prayer is the first reality we keep trying to avoid: we need God more than we need solutions. We need His presence more than we need our problems fixed. We need relationship more than we need rescue.
+Because prayer isn't the last resort when everything else fails. Prayer is the first reality we keep trying to avoid: we need God more than we need solutions.
 
-The writing that follows came from a season when I learned to pray honest prayers instead of pretty ones. When I stopped performing for God and started crying out to Him. When "But then I prayed" became the turning point in every valley I walked through.
+The writing that follows came from a season when I learned to pray honest prayers instead of pretty ones. When "But then I prayed" became the turning point in every valley I walked through.
 
 Prayer in the swamp doesn't look like prayer on the mountaintop. Mountaintop prayer is full of praise and gratitude, hands raised, voice strong. Swamp prayer is different.
 

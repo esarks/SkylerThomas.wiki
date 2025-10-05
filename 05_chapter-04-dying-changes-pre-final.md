@@ -14,39 +14,27 @@ last_updated: 2025-10-05 08:57:40
 
 Someone once said: "Almost dying changes little. Dying changes everything."
 
-It's true. You can come close to the edge, peek over, and walk back unchanged. You can almost hit bottom and still cling to the old life. Almost-dying gives you a scare, maybe even a wake-up call. But it doesn't transform you.
+You can come close to the edge, peek over, and walk back unchanged. You can almost hit bottom and still cling to the old life. Almost-dying gives you a scare, maybe a wake-up call. But it doesn't transform you.
 
 Dying does.
 
-I'm not talking about biological death. I'm talking about the spiritual deaths we all must undergo if we're going to truly live.
+I'm not talking about biological death. I'm talking about the spiritual deaths we must undergo if we're going to truly live. The kind Paul described when he wrote, "I face death daily" (1 Corinthians 15:31). Not once. Daily.
 
-If you grew up in church, you understand baptism's symbolism—going under the water represents death and burial, rising up represents resurrection to new life. We learned this at twelve, maybe younger. We nodded along in Sunday School. We got baptized. We thought we understood.
+Because here's what they don't tell you when you get baptized at twelve: that moment in the pool wasn't the end of dying. It was the beginning.
 
-But here's what they didn't tell us: that single moment in the baptismal pool wasn't the end of dying. It was the beginning.
-
-> "I face death daily—yes, just as surely as I boast about you in Christ Jesus our Lord."
->
-> — 1 Corinthians 15:31
-
-Paul didn't die once and call it done. He died daily. Every day brought another death—to self, to ego, to control, to certainty.
-
-The truth is, spiritual death isn't a one-time childhood event. It's a journey that unfolds across our entire lives—physically, spiritually, mentally. The swamp many of us find ourselves in has nothing to do with that twelve-year-old standing in the baptismal waters. That child believed. That child meant it.
-
-But life happened. Pain accumulated. False selves formed. Idols crept in. And the death that needs to happen now is different from the death we symbolized back then.
+The swamp you've been living in has nothing to do with that child standing in the baptismal waters. That child believed. That child meant it. But life happened. Pain accumulated. False selves formed. Idols crept in. And the death that needs to happen now is different from the death you symbolized back then.
 
 There's a moment in every spiritual journey when you realize: something has to die.
 
-Maybe it's a relationship that's turned toxic. Maybe it's a dream that's become an idol. Maybe it's the version of yourself you've been clinging to—the capable one, the strong one, the one who has it all together.
+Maybe it's a relationship that's turned toxic. Maybe it's a dream that's become an idol. Maybe it's the version of yourself you've been clinging to—the capable one, the strong one, the one who has it all together. Maybe it's your understanding of God—the tame, manageable version you created to feel safe.
 
-Maybe it's your understanding of God—the tame, predictable, manageable God you created to feel safe.
+Something has to die. And you know it.
 
-Something has to die. And you know it. But knowing it and accepting it are very different things.
-
-Death feels like defeat—like failure, like the end.
+Death feels like defeat. Like failure. Like the end.
 
 But what if death is actually the beginning?
 
-I died twice—once to my old self, once to my illusions about God. Both deaths were grace.
+The writing that follows came from my two deaths—once to my old self, once to my illusions about God. Both felt like endings. Both turned out to be grace.
 
 > "I have been crucified with Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me."
 >

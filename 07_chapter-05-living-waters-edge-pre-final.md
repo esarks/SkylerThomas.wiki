@@ -12,41 +12,23 @@ last_updated: 2025-10-05 08:57:46
 [Living Waters Edge](https://www.skylerthomas.com/wp-content/uploads/2024/12/Miracle.mp3)
 *(Right-click to open in new tab)*
 
-You're standing at the edge of a river.
+There's a moment between leaving and arriving that feels impossible.
 
-It's early morning. The kind of morning where the world holds its breath. Mist rises from the water in slow, graceful spirals, catching the first golden rays of sun breaking over the horizon. The light transforms everything it touches—tree branches become gilded, water becomes liquid gold, even the air seems to shimmer with possibility.
+You've left the swamp—made the decision, taken the first steps, walked away from the place that was killing you. But you haven't arrived anywhere yet. You're in the liminal space. The threshold. The water's edge.
 
-You can hear the water. Not rushing, not violent, but steady. Constant. The sound of something that has flowed for thousands of years and will flow for thousands more. It's the sound of life itself—persistent, relentless, unstoppable.
+Behind you: everything you've known. The familiar toxicity. The adaptive survival patterns. The identity you built in the muck.
 
-Behind you: the swamp.
+Ahead of you: the unknown. Clean water that both attracts and terrifies you. An invitation you're not sure you're qualified to accept.
 
-You can still smell it on your clothes. That thick, decaying odor that clings to everything. Still feel the weight of it in your bones, in your muscles, in the deepest parts of your soul. The mud has dried on your skin, crusted and cracking. Your feet are heavy with it. Your hands are stained with it.
+And here's what makes this moment so hard: the swamp is still on you. You can smell it on your clothes, feel the dried mud cracking on your skin, taste the bitterness in your mouth. You've left, but you're not yet clean. You've chosen freedom, but you're not yet free.
 
-The swamp is behind you, but it's still on you. Still in you.
+This is the water's edge—where decision meets transformation. Where leaving meets arriving. Where the old is passing away but the new hasn't yet fully come.
 
-Ahead of you: the water.
+And the question that haunts you here is simple: Can I really step into that clean water looking like this?
 
-It's nothing like the murky, stagnant pools of the swamp. This water is clear. You can see straight through to the bottom, where smooth stones rest, worn by centuries of current. You can see fish darting in the shallows. You can see the way the sunlight penetrates all the way down, illuminating even the depths.
+Part of you wants to clean up first. Get yourself together. Become worthy of the gift before you receive it. But there's no pre-water ritual. There's no "get yourself ready first" station. There's just the water. And you. And the invitation.
 
-This water is clean. Clean in a way you'd almost forgotten water could be. Clean in a way that makes you suddenly, painfully aware of just how filthy you are.
-
-And part of you thinks: I can't step into that water like this. I have to clean up first.
-
-But there's nowhere to clean up. There's no pre-water ritual. There's no "get yourself together first" station. There's no bathroom where you can wash your hands and face before approaching the real cleansing.
-
-There's just the water. And you. And the invitation.
-
-You look down at yourself. Really look. The mud is thick on your legs, your arms, your hands. Your clothes are torn and stained beyond recognition. You can feel the grit under your fingernails, taste the bitterness of the swamp still in your mouth.
-
-How can you step into that beautiful, clean water looking like this? What if you contaminate it? What if your filth is too much even for this river?
-
-But the water just keeps flowing. Steady. Constant. Inviting.
-
-Your feet are bare. You don't remember taking off your shoes, but somewhere between the swamp and here, they were left behind. The grass is cool beneath your feet, still wet with morning dew. Each blade is a small, gentle reminder that you're standing on solid ground now. Not sinking. Not drowning. Standing.
-
-You take a step closer to the edge. Then another.
-
-The sound of the water grows louder. Not threatening—welcoming. Like it's been waiting for you. Like it knows your name.
+The writing that follows came from my time at this threshold. When I'd made the decision to leave but couldn't yet see how transformation would happen. When I stood at the edge of grace, covered in swamp, and had to learn the hardest lesson: you don't clean up to receive grace. Grace is what cleans you up.
 
 You kneel at the water's edge, hands trembling. The bank is soft under your knees. You lean forward, cupping your hands together, and dip them into the water.
 

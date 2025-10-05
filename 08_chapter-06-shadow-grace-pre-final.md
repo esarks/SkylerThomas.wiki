@@ -12,19 +12,23 @@ last_updated: 2025-10-05 08:57:49
 [In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
 *(Right-click to open in new tab)*
 
-The desert sun beats down without mercy. You've been walking for hours—maybe days—and every step feels heavier than the last. The heat shimmers off the sand, distorting the horizon into liquid mirages. Your lips are cracked, your throat raw, your skin burning.
+You've been washed. You've stepped into the water, felt grace begin its work, experienced the first cleansing. And you thought—maybe you hoped—that would be the end of the hard part.
 
-And then you see it: a rock formation jutting up from the flat expanse, casting a wedge of shadow across the sand. It's not much—just a sliver of shade—but in this scorching wasteland, it's everything.
+But you're discovering something: leaving the swamp doesn't mean instant arrival in paradise. There's a wilderness between the swamp and the promised land. A space of formation. A season of walking.
 
-You stumble toward it, collapse into the shadow's cool mercy, and for the first time in hours, you can breathe. The shadow doesn't eliminate the sun. The desert is still there. The heat still radiates from the sand. But in this small space of covering, you're sheltered. Protected. Held.
+And the wilderness is hard in different ways than the swamp was.
 
-This is what it means to dwell in the shadow of God's grace.
+The swamp was toxic and suffocating. The wilderness is exposed and relentless. In the swamp, you couldn't breathe. In the wilderness, you feel every scorching reality. The heat beats down. The path stretches endlessly. Your resources feel insufficient for the journey.
 
-Not escape from the scorching realities of life. Not removal from the wilderness. But shelter within it. Covering. Protection. The promise that you don't face the heat alone.
+This is where many wayfarers give up. They expect grace to remove them from all difficulty. To eliminate every trial. To make life comfortable and easy. And when they discover grace does something different—provides shelter within the trial rather than escape from it—they're tempted to turn back.
 
-You've left the swamp, but you're not yet in the promised land. You're in the liminal space—the water's edge, the transition, the in-between. And in this vulnerable place, you're learning something crucial: grace isn't just rescue from the pit. Grace is also shelter in the wilderness.
+But here's what you're learning: grace isn't just rescue from the pit. Grace is also shelter in the wilderness.
 
-The shadow proves there's light. And where there's light, there's the One who is Light.
+The shadow doesn't eliminate the sun. It provides covering under it. Grace doesn't always remove the hard season. It shelters you through it.
+
+This chapter is about dwelling in that shadow. About learning that God's presence in the midst of difficulty is grace enough. That you don't face the heat alone.
+
+The writing that follows came from my wilderness season. When I'd been washed but not yet arrived. When I had to learn that grace isn't always escape—sometimes it's shelter. And that shelter is enough.
 
 ---
 

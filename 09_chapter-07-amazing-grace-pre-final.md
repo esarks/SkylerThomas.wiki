@@ -12,39 +12,27 @@ last_updated: 2025-10-05 08:57:52
 [Amazing Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Amazing-Grace-Male-2.mp3)
 *(Right-click to open in new tab)*
 
-You're standing at the edge of the water, and you know you don't deserve to be here.
+You know the feeling when you realize you've been given something you absolutely don't deserve?
 
-The swamp is behind you, but it's still on you. The mud has dried into your skin. The stench clings to your clothes. You can feel the weight of everything you've done—every failure, every betrayal, every moment you chose your way instead of His way—pressing down on your shoulders like stones.
+Not a small gift. Not a favor you could repay. But something so extravagant, so unearned, so wildly disproportionate to anything you've done that it stops you in your tracks.
 
-And the water in front of you? It's so clean. So pure. So... holy.
+That's grace.
 
-This isn't water from the swamp, murky and stagnant. This is living water. Clear. Flowing. You can see straight to the bottom. And looking at that clarity, you become acutely, painfully aware of how filthy you are.
+And here's what makes it so hard to receive: we've been conditioned to believe grace is for people who are mostly good. People who stumbled a little but tried their best. People who deserve a second chance because they've earned it through their effort.
 
-Part of you wants to turn back. Part of you thinks: I don't belong here. I'm too far gone. I've trampled on too many gifts. I've made too many mistakes. I've run too far in the wrong direction.
+But that's not grace. That's mercy. That's fairness. That's getting what we've worked for.
 
-Grace is for people who are mostly good, right? People who only stumbled a little. People who tried their best and just need a small assist.
+Grace is different. Grace is scandalous. Grace is for wretches.
 
-But you? You didn't stumble. You ran. You built your own throne and ruled from it. You wrote your own plan and ignored His. You knew the truth and chose the lie anyway.
-
-How can grace reach someone like you?
-
-And then, in the stillness, you hear it. Not audibly. Not like thunder from heaven. But unmistakably, in the deepest part of your soul, you hear it:
+Not people who stumbled—people who ran. Not people who tried their best—people who didn't even try. Not people who deserve it—people who absolutely, categorically, objectively do not.
 
 *"Amazing grace, how sweet the sound, that saved a wretch like me."*
 
-Not a mostly-good person. Not someone who tried hard. Not someone who deserves it.
+Not a mostly-good person. A wretch.
 
-A wretch.
+This chapter is about receiving what you don't deserve. About standing at the edge of clean water while still covered in swamp mud and discovering: the water isn't waiting for you to clean up first. The water is what cleans you up.
 
-Someone who was lost. Blind. Dead in their grave of their own making.
-
-And the grace that saves wretches? That's the kind of grace standing before you now. Scandalous. Unearned. Outrageous. Beautiful.
-
-You look at the water again. And this time, you see it differently. It's not there to judge how dirty you are. It's there to wash you clean.
-
-So you take a step forward. Just one. Your foot touches the water's edge.
-
-And the water doesn't recoil. It doesn't pull back. It receives you.
+The writing that follows came from my encounter with scandalous grace. When I'd trampled on every gift, ignored every warning, chosen my way instead of His—and discovered that grace wasn't done with me. That grace, in fact, had just begun.
 
 ---
 
