@@ -1,13 +1,13 @@
 ---
 wp_post_id: 1595
-last_updated: 2025-10-05 01:37:20
+last_updated: 2025-10-04 22:07:59
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 8)
 
-# Chapter 8: Dig a Little Deeper
+### Chapter 8: Dig a Little Deeper
 
-*Last updated: 2025-10-05 01:37:20*
+*Last updated: 2025-10-04 22:07:59*
 **Movement 2: At the Water's Edge**
 
 ---
@@ -45,7 +45,7 @@ But you have to let it. You have to dig.
 
 ## Key Themes
 
-### 1. The Depths of Grace: How Wide, How Long, How High, How Deep
+**1. The Depths of Grace: How Wide, How Long, How High, How Deep**
 
 The Apostle Paul prays one of the most beautiful prayers in Scripture in Ephesians 3:
 
@@ -73,7 +73,7 @@ Philip Yancey writes:
 
 Grace doesn't wait at the surface for us to climb up. It descends—all the way down to the lowest, darkest, most wounded places. That's where grace does its deepest work.
 
-### 2. Spiritual Formation as Excavation, Not Construction
+**2. Spiritual Formation as Excavation, Not Construction**
 
 We tend to think of spiritual growth as building something. Adding disciplines, improving behavior, constructing a better version of ourselves.
 
@@ -101,7 +101,7 @@ Thomas Merton understood this deeply:
 
 Excavation isn't just about removing what's false—it's about uncovering who we truly are in God. The two discoveries are one journey.
 
-### 3. Digging Through the Layers
+**3. Digging Through the Layers**
 
 The journey inward follows a pattern. Not everyone goes through these layers in the same order, but most of us encounter them:
 
@@ -145,7 +145,7 @@ This truth was true before the wounds. It remained true through the wounds. And 
 
 Digging deeper means excavating through performance, shame, wounds, and false beliefs until you hit bedrock. Until you touch the truth of who you actually are in Christ.
 
-### 4. Finding Treasure Buried in the Depths
+**4. Finding Treasure Buried in the Depths**
 
 Jesus tells a parable in Matthew 13:
 
@@ -173,7 +173,7 @@ Eugene Peterson writes:
 
 Digging deeper means going back to bedrock truth—not our opinions, not our feelings, but what Scripture reveals about who God is and who we are in Him. That's the treasure buried in the field.
 
-### 5. Surface Religion vs. Deep Transformation
+**5. Surface Religion vs. Deep Transformation**
 
 Jesus had no patience for surface religion. He called out the Pharisees repeatedly for their performance—they looked good on the outside but were rotten inside.
 
@@ -213,7 +213,7 @@ Surface religion settles for low thoughts of God—a manageable deity who confir
 
 ## Biblical Parallels
 
-### Isaac Re-Digging the Wells (Genesis 26:18)
+**Isaac Re-Digging the Wells (Genesis 26:18)**
 
 After Abraham died, the Philistines filled in all the wells Abraham had dug. Wells were life in that arid land—without water, you couldn't survive. So the Philistines filling in the wells was an act of sabotage, an attempt to drive Isaac out.
 
@@ -233,7 +233,7 @@ Digging deeper means re-opening the wells. Going back to what was true from the 
 
 And when you do, the water is still there. Still living. Still life-giving.
 
-### The Treasure in the Field (Matthew 13:44)
+**The Treasure in the Field (Matthew 13:44)**
 
 We've already touched on this, but it bears repeating. The treasure is hidden. Buried. You don't see it from the surface.
 
@@ -241,7 +241,7 @@ But when you find it—when you dig deep enough to uncover it—joy explodes. No
 
 The kingdom of heaven isn't just "out there." It's "in here." Within you. Buried under layers. And when you dig deep enough to find it, you realize: this is what I've been searching for. This is home.
 
-### Deep Calls to Deep (Psalm 42:7)
+**Deep Calls to Deep (Psalm 42:7)**
 
 The psalmist writes:
 
@@ -265,7 +265,7 @@ Timothy Keller writes:
 
 The deep waters aren't a place to avoid—they're the place where we encounter God most profoundly. When we stop running from our depths and instead invite God into them, transformation becomes possible.
 
-### The Woman at the Well Going Deeper (John 4)
+**The Woman at the Well Going Deeper (John 4)**
 
 We've looked at the woman at the well before, but notice the progression of the conversation. It starts surface-level:
 

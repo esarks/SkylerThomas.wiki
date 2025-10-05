@@ -1,13 +1,13 @@
 ---
 wp_post_id: 1589
-last_updated: 2025-10-05 01:37:11
+last_updated: 2025-10-04 22:07:49
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 5)
 
-# Chapter 5: Living Waters Edge
+### Chapter 5: Living Waters Edge
 
-*Last updated: 2025-10-05 01:37:11*
+*Last updated: 2025-10-04 22:07:49*
 **Movement 1: The Swamp**
 
 ---
@@ -75,7 +75,7 @@ The sun climbs higher. The mist begins to thin. And you're still kneeling at the
 
 ## Key Themes
 
-### 1. Water as Metaphor for Grace, Healing, and Forgiveness
+**1. Water as Metaphor for Grace, Healing, and Forgiveness**
 
 Water runs through Scripture like a river through a landscape—sometimes quiet and life-giving, sometimes wild and dangerous, always significant. From the very first verses of Genesis to the final chapter of Revelation, water marks the places where God meets humanity.
 
@@ -107,7 +107,7 @@ Philip Yancey captures this beautifully:
 
 The water's edge is where we come face to face with grace. Not as a concept. Not as theology. But as reality. As tangible as the river in front of us. As real as water on skin.
 
-### 2. The Edge as the Place of Encounter
+**2. The Edge as the Place of Encounter**
 
 Edges matter in Scripture. Thresholds. Boundaries. The places where one thing ends and another begins. The water's edge is one of those sacred thresholds—a place where heaven and earth seem to touch, where the ordinary becomes extraordinary, where people meet God.
 
@@ -181,7 +181,7 @@ Eugene Peterson writes:
 
 The water's edge is where that intersection happens. Where God's grace meets our desperate need. Where theology becomes experience.
 
-### 3. The Transition from Running From God to Running To God
+**3. The Transition from Running From God to Running To God**
 
 There's a psychological and spiritual shift that happens at the water's edge. A reversal. A turning.
 
@@ -231,7 +231,7 @@ The water's edge is where I stopped running from God and started stumbling towar
 
 And He didn't. He doesn't. He never does.
 
-### 4. Baptism: Death to Old, Birth to New
+**4. Baptism: Death to Old, Birth to New**
 
 Baptism is the ritual of the water's edge. It's the physical enactment of what happens spiritually when we come to Christ. Going under—death, burial of the old self. Coming up—resurrection, new life, new creation.
 
@@ -269,7 +269,7 @@ Dietrich Bonhoeffer speaks to this profound reality:
 
 Baptism isn't only about our pledge to God—it's also about God's pledge to us. The water's edge is where we receive what Christ offers, not where we prove we're worthy to receive it.  What we give is ourselves, just as we are.
 
-### 5. The Vulnerability of Letting Yourself Be Washed
+**5. The Vulnerability of Letting Yourself Be Washed**
 
 There's something deeply vulnerable about being washed. To be washed, you have to be touched. You have to let someone see the dirt. You have to stop hiding.
 
@@ -337,7 +337,7 @@ You can be stepping toward the water and still be covered in swamp mud. That's n
 
 ## Biblical Parallels
 
-### Woman at the Well (John 4:1-42)
+**Woman at the Well (John 4:1-42)**
 
 We've already explored this encounter in detail, but it bears revisiting because it's the anchor story for this chapter. The woman comes alone, in shame, at noon. She meets Jesus at the water's edge—at Jacob's well. And everything changes.
 
@@ -349,7 +349,7 @@ She leaves her water jar and runs to tell the town: "Come, see a man who told me
 
 Being truly known and truly loved—that's the miracle of living water.
 
-### Jesus' Baptism (Matthew 3:13-17)
+**Jesus' Baptism (Matthew 3:13-17)**
 
 Jesus didn't need baptism. He had no sin to wash away. No confession to make. No repentance to enact. So why did He wade into the Jordan and let John baptize Him?
 
@@ -373,7 +373,7 @@ That's the message at the water's edge for you too: You are beloved. Before you 
 
 The Father's voice over Jesus is the Father's voice over you when you emerge from the water: "This is my beloved child, with whom I am well pleased."
 
-### Crossing the Jordan (Joshua 3:14-17)
+**Crossing the Jordan (Joshua 3:14-17)**
 
 Israel stood on the edge of promise. Forty years of wandering were over. The promised land was visible across the Jordan River. But between them and the promise: a flooding river.
 
@@ -387,7 +387,7 @@ The miracle didn't happen before they stepped in. It happened when they stepped 
 
 The water's edge is where obedience meets miracle. You don't wait for the path to be clear. You step toward the water, and the path clears as you walk.
 
-### Naaman Washing in the Jordan (2 Kings 5:1-14)
+**Naaman Washing in the Jordan (2 Kings 5:1-14)**
 
 Naaman was a powerful man. Commander of the army of Aram. Successful. Respected. Feared. But he had leprosy—a disease that was slowly destroying him, no matter how powerful he was.
 

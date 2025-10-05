@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1540
-last_updated: 2025-10-05 01:37:05
+last_updated: 2025-10-04 22:07:43
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 4)
-*Last updated: 2025-10-05 01:37:05*
+*Last updated: 2025-10-04 22:07:43*
 
 ### Chapter 4: Dying Changes Everything
 
@@ -59,7 +59,7 @@ Before resurrection, there must be a tomb.
 
 ## Key Themes
 
-### 1. Death as Transformation
+**1. Death as Transformation**
 
 Death in Scripture is rarely just about biological cessation. It's about transformation, passage, transition.
 
@@ -85,7 +85,7 @@ But here's what I didn't understand then: God wasn't destroying me out of anger.
 
 The false self had to die so the true self could begin to live.
 
-### 2. The Death of the False Self
+**2. The Death of the False Self**
 
 The false self is the person you've been pretending to be. The mask you wear. The performance you give. The image you maintain. Richard Rohr contrasts the true self (the person God created you to be, made in God's image) with the false self (the person you think you need to be to survive, to be loved, to matter).
 
@@ -121,7 +121,7 @@ The death of the false self is terrifying because it feels like losing yourself.
 | Image-management | Authenticity |
 | Exhausting | Life-giving |
 
-### 3. Dying to Control, Certainty, Performance
+**3. Dying to Control, Certainty, Performance**
 
 Control is one of the hardest things to surrender. We want to manage outcomes, predict futures, protect ourselves from pain.
 
@@ -159,7 +159,7 @@ Brennan Manning exposed this religious trap:
 
 The death of performance means you stop. You rest. You receive. You let yourself be loved not because you're impressive, but because you're beloved.
 
-### 4. Why Resurrection Requires a Tomb
+**4. Why Resurrection Requires a Tomb**
 
 You can't be raised unless you've died. You can't experience resurrection unless you've been in the tomb.
 

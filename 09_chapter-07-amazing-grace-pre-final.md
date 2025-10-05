@@ -1,13 +1,13 @@
 ---
 wp_post_id: 1593
-last_updated: 2025-10-05 01:37:17
+last_updated: 2025-10-04 22:07:56
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 7)
 
-# Chapter 7: Amazing Grace I Did Receive
+### Chapter 7: Amazing Grace I Did Receive
 
-*Last updated: 2025-10-05 01:37:17*
+*Last updated: 2025-10-04 22:07:56*
 **Movement 2: At the Water's Edge**
 
 ---
@@ -53,7 +53,7 @@ And the water doesn't recoil. It doesn't pull back. It receives you.
 
 ## Key Themes
 
-### 1. The Scandal of Grace: For the Undeserving
+**1. The Scandal of Grace: For the Undeserving**
 
 Grace is scandalous precisely because it's for people who don't deserve it. If you deserved it, it wouldn't be grace—it would be payment. A transaction. You do X, you get Y.
 
@@ -91,7 +91,7 @@ Philip Yancey writes powerfully about this scandal:
 
 Grace is dangerous precisely because it refuses to play by our rules. It doesn't wait for worthiness. It doesn't demand payment. It just gives—freely, scandalously, outrageously.
 
-### 2. Trading True Freedom for False Freedom
+**2. Trading True Freedom for False Freedom**
 
 The writing from the blog captures this perfectly:
 
@@ -121,7 +121,7 @@ True freedom isn't found in ruling our own throne—it's found in bowing before 
 
 The pathway to this freedom is counterintuitive: it requires us to step off our dead-end road and run toward the very One we've been fleeing from.
 
-### 3. From the Grave to the Water's Edge
+**3. From the Grave to the Water's Edge**
 
 The progression in the writing is crucial:
 
@@ -142,7 +142,7 @@ The water of life is right there. Close enough to see. Close enough to reach. Bu
 
 Will we stay on the familiar path, even though it's killing us? Or will we step off into the unknown, trusting that God will catch us?
 
-### 4. The Decision: Fleeing or Embracing
+**4. The Decision: Fleeing or Embracing**
 
 *"Would I turn around and walk away / Fleeing from the water's edge / Or would I leave my road and run to Him / Embracing His freedom pledge"*
 
@@ -164,7 +164,7 @@ That's all grace requires. Not perfection. Not performance. Just trust.
 
 Trust that God is who He says He is. Trust that grace is real. Trust that the water won't reject you.
 
-### 5. The Lifting: God's Hand Raises Us
+**5. The Lifting: God's Hand Raises Us**
 
 *"With each step I took, I felt His hand / Lifting me out of my grave"*
 
@@ -188,7 +188,7 @@ You can't resurrect yourself. You can only be resurrected. And that's what God d
 
 From death to life. From grave to grace. From wretch to beloved.
 
-### 6. Addressing Objections: Cheap Grace vs. Costly Grace
+**6. Addressing Objections: Cheap Grace vs. Costly Grace**
 
 Whenever we talk about grace being free, unearned, and given to the undeserving, someone will object: "But doesn't that make grace cheap? Doesn't that give people license to sin?"
 
@@ -214,7 +214,7 @@ The grace extended at the water's edge is costly grace. It cost Jesus His life. 
 
 ## Biblical Parallels
 
-### Jonah: Running from God, Saved by Grace (Jonah 1-2)
+**Jonah: Running from God, Saved by Grace (Jonah 1-2)**
 
 We've touched on Jonah already, but his story deserves deeper exploration because it's the perfect picture of grace pursuing the rebellious.
 
@@ -234,7 +234,7 @@ God doesn't lecture Jonah. Doesn't shame him. Doesn't say, "You should have list
 
 This is amazing grace. Grace that pursues the runner. Grace that rescues the rebel. Grace that gives second chances—and third, and fourth, and hundredth.
 
-### The Prodigal Son: From the Pigpen to the Father's Embrace (Luke 15:11-32)
+**The Prodigal Son: From the Pigpen to the Father's Embrace (Luke 15:11-32)**
 
 The younger son demands his inheritance early (essentially wishing his father dead), leaves home, squanders everything in wild living, and ends up in a pigpen, so desperate he's eating pig food.
 
@@ -256,7 +256,7 @@ This is scandalous grace. The son deserves nothing. He's squandered everything. 
 
 Grace isn't based on worthiness. It's based on relationship. And in God's economy, you're a son or daughter not because you've earned it but because He's declared it.
 
-### The Woman Caught in Adultery: No Condemnation (John 8:1-11)
+**The Woman Caught in Adultery: No Condemnation (John 8:1-11)**
 
 The religious leaders drag a woman caught in adultery before Jesus. The Law says she should be stoned. They're testing Jesus, trying to trap Him.
 
@@ -276,7 +276,7 @@ That's grace. Unearned. Undeserved. Freely given.
 
 And notice what follows: "Go now and leave your life of sin." Grace doesn't excuse sin—it empowers transformation. It doesn't say, "Keep living however you want." It says, "You're free now. Free from condemnation. Free from the power of sin. So go live like the free person you are."
 
-### Zacchaeus: Grace That Seeks the Seeker (Luke 19:1-10)
+**Zacchaeus: Grace That Seeks the Seeker (Luke 19:1-10)**
 
 Zacchaeus is a chief tax collector—a collaborator with Rome, a thief who's grown rich by extorting his own people. He's hated. Despised. Excluded.
 

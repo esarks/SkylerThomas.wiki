@@ -1,13 +1,13 @@
 ---
 wp_post_id: 1591
-last_updated: 2025-10-05 01:37:14
+last_updated: 2025-10-04 22:07:53
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 6)
 
-# Chapter 6: In the Shadow of Your Grace
+### Chapter 6: In the Shadow of Your Grace
 
-*Last updated: 2025-10-05 01:37:14*
+*Last updated: 2025-10-04 22:07:53*
 **Movement 2: At the Water's Edge**
 
 ---

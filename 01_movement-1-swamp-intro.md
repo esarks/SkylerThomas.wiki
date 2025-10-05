@@ -1,13 +1,13 @@
 ---
 wp_post_id: 1536
-last_updated: 2025-10-05 01:36:53
+last_updated: 2025-10-04 22:07:31
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Movement 1)
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 
-*Last updated: 2025-10-05 01:36:53*
+*Last updated: 2025-10-04 22:07:31*
 
 > "The LORD is close to the brokenhearted and saves those who are crushed in spirit."
 >
