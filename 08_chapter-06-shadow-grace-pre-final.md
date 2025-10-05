@@ -1,4 +1,11 @@
+---
+wp_post_id: 1591
+last_updated: 2025-10-05 00:19:00
+---
+
 # Chapter 6: In the Shadow of Your Grace
+
+*Last updated: 2025-10-05 00:19:00*
 **Movement 2: At the Water's Edge**
 
 ---
