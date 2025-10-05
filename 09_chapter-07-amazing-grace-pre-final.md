@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1593
-last_updated: 2025-10-05 16:14:39
+last_updated: 2025-10-05 16:40:58
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 7)
-*Last updated: 2025-10-05 16:14:39*
+*Last updated: 2025-10-05 16:40:58*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Amazing Grace I Did Receive
@@ -433,7 +433,7 @@ Was blind but now I see
 
 ## Song Integration
 
-This writing came out of one of the longest, darkest seasons of my life. I'd been living what I thought was freedom—making my own choices, ruling my own life, writing my own plan. I'd grown up knowing the truth, but I'd convinced myself I could improve on it. Make it work better for me.
+This writing came out of a time when I'd been living what I thought was freedom—making my own choices, ruling my own life, writing my own plan. I'd grown up knowing the truth, but I'd convinced myself I could improve on it. Make it work better for me.
 
 The lie was subtle: "You don't have to rebel completely. Just tweak the plan a little. Take what works, leave what doesn't. You're smart enough to figure this out."
 

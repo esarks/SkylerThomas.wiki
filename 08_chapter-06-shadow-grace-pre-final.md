@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1591
-last_updated: 2025-10-05 16:14:36
+last_updated: 2025-10-05 16:40:55
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 6)
-*Last updated: 2025-10-05 16:14:36*
+*Last updated: 2025-10-05 16:40:55*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 6: In the Shadow of Your Grace

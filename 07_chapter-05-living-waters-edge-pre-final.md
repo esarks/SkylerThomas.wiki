@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1589
-last_updated: 2025-10-05 16:14:32
+last_updated: 2025-10-05 16:40:51
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 5)
-*Last updated: 2025-10-05 16:14:32*
+*Last updated: 2025-10-05 16:40:51*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: Living Waters Edge
@@ -593,7 +593,7 @@ It is truly a gift of love
 
 ## Song Integration
 
-I wrote this piece after one of the longest, darkest nights of my soul. I'd been wrestling with unworthiness for months—maybe years, if I'm honest. Watching other people experience breakthrough, healing, transformation. Hearing their testimonies of miracles. Witnessing the joy that comes when someone is made whole.
+I wrote this piece after I'd been wrestling with unworthiness for months—maybe years, if I'm honest. Watching other people experience breakthrough, healing, transformation. Hearing their testimonies of miracles. Witnessing the joy that comes when someone is made whole.
 
 And feeling... nothing. Except the growing conviction that miracles were for other people. Not for me.
 

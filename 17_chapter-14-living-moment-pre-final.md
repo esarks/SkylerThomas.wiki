@@ -5,12 +5,8 @@ last_updated: 2025-10-04 22:40:00
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 14)
 
+### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 14: Living in the Moment
-
-*Last updated: 2025-10-04 22:40:00*
-**Movement 3: Unforced Rhythms**
-
----
 
 [This Moment is Enough](https://www.skylerthomas.com/wp-content/uploads/2025/09/This-Moment-is-Enough.mp3)
 *(Right-click to open in new tab)*
@@ -21,13 +17,21 @@ We replay yesterday's conversations, regretting what we said or didn't say. We r
 
 But we're rarely here. Fully present. Fully alive to this moment.
 
-And we wonder why we're exhausted. Why anxiety feels constant. Why life feels like it's always somewhere else—either behind us in regret or ahead of us in fear.
+We wonder why we're exhausted. Why anxiety feels constant. Why life feels like it's always somewhere else—either behind us in regret or ahead of us in fear.
 
-Here's the truth that changes everything: this moment is enough.
+Here's the truth that changes everything:
 
-Not because it's perfect. Not because all your questions are answered or your problems are solved. But because God's name is "I AM"—present tense—and His grace meets you here, now, in this breath, in this step, in this exact moment you're living.
+This moment is enough.
 
-You don't need tomorrow's grace today. You can't access yesterday's moments anymore. All you have—all you've ever had—is this moment. And when you stop running from it and start receiving it as the gift it is, you discover something remarkable: it's enough.
+Not because it's perfect. Not because all your questions are answered or your problems are solved.
+
+But because God's name is "I AM"—present tense—and His grace meets you here, now, in this breath, in this step, in this exact moment you're living.
+
+You don't need tomorrow's grace today. You can't access yesterday's moments anymore. All you have—all you've ever had—is this moment.
+
+And when you stop running from it and start receiving it as the gift it is, you discover something remarkable:
+
+It's enough.
 
 This chapter is about learning to be present. To fix your eyes on Jesus instead of on what was or what might be. To trust that God's provision for this moment is sufficient. To stop living in two time zones—regret and anxiety—and come home to the only time zone that's real: right now.
 
@@ -53,7 +57,9 @@ Life as a loan means recognizing that each moment is entrusted to us for a purpo
 
 When you see life this way, every moment matters. The ordinary becomes sacred. The mundane becomes meaningful. Because you're not just passing time—you're stewarding it.
 
-And the beautiful thing about living this way is that you stop measuring life by achievements or accumulations. You start measuring it by faithfulness. By presence. By how well you loved in this moment. How fully you trusted. How deeply you noticed God's grace.
+And the beautiful thing about living this way is that you stop measuring life by achievements or accumulations.
+
+You start measuring it by faithfulness. By presence. By how well you loved in this moment. How fully you trusted. How deeply you noticed God's grace.
 
 **2. Fixing Your Eyes: The Discipline of Focus**
 
@@ -79,11 +85,11 @@ Richard Rohr writes in *The Naked Now*:
 
 Fixing your eyes isn't passive. It's an active discipline. A choice you make moment by moment.
 
-It's choosing to see this moment—not as a means to an end, but as the place where God is present.
+Choosing to see this moment—not as a means to an end, but as the place where God is present.
 
-It's choosing to focus on what you can control—your response, your attitude, your obedience—and release what you can't.
+Choosing to focus on what you can control—your response, your attitude, your obedience—and release what you can't.
 
-It's choosing to look at Jesus instead of at the waves. At truth instead of at fear. At grace instead of at guilt.
+Choosing to look at Jesus instead of at the waves. At truth instead of at fear. At grace instead of at guilt.
 
 This is the practice of living in the moment: training your eyes to see what's actually here instead of what's missing or what might come.
 
@@ -325,7 +331,7 @@ A friend asked me: "What do you need right now? Not tomorrow. Not next month. Ri
 
 And I couldn't answer. Because I didn't know. I'd spent so long living in yesterday and tomorrow that I'd forgotten how to be present to today.
 
-She said gently, "Maybe the question you need to ask isn't 'What's going to happen?' but 'Is God's grace enough for this moment?'"
+"Maybe the question you need to ask isn't 'What's going to happen?' but 'Is God's grace enough for this moment?'"
 
 And I wanted to say yes. But honestly? I didn't know if I believed it.
 

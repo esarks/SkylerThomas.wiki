@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1595
-last_updated: 2025-10-05 16:14:42
+last_updated: 2025-10-05 16:41:01
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 8)
-*Last updated: 2025-10-05 16:14:42*
+*Last updated: 2025-10-05 16:41:01*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper
@@ -96,7 +96,7 @@ Who you are at the core—created in God's image, beloved, chosen, redeemed—is
 
 Digging deeper means removing what doesn't belong so the truth can emerge.
 
-It's like a sculptor chipping away marble to reveal the statue that's been there all along. The sculptor doesn't create the statue from nothing. The statue is already in the marble. The work is removing everything that isn't the statue.
+Think of a sculptor chipping away marble to reveal the statue that's been there all along. The sculptor doesn't create the statue from nothing. The statue is already in the marble. The work is removing everything that isn't the statue.
 
 That's what digging deeper does. It removes the false beliefs, the protective layers, the scar tissue—not to create something new, but to reveal what's always been true underneath.
 
@@ -114,9 +114,9 @@ The journey inward follows a pattern. Not everyone goes through these layers in 
 
 **Layer 1: Performance**
 
-On the surface, we perform. We present the version of ourselves we think will be acceptable. We wear masks. We manage impressions. We work hard to look good, sound good, appear to have it together.
+On the surface, we perform. We present the version of ourselves we think will be acceptable. We wear masks. Manage impressions. Work hard to look good, sound good, appear to have it together.
 
-This is exhausting. Because performance is never finished. You can never rest. You always have to be "on."
+This is exhausting. Performance is never finished. You can never rest. Always have to be "on."
 
 **Layer 2: Shame**
 
@@ -128,7 +128,7 @@ Shame is what drives performance. We perform because we're ashamed of what we th
 
 Underneath shame are the wounds. The things that happened to us. The ways we were hurt, betrayed, abandoned, abused. The traumas, large and small, that marked us.
 
-Wounds aren't our fault. They're what was done to us. But they shape us. They create patterns of response—fight, flight, freeze, fawn—that become so automatic we don't even realize we're doing them.
+Wounds aren't our fault. They're what was done to us. But they shape us. They create patterns of response—fight, flight, freeze, fawn—that become so automatic we don't realize we're doing them.
 
 **Layer 4: False Beliefs**
 
@@ -162,7 +162,7 @@ Jesus tells a parable in Matthew 13:
 
 The treasure is there. Already in the field. The work isn't creating the treasure—it's finding it.
 
-And once you find it, you'll give up everything to possess it. Not out of obligation. Out of joy.
+Once you find it, you'll give up everything to possess it. Not out of obligation. Out of joy.
 
 That's what digging deeper does. It helps you find the treasure that's been there all along—your true self, your identity in Christ, the image of God in you—and once you find it, you'll gladly let go of everything else.
 
@@ -170,7 +170,9 @@ The performance? Exhausting. Let it go.
 The shame? A lie. Let it go.
 The false beliefs? Not bedrock. Let them go.
 
-What remains is who you've always been, underneath: beloved.
+What remains is who you've always been, underneath:
+
+Beloved.
 
 Eugene Peterson writes:
 
@@ -182,7 +184,7 @@ Digging deeper means going back to bedrock truth—not our opinions, not our fee
 
 **5. Surface Religion vs. Deep Transformation**
 
-Jesus had no patience for surface religion. He called out the Pharisees repeatedly for their performance—they looked good on the outside but were rotten inside.
+Jesus had no patience for surface religion. He called out the Pharisees repeatedly for their performance—they looked good on the outside, rotten inside.
 
 > "Woe to you, teachers of the law and Pharisees, you hypocrites! You clean the outside of the cup and dish, but inside they are full of greed and self-indulgence. Blind Pharisee! First clean the inside of the cup and dish, and then the outside also will be clean."
 >
@@ -192,9 +194,9 @@ Surface religion focuses on the outside: behavior, appearance, performance. It's
 
 Deep transformation focuses on the inside: the heart, the motives, the beliefs that drive behavior.
 
-You can clean up your behavior without touching your heart. You can look like a "good Christian" on the outside while still being driven by shame, fear, and false beliefs on the inside.
+You can clean up your behavior without touching your heart. You can look like a "good Christian" on the outside while still being driven by shame, fear, and false beliefs inside.
 
-But digging deeper means going to the heart. Letting God excavate not just your actions but your affections. Not just your habits but your desires.
+Digging deeper means going to the heart. Letting God excavate not just your actions but your affections. Not just your habits but your desires.
 
 Paul captures this in 2 Corinthians 3:18:
 
@@ -230,7 +232,7 @@ But Isaac didn't give up. The text says:
 >
 > — Genesis 26:18
 
-Isaac had to dig again. The wells had been there. His father had done the work. But over time, they'd been filled in. And now Isaac had to re-dig them.
+Isaac had to dig again. The wells had been there. His father had done the work. But over time, they'd been filled in. Now Isaac had to re-dig them.
 
 This is the work of excavation. Your father Abraham—God—dug the well. He created you in His image. He established your identity as beloved. The well is there.
 
@@ -238,7 +240,9 @@ But over the years, the enemy has filled it in. Trauma, lies, shame, false belie
 
 Digging deeper means re-opening the wells. Going back to what was true from the beginning. Excavating through all the fill until you hit water again.
 
-And when you do, the water is still there. Still living. Still life-giving.
+And when you do, the water is still there.
+
+Still living. Still life-giving.
 
 **The Treasure in the Field (Matthew 13:44)**
 
@@ -258,11 +262,13 @@ The psalmist writes:
 
 There's a depth in God that calls to the depth in you. Not the surface you. Not the performed you. The real you. The deep you.
 
-God doesn't want your mask. He wants your heart. He doesn't want your performance. He wants your presence.
+God doesn't want your mask. He wants your heart. Doesn't want your performance. Wants your presence.
 
-And the only way to give Him access to your depth is to dig. To go below the surface. To cut through the scar tissue and invite Him into the wound.
+The only way to give Him access to your depth is to dig. To go below the surface. To cut through the scar tissue and invite Him into the wound.
 
-Deep calls to deep. The depth of God's love is reaching for the depth of your need. And when they meet, healing happens.
+Deep calls to deep. The depth of God's love is reaching for the depth of your need.
+
+When they meet, healing happens.
 
 Timothy Keller writes:
 
@@ -341,9 +347,11 @@ But if you never dig deeper—if you stay in the shallows, protecting the depths
 
 Because grace doesn't just want to clean you. Grace wants to heal you. And healing requires depth.
 
-The wayfarer moment in this chapter is the moment you decide: I'm not going to keep protecting this wound. I'm not going to keep numbing this pain. I'm not going to keep living with scar tissue that fools me into thinking I'm healed when I'm just covered up.
+The wayfarer moment in this chapter is the moment you decide:
 
-I'm going to dig. I'm going to open the wound. I'm going to let it drain. I'm going to invite God into the deepest, most protected places and trust that His grace is sufficient even there.
+I'm not going to keep protecting this wound. I'm not going to keep numbing this pain. I'm not going to keep living with scar tissue that fools me into thinking I'm healed when I'm just covered up.
+
+I'm going to dig. Open the wound. Let it drain. I'm going to invite God into the deepest, most protected places and trust that His grace is sufficient even there.
 
 This is terrifying. Because what if the wound is too deep? What if the pain is too much? What if you open it and you can't survive it?
 

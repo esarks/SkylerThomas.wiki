@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1529
-last_updated: 2025-10-05 16:14:20
+last_updated: 2025-10-05 16:40:39
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 2)
-*Last updated: 2025-10-05 16:14:20*
+*Last updated: 2025-10-05 16:40:39*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 2: But Then I Prayed
@@ -342,7 +342,7 @@ May our prayers be faithful, diligent and true, that in the long, hard journey, 
 
 ## Song Integration
 
-I wrote this prose in the middle of one of the longest seasons of my soul. Sleep had become impossible. My mind was a battlefield—every worry, every fear, every doubt staging an assault. I'd tried everything: deep breathing, reading Scripture, listening to worship music. Nothing helped.
+I wrote this prose when sleep had become impossible. My mind was a battlefield—every worry, every fear, every doubt staging an assault. I'd tried everything: deep breathing, reading Scripture, listening to worship music. Nothing helped.
 
 The burdens kept building. Mountains rising before my eyes. And then the avalanche—that moment when you realize you're not just overwhelmed; you're buried. Frozen. Unable to move in any direction.
 
