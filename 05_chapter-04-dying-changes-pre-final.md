@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1540
-last_updated: 2025-10-05 13:23:19
+last_updated: 2025-10-05 13:25:34
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 4)
-*Last updated: 2025-10-05 13:23:19*
+*Last updated: 2025-10-05 13:25:34*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 4: Dying Changes Everything
