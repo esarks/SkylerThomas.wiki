@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1589
-last_updated: 2025-10-05 13:46:53
+last_updated: 2025-10-05 14:03:26
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 5)
-*Last updated: 2025-10-05 13:46:53*
+*Last updated: 2025-10-05 14:03:26*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: Living Waters Edge
@@ -20,15 +20,21 @@ Behind you: everything you've known. The familiar toxicity. The adaptive surviva
 
 Ahead of you: the unknown. Clean water that both attracts and terrifies you. An invitation you're not sure you're qualified to accept.
 
-And here's what makes this moment so hard: the swamp is still on you. You can smell it on your clothes, feel the dried mud cracking on your skin, taste the bitterness in your mouth. You've left, but you're not yet clean. You've chosen freedom, but you're not yet free.
+And here's what makes this moment so hard: the swamp is still on you. You can smell it on your clothes. Feel the dried mud cracking on your skin. Taste the bitterness in your mouth. You've left, but you're not yet clean. You've chosen freedom, but you're not yet free.
 
 This is the water's edge—where decision meets transformation. Where leaving meets arriving. Where the old is passing away but the new hasn't yet fully come.
 
-And the question that haunts you here is simple: Can I really step into that clean water looking like this?
+And the question that haunts you: Can I really step into that clean water looking like this?
 
-Part of you wants to clean up first. Get yourself together. Become worthy of the gift before you receive it. But there's no pre-water ritual. There's no "get yourself ready first" station. There's just the water. And you. And the invitation.
+Part of you wants to clean up first. Get yourself together. Become worthy of the gift before you receive it.
 
-The writing that follows came from my time at this threshold. When I'd made the decision to leave but couldn't yet see how transformation would happen. When I stood at the edge of grace, covered in swamp, and had to learn the hardest lesson: you don't clean up to receive grace. Grace is what cleans you up.
+But there's no pre-water ritual. No "get yourself ready first" station.
+
+Just the water. And you. And the invitation.
+
+The writing that follows came from my time at this threshold. When I'd made the decision to leave but couldn't yet see how transformation would happen. When I stood at the edge of grace, covered in swamp, and had to learn the hardest lesson:
+
+You don't clean up to receive grace. Grace is what cleans you up.
 
 You kneel at the water's edge, hands trembling. The bank is soft under your knees. You lean forward, cupping your hands together, and dip them into the water.
 
@@ -64,19 +70,19 @@ Water destroys and preserves in Noah's flood. It parts to deliver in the Red Sea
 
 Jesus is baptized in water, beginning His public ministry. He walks on water, demonstrating His authority over creation. He offers living water to a Samaritan woman at a well. He washes His disciples' feet with water, modeling servant leadership. Water and blood flow from His side on the cross. And in the final vision of Revelation, John sees "the river of the water of life, as clear as crystal, flowing from the throne of God and of the Lamb."
 
-**Water is life.** Without it, everything dies—plants, animals, humans. Our bodies are mostly water. We can survive weeks without food, but only days without water. It's essential. Irreplaceable. Fundamental to existence.
+**Water is life.** Without it, everything dies—plants, animals, humans. Our bodies are mostly water. We can survive weeks without food, but only days without water. Essential. Irreplaceable. Fundamental.
 
-**Water is cleansing.** It washes. When you're dirty, you don't wipe yourself with a dry cloth and call it clean. You need water. Water lifts away the grime, the stain, the contamination. It does what nothing else can.
+**Water is cleansing.** It washes. When you're dirty, you don't wipe yourself with a dry cloth and call it clean. You need water. Water lifts away grime, stain, contamination. Does what nothing else can.
 
-**Water is healing.** It soothes. It cools fever. It softens wounds. Ancient peoples built their civilizations around water sources not just for survival but for health. Healing springs and sacred waters dot the landscape of human history because we've always known: water heals.
+**Water is healing.** It soothes. Cools fever. Softens wounds. Ancient peoples built civilizations around water sources not just for survival but for health. Healing springs and sacred waters dot human history because we've always known: water heals.
 
-**Water is transformation.** In baptism, we go under—a death, a burial of the old self. And we come up—a resurrection, a new creation. Water doesn't just clean the outside; it marks an internal shift. "I am not who I was. I have passed through water and emerged different."
+**Water is transformation.** In baptism, we go under—a death, a burial of the old self. We come up—a resurrection, a new creation. Water doesn't just clean the outside; it marks an internal shift. "I am not who I was. I have passed through water and emerged different."
 
-**Water is abundance.** When God provides water, He doesn't give a trickle. He gives rivers. Streams that never run dry. Wells that never empty. Water that flows "to eternal life," as Jesus tells the woman at the well.
+**Water is abundance.** When God provides water, He doesn't give a trickle. He gives rivers. Streams that never run dry. Wells that never empty. Water that flows "to eternal life."
 
 Grace is all of this.
 
-Grace is life-giving—without it, we're spiritually dead. Grace is cleansing—it washes away what we cannot scrub off ourselves. Grace is healing—it touches our deepest wounds and makes us whole. Grace is transformative—it doesn't just improve us; it recreates us. Grace is abundant—there's always more, always enough, always overflowing.
+Life-giving—without it, we're spiritually dead. Cleansing—it washes away what we cannot scrub off ourselves. Healing—it touches our deepest wounds and makes us whole. Transformative—it doesn't just improve us; it recreates us. Abundant—there's always more, always enough, always overflowing.
 
 Philip Yancey captures this beautifully:
 
@@ -84,7 +90,9 @@ Philip Yancey captures this beautifully:
 >
 > — Philip Yancey, *What's So Amazing About Grace?*
 
-The water's edge is where we come face to face with grace. Not as a concept. Not as theology. But as reality. As tangible as the river in front of us. As real as water on skin.
+The water's edge is where we come face to face with grace. Not as concept. Not as theology. But as reality.
+
+As tangible as the river in front of us. As real as water on skin.
 
 **2. The Edge as the Place of Encounter**
 
@@ -96,11 +104,15 @@ Consider the Samaritan woman at the well in John 4:
 >
 > — John 4:7-9
 
-This encounter happens at high noon—the hottest, harshest part of the day when no one with any sense comes to draw water. But she comes then precisely because she's avoiding everyone else. She's carrying shame like a second skin. Five marriages have failed. She's now living with a man who isn't her husband. The whole town knows. They whisper. They judge. So she comes when she won't have to face them.
+This encounter happens at high noon—the hottest, harshest part of the day when no one with any sense comes to draw water. But she comes then precisely because she's avoiding everyone else. She's carrying shame like a second skin. Five marriages have failed. She's now living with a man who isn't her husband. The whole town knows. They whisper. Judge.
+
+So she comes when she won't have to face them.
 
 And there, at the well—at the water's edge—she finds Jesus.
 
-He does something scandalous right from the start: He speaks to her. Jews don't speak to Samaritans. Men don't speak to women they're not related to. Rabbis don't speak to women of questionable reputation. But Jesus does all three. He shatters every social boundary with a simple request: "Will you give me a drink?"
+He does something scandalous right from the start: He speaks to her. Jews don't speak to Samaritans. Men don't speak to women they're not related to. Rabbis don't speak to women of questionable reputation.
+
+But Jesus does all three. Shatters every social boundary with a simple request: "Will you give me a drink?"
 
 She's shocked. "You are a Jew and I am a Samaritan woman. How can you ask me for a drink?"
 
@@ -118,7 +130,11 @@ The conversation shifts. Jesus asks about her husband. She tries to deflect: "I 
 
 Jesus responds with devastating gentleness: "You are right when you say you have no husband. The fact is, you have had five husbands, and the man you now have is not your husband. What you have just said is quite true."
 
-He sees her. Completely. Knows her history. Knows her shame. Knows her secrets. And He doesn't condemn. He doesn't lecture. He doesn't reject. He just... sees her.
+He sees her. Completely. Knows her history. Knows her shame. Knows her secrets.
+
+And He doesn't condemn. Doesn't lecture. Doesn't reject.
+
+He just... sees her.
 
 And being truly seen—without condemnation, without rejection, with nothing but love—changes everything.
 
@@ -142,7 +158,7 @@ God gives Joshua strange instructions: Have the priests carrying the ark of the 
 
 They have to get their feet wet before the miracle happens.
 
-Can you imagine being one of those priests? Carrying the ark—the most sacred object in Israel, the symbol of God's presence—toward a flooding river. Every instinct screams: Wait for the water to stop! Don't risk the ark! Don't step in until it's safe!
+Imagine being one of those priests. Carrying the ark—the most sacred object in Israel, the symbol of God's presence—toward a flooding river. Every instinct screams: Wait for the water to stop! Don't risk the ark! Don't step in until it's safe!
 
 But that's not how faith works. Faith doesn't wait for risk to disappear. Faith steps in while the risk is real.
 
