@@ -1,6 +1,13 @@
-# Dying Changes Everything: A Wayfarers Journey (Introduction)(v20251004a)
+---
+wp_post_id: 1516
+last_updated: 2025-10-05 00:05:13
+---
 
-## INTRODUCTION: The Wayfarer's Anthem
+# Dying Changes Everything: A Wayfarers Journey (Introduction)
+
+*Last updated: 2025-10-05 00:05:13*
+
+## The Wayfarer's Anthem
 
 *"I used to think grace was something I earned. Then I met it in a swamp. Covered in mud, gasping for air, convinced I was too far gone—that's when grace waded in. Not to pull me out immediately, but to sit with me in the muck and whisper, 'I'm here. I've been here the whole time. And I'm not leaving.'"*
 

@@ -1,3 +1,9 @@
+---
+wp_post_id: 1540
+---
+
+#Dying Changes Everything: A Wayfarers Journey (Chapter 4)
+
 ### Chapter 5: STOP!!! And Make a Decision
 **Based on:** "STOP!!! And Make a Decision (Devotional & Rap)"
 

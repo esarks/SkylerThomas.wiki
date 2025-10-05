@@ -1,3 +1,9 @@
+---
+wp_post_id: 1529
+---
+
+#Dying Changes Everything: A Wayfarers Journey (Chapter 2)
+
 ### Chapter 2: But Then I Prayed
 **Based on:** "But then I prayed (Devotional and Song)"
 
