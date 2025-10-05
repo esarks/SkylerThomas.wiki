@@ -1,9 +1,10 @@
 ---
-wp_post_id: 1333
-last_updated: 2025-10-04 22:35:00
+wp_post_id: 1971
+last_updated: 2025-10-05 18:03:03
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 13)
+*Last updated: 2025-10-05 18:03:03*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 13: Devil's On The Run
@@ -324,7 +325,6 @@ The devil is on the run. And I'm learning to live in the freedom of that reality
 ---
 
 ## Song Integration
-
 
 **What the Song Does:**
 

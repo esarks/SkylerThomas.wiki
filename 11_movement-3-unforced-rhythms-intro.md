@@ -1,13 +1,13 @@
 ---
-wp_post_id: 1600
-last_updated: 2025-10-04 22:30:00
+wp_post_id: 2037
+last_updated: 2025-10-05 18:02:47
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Movement 3)
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 
-*Last updated: 2025-10-04 22:30:00*
+*Last updated: 2025-10-05 18:02:47*
 
 > "Are you tired? Worn out? Burned out on religion? Come to me. Get away with me and you'll recover your life. I'll show you how to take a real rest. Walk with me and work with me—watch how I do it. Learn the unforced rhythms of grace. I won't lay anything heavy or ill-fitting on you. Keep company with me and you'll learn to live freely and lightly."
 >

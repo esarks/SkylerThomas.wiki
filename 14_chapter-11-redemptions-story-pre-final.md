@@ -1,9 +1,10 @@
 ---
-wp_post_id: 946
-last_updated: 2025-10-04 23:59:00
+wp_post_id: 1950
+last_updated: 2025-10-05 18:02:57
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 11)
+*Last updated: 2025-10-05 18:02:57*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 11: Redemption's Story

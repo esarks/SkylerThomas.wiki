@@ -1,9 +1,10 @@
 ---
-wp_post_id: 1457
-last_updated: 2025-10-04 22:30:00
+wp_post_id: 1952
+last_updated: 2025-10-05 18:03:00
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 12)
+*Last updated: 2025-10-05 18:03:00*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 12: Nothing is Wasted

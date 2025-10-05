@@ -1,9 +1,10 @@
 ---
 wp_post_id: 1506
-last_updated: 2025-10-04 22:40:00
+last_updated: 2025-10-05 18:03:06
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 14)
+*Last updated: 2025-10-05 18:03:06*
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 14: Living in the Moment
