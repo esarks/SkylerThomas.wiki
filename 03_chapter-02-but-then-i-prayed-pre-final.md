@@ -1,13 +1,13 @@
 ---
 wp_post_id: 1529
-last_updated: 2025-10-05 00:18:44
+last_updated: 2025-10-05 00:39:09
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 2)
+*Last updated: 2025-10-05 00:39:09*
 
 ### Chapter 2: But Then I Prayed
 
-*Last updated: 2025-10-05 00:18:44*
 **Based on:** "But then I prayed (Devotional and Song)"
 
 [But Then I Prayed](https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3)

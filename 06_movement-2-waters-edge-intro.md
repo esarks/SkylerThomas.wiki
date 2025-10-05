@@ -1,11 +1,11 @@
 ---
 wp_post_id: 1551
-last_updated: 2025-10-05 00:18:53
+last_updated: 2025-10-05 00:39:10
 ---
 
 ## MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 
-*Last updated: 2025-10-05 00:18:53*
+*Last updated: 2025-10-05 00:39:10*
 
 > "Let anyone who is thirsty come to me and drink. Whoever believes in me, as Scripture has said, rivers of living water will flow from within them."
 >

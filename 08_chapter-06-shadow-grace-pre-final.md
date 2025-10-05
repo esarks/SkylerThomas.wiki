@@ -1,18 +1,17 @@
 ---
 wp_post_id: 1591
-last_updated: 2025-10-05 00:19:00
+last_updated: 2025-10-05 00:39:11
 ---
 
 # Chapter 6: In the Shadow of Your Grace
 
-*Last updated: 2025-10-05 00:19:00*
+*Last updated: 2025-10-05 00:39:11*
 **Movement 2: At the Water's Edge**
 
 ---
 
 [In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
 *(Right-click to open in new tab)*
-
 
 The desert sun beats down without mercy. You've been walking for hours—maybe days—and every step feels heavier than the last. The heat shimmers off the sand, distorting the horizon into liquid mirages. Your lips are cracked, your throat raw, your skin burning.
 

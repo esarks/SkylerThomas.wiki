@@ -1,11 +1,11 @@
 ---
 wp_post_id: 1595
-last_updated: 2025-10-05 00:19:06
+last_updated: 2025-10-05 00:39:12
 ---
 
 # Chapter 8: Dig a Little Deeper
 
-*Last updated: 2025-10-05 00:19:06*
+*Last updated: 2025-10-05 00:39:12*
 **Movement 2: At the Water's Edge**
 
 ---

@@ -1,21 +1,19 @@
 ---
 wp_post_id: 1518
-last_updated: 2025-10-05 00:18:41
+last_updated: 2025-10-05 00:39:08
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 1)
-
+*Last updated: 2025-10-05 00:39:08*
 
 ## Chapter 1: My Swamp
 
-*Last updated: 2025-10-05 00:18:41*
 **Movement 1: The Swamp**
 
 ---
 
 [I Will Rise](https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3)
 *(Right-click to open in new tab)*
-
 
 Picture this: It's 2 AM on a Tuesday. You're lying on your bedroom floor because the bed feels too comfortable for how you feel inside. The ceiling fan circles overhead—same rotation, same sound it makes every night—but tonight it feels like mockery. Everything keeps spinning while you've been stuck for months. Maybe years.
 

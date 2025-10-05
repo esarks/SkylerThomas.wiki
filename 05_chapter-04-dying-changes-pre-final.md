@@ -1,11 +1,13 @@
 ---
 wp_post_id: 1540
-last_updated: 2025-10-05 00:18:50
+last_updated: 2025-10-05 00:39:09
 ---
+
+#Dying Changes Everything: A Wayfarers Journey (Chapter 4)
+*Last updated: 2025-10-05 00:39:09*
 
 ### Chapter 4: Dying Changes Everything
 
-*Last updated: 2025-10-05 00:18:50*
 **Based on:** "Dying Changes Everything"
 
 [Dying Changes Everything](https://www.skylerthomas.com/wp-content/uploads/2025/10/Dying-Changes-Everything.mp3)
