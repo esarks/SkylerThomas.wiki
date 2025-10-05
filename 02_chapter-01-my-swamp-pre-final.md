@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1518
-last_updated: 2025-10-05 15:35:07
+last_updated: 2025-10-05 16:14:17
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 1)
-*Last updated: 2025-10-05 15:35:07*
+*Last updated: 2025-10-05 16:14:17*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp

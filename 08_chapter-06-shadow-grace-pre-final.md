@@ -1,13 +1,15 @@
 ---
 wp_post_id: 1591
-last_updated: 2025-10-05 15:26:40
+last_updated: 2025-10-05 16:14:36
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 6)
-*Last updated: 2025-10-05 15:26:40*
+*Last updated: 2025-10-05 16:14:36*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 6: In the Shadow of Your Grace
+
+<img src="https://www.skylerthomas.com/wp-content/uploads/2018/09/CRW_3969-1-199x300.jpg" alt="In the Shadow of Your Grace" />
 
 [In the Shadow of Your Grace](https://www.skylerthomas.com/wp-content/uploads/2025/03/Shadow-of-Your-Grace-Duet.mp3)
 *(Right-click to open in new tab)*
@@ -16,15 +18,17 @@ You've been washed. You've stepped into the water, felt grace begin its work, ex
 
 But you're discovering something: leaving the swamp doesn't mean instant arrival in paradise. There's a wilderness between the swamp and the promised land. A space of formation. A season of walking.
 
-And the wilderness is hard in different ways than the swamp was.
+And the wilderness is hard in different ways.
 
-The swamp was toxic and suffocating. The wilderness is exposed and relentless. In the swamp, you couldn't breathe. In the wilderness, you feel every scorching reality. The heat beats down. The path stretches endlessly. Your resources feel insufficient for the journey.
+The swamp was toxic and suffocating. The wilderness is exposed and relentless. In the swamp, you couldn't breathe. In the wilderness, you feel every scorching reality. Heat beats down. The path stretches endlessly. Your resources feel insufficient.
 
-This is where many wayfarers give up. They expect grace to remove them from all difficulty. To eliminate every trial. To make life comfortable and easy. And when they discover grace does something different—provides shelter within the trial rather than escape from it—they're tempted to turn back.
+This is where many wayfarers give up. They expect grace to remove them from all difficulty. Eliminate every trial. Make life comfortable and easy. And when they discover grace does something different—provides shelter within the trial rather than escape from it—they're tempted to turn back.
 
 But here's what you're learning: grace isn't just rescue from the pit. Grace is also shelter in the wilderness.
 
-The shadow doesn't eliminate the sun. It provides covering under it. Grace doesn't always remove the hard season. It shelters you through it.
+The shadow doesn't eliminate the sun. It provides covering under it.
+
+Grace doesn't always remove the hard season. It shelters you through it.
 
 This chapter is about dwelling in that shadow. About learning that God's presence in the midst of difficulty is grace enough. That you don't face the heat alone.
 
@@ -40,7 +44,9 @@ We often think of grace as God removing us from difficult circumstances. Take aw
 
 But the shadow of grace works differently.
 
-The shadow doesn't remove the sun—it provides covering under it. Grace doesn't always eliminate the trial—it shelters us through it. This is the scandal we don't want to hear: sometimes God's answer to "Deliver me from this" is "I will be with you in it."
+The shadow doesn't remove the sun—it provides covering under it. Grace doesn't always eliminate the trial—it shelters us through it.
+
+This is the scandal we don't want to hear: sometimes God's answer to "Deliver me from this" is "I will be with you in it."
 
 Consider Psalm 91:1-2:
 
@@ -48,11 +54,13 @@ Consider Psalm 91:1-2:
 >
 > — Psalm 91:1-2
 
-Notice the language: shelter, shadow, refuge, fortress. These aren't words of elimination—they're words of protection. A fortress doesn't remove the enemy; it protects you from the enemy. A shelter doesn't stop the storm; it covers you during the storm.
+Notice the language: shelter, shadow, refuge, fortress. Not words of elimination—words of protection. A fortress doesn't remove the enemy; it protects you from the enemy. A shelter doesn't stop the storm; it covers you during it.
 
-The psalmist is dwelling *in* the shelter, resting *in* the shadow. Not after the danger passes. Not once everything's resolved. In the midst of it.
+The psalmist is dwelling *in* the shelter, resting *in* the shadow. Not after the danger passes. Not once everything's resolved.
 
-This is where we learn the difference between *comfort* and *presence*. We pray for comfort—the removal of difficulty. God often gives presence—the promise of companionship through difficulty.
+In the midst of it.
+
+This is where we learn the difference between *comfort* and *presence*. We pray for comfort—removal of difficulty. God often gives presence—companionship through difficulty.
 
 The shadow of grace says: "I won't leave you in this alone."
 
@@ -66,11 +74,11 @@ In the shadow, we're not fixing ourselves—we're gazing at the One who shelters
 
 **2. Hiding IN God vs. Hiding FROM God**
 
-There are two kinds of hiding, and understanding the difference changes everything.
+There are two kinds of hiding. Understanding the difference changes everything.
 
-**Hiding FROM God** is what Adam and Eve did in the garden after they sinned. Fear-driven. Shame-motivated. Trying to avoid being seen, known, exposed. This hiding isolates us, deepens our wounds, and keeps us from the very healing we need.
+**Hiding FROM God** is what Adam and Eve did in the garden after they sinned. Fear-driven. Shame-motivated. Trying to avoid being seen, known, exposed. This hiding isolates us, deepens our wounds, keeps us from the very healing we need.
 
-**Hiding IN God** is what David describes in the Psalms. Trust-driven. Safety-seeking. Running toward God for covering, not away from God in fear. This hiding heals, restores, and connects us to our true identity.
+**Hiding IN God** is what David describes in the Psalms. Trust-driven. Safety-seeking. Running toward God for covering, not away from God in fear. This hiding heals, restores, connects us to our true identity.
 
 The original writing from the blog captures this journey:
 
@@ -131,11 +139,13 @@ You can't have shadow without a light source. The deeper the shadow, the brighte
 >
 > — Psalm 27:1
 
-The shadow isn't absence of light—it's the shape light makes when it encounters the substance of God's presence. We rest in that shadow, and in doing so, we're actually closer to the light than we've ever been.
+The shadow isn't absence of light—it's the shape light makes when it encounters the substance of God's presence. We rest in that shadow, and in doing so, we're closer to the light than we've ever been.
 
 In the swamp, we couldn't see the light. The muck blocked it out. Darkness was all we knew.
 
-At the water's edge, in the transition, we discover the shadow. We're not yet walking fully in the light, but we're covered by it. The shadow proves the light is real, present, and strong enough to shelter us.
+At the water's edge, in the transition, we discover the shadow. We're not yet walking fully in the light, but we're covered by it.
+
+The shadow proves the light is real, present, strong enough to shelter us.
 
 **5. Learning to Rest Under God's Covering**
 

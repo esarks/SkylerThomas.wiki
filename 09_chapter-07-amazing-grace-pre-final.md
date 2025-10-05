@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1593
-last_updated: 2025-10-05 15:26:43
+last_updated: 2025-10-05 16:14:39
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 7)
-*Last updated: 2025-10-05 15:26:43*
+*Last updated: 2025-10-05 16:14:39*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Amazing Grace I Did Receive
@@ -18,11 +18,13 @@ Not a small gift. Not a favor you could repay. But something so extravagant, so 
 
 That's grace.
 
-And here's what makes it so hard to receive: we've been conditioned to believe grace is for people who are mostly good. People who stumbled a little but tried their best. People who deserve a second chance because they've earned it through their effort.
+And here's what makes it so hard to receive: we've been conditioned to believe grace is for people who are mostly good. People who stumbled a little but tried their best. People who deserve a second chance because they've earned it through effort.
 
 But that's not grace. That's mercy. That's fairness. That's getting what we've worked for.
 
-Grace is different. Grace is scandalous. Grace is for wretches.
+Grace is different. Grace is scandalous.
+
+Grace is for wretches.
 
 Not people who stumbled—people who ran. Not people who tried their best—people who didn't even try. Not people who deserve it—people who absolutely, categorically, objectively do not.
 
@@ -30,9 +32,13 @@ Not people who stumbled—people who ran. Not people who tried their best—peop
 
 Not a mostly-good person. A wretch.
 
-This chapter is about receiving what you don't deserve. About standing at the edge of clean water while still covered in swamp mud and discovering: the water isn't waiting for you to clean up first. The water is what cleans you up.
+This chapter is about receiving what you don't deserve. About standing at the edge of clean water while still covered in swamp mud and discovering: the water isn't waiting for you to clean up first.
 
-The writing that follows came from my encounter with scandalous grace. When I'd trampled on every gift, ignored every warning, chosen my way instead of His—and discovered that grace wasn't done with me. That grace, in fact, had just begun.
+The water is what cleans you up.
+
+The writing that follows came from my encounter with scandalous grace. When I'd trampled on every gift, ignored every warning, chosen my way instead of His—and discovered grace wasn't done with me.
+
+Grace, in fact, had just begun.
 
 ---
 
@@ -44,7 +50,9 @@ Grace is scandalous precisely because it's for people who don't deserve it. If y
 
 But grace isn't a transaction. It's a gift. Freely given to those who can never earn it, never repay it, never deserve it.
 
-This offends us. Deeply. Because we've been trained to believe that you get what you earn. Work hard, get rewarded. Mess up, face consequences. The world runs on merit, on fairness, on getting what you deserve.
+This offends us. Deeply.
+
+Because we've been trained to believe you get what you earn. Work hard, get rewarded. Mess up, face consequences. The world runs on merit, on fairness, on getting what you deserve.
 
 But grace shatters that entire system.
 
@@ -64,7 +72,9 @@ When Jonah fled, he wasn't seeking freedom—he was seeking autonomy. Control. T
 
 In that belly, in that darkness, Jonah cried out: "In my distress I called to the LORD, and he answered me. From the depths of the grave I called for help, and you listened to my cry" (Jonah 2:2).
 
-He didn't clean himself up first. He didn't earn the right to be heard. From the grave of his own making, from the consequences of his own rebellion, he cried out. And God answered.
+He didn't clean himself up first. Didn't earn the right to be heard. From the grave of his own making, from the consequences of his own rebellion, he cried out.
+
+And God answered.
 
 That's the scandal. God doesn't wait for us to deserve rescue. He rescues us while we're still in the belly of the whale.
 
@@ -86,9 +96,11 @@ We think freedom means autonomy. No rules. No boundaries. No one telling us what
 
 But autonomy isn't freedom. It's slavery in disguise.
 
-When we attempt to rule our own lives without God, we don't escape constraints—we just exchange God's life-giving boundaries for the soul-crushing bondage of sin. We become enslaved to our appetites, our pride, our need to control, our fear of being exposed.
+When we attempt to rule our own lives without God, we don't escape constraints—we just exchange God's life-giving boundaries for the soul-crushing bondage of sin. We become enslaved to our appetites. Our pride. Our need to control. Our fear of being exposed.
 
-The freedom we think we've found leads us down a dead-end path. And at the end of that path? A grave. Not physical death necessarily, but spiritual death. Isolation. Emptiness. The slow suffocation of a soul trying to live on its own terms.
+The freedom we think we've found leads us down a dead-end path.
+
+And at the end of that path? A grave. Not physical death necessarily, but spiritual death. Isolation. Emptiness. The slow suffocation of a soul trying to live on its own terms.
 
 Real freedom isn't found in throwing off all restraints. Real freedom is found in surrender.
 

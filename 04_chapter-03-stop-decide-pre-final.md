@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1532
-last_updated: 2025-10-05 15:26:27
+last_updated: 2025-10-05 16:14:23
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 3)
-*Last updated: 2025-10-05 15:26:27*
+*Last updated: 2025-10-05 16:14:23*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 3: STOP!! And Make a Decision

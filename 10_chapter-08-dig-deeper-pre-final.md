@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1595
-last_updated: 2025-10-05 15:26:46
+last_updated: 2025-10-05 16:14:42
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 8)
-*Last updated: 2025-10-05 15:26:46*
+*Last updated: 2025-10-05 16:14:42*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper
@@ -14,7 +14,7 @@ last_updated: 2025-10-05 15:26:46
 
 There's a difference between clean and healed.
 
-You can wash off the surface mud—the visible stains, the obvious filth, the stuff everyone can see. The water does that work quickly. You step in, the dirt rinses away, and you look clean.
+You can wash off the surface mud—the visible stains, the obvious filth, the stuff everyone can see. The water does that quickly. You step in. The dirt rinses away. You look clean.
 
 But underneath? That's where the real work begins.
 
@@ -22,19 +22,23 @@ Underneath the surface are the wounds you've carried for years. The scar tissue 
 
 The surface dirt washes away easily. The scar tissue? That requires excavation.
 
-This chapter is about the moment you realize: if you want real healing—not just cleaning, but healing—you're going to have to go deeper. You're going to have to dig.
+This chapter is about the moment you realize: if you want real healing—not just cleaning, but healing—you're going to have to go deeper.
 
-And digging is terrifying. Because underneath the scar tissue is the original wound. The one you've been protecting for years. The one that still hurts when you accidentally brush against it in the middle of the night.
+You're going to have to dig.
+
+Digging is terrifying. Underneath the scar tissue is the original wound. The one you've been protecting for years. The one that still hurts when you accidentally brush against it in the middle of the night.
 
 To heal that wound, you have to open it again. You have to cut through the scar tissue, drain the toxins, let air and light reach the infection that's been festering in the dark.
 
 You can't numb this. Real healing requires you to feel. To face. To dig.
 
-The writing that follows came from my season of excavation. When I discovered that time doesn't heal all wounds—it just buries them deeper. And the only way to true healing was through the pain I'd been avoiding for years.
+The writing that follows came from my season of excavation. When I discovered that time doesn't heal all wounds—it just buries them deeper. The only way to true healing was through the pain I'd been avoiding for years.
 
 Grace doesn't just wash the surface. Grace goes deep. All the way down to the bedrock truth of who you are beneath the wounds, beneath the scars, beneath the lies you've believed about yourself.
 
-But you have to let it. You have to dig.
+But you have to let it.
+
+You have to dig.
 
 ---
 
@@ -54,11 +58,15 @@ How long? Long enough to span eternity. From before the foundation of the world 
 
 How high? High enough to lift us from the lowest pit to the highest heights. From death to life. From slave to heir.
 
-How deep? And this is where it gets personal. Deep enough to reach the deepest wound, the darkest shame, the most hidden brokenness.
+How deep? This is where it gets personal. Deep enough to reach the deepest wound, the darkest shame, the most hidden brokenness.
 
-Grace doesn't just skim the surface. It goes all the way down. Down to the root. Down to the original pain. Down to the place you've been protecting for years because you're terrified that if anyone—including God—sees it, you'll be rejected.
+Grace doesn't skim the surface. It goes all the way down. Down to the root. Down to the original pain. Down to the place you've been protecting for years because you're terrified that if anyone—including God—sees it, you'll be rejected.
 
-But grace isn't afraid of your depth. Grace dives. Grace excavates. Grace says: "Show me the wound. I know how to heal it."
+But grace isn't afraid of your depth.
+
+Grace dives. Grace excavates.
+
+Grace says: "Show me the wound. I know how to heal it."
 
 Philip Yancey writes:
 
@@ -66,13 +74,17 @@ Philip Yancey writes:
 >
 > — Philip Yancey, *The Jesus I Never Knew*
 
-Grace doesn't wait at the surface for us to climb up. It descends—all the way down to the lowest, darkest, most wounded places. That's where grace does its deepest work.
+Grace doesn't wait at the surface for us to climb up. It descends—all the way down to the lowest, darkest, most wounded places.
+
+That's where grace does its deepest work.
 
 **2. Spiritual Formation as Excavation, Not Construction**
 
-We tend to think of spiritual growth as building something. Adding disciplines, improving behavior, constructing a better version of ourselves.
+We tend to think of spiritual growth as building something. Adding disciplines. Improving behavior. Constructing a better version of ourselves.
 
-But that's not how it works. Spiritual formation is more like archaeology than architecture. It's excavation, not construction.
+But that's not how it works.
+
+Spiritual formation is more like archaeology than architecture. Excavation, not construction.
 
 You're not building a new self from scratch. You're uncovering your true self—the imago dei, the image of God that's been buried under layers of wounds, lies, and false beliefs.
 
