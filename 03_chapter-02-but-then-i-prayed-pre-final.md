@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1529
-last_updated: 2025-10-05 13:01:10
+last_updated: 2025-10-05 13:10:09
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 2)
-*Last updated: 2025-10-05 13:01:10*
+*Last updated: 2025-10-05 13:10:09*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 2: But Then I Prayed
