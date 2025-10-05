@@ -529,7 +529,9 @@ If all I will do is tell someone
 
 ## Song Integration
 
-This writing came out of a season of deep personal work. I'd been in counseling, doing the hard work of excavation. And I was discovering something painful: time doesn't heal all wounds. Time just buries them deeper.
+**The Season of Scar Tissue:**
+
+This writing came out of a season of deep personal work. I'd been in counseling for months, doing the hard work of excavation. And I was discovering something painful: time doesn't heal all wounds. Time just buries them deeper.
 
 For years, I'd been told—and told myself—that if I just waited long enough, the pain would fade. The trauma would lose its power. The wounds would close on their own.
 
@@ -537,25 +539,96 @@ But they didn't. They just developed scar tissue. I learned to function around t
 
 And I thought that meant I was healed. But I wasn't healed—I was just covered up.
 
+**The Excavation Begins:**
+
 The turning point came when my counselor helped me distinguish between the "reactive self" and the "real self." The reactive self is the one that responds from wounds, fear, and old patterns. The real self is the one that responds from identity in Christ.
 
-He would ask: "What specifically was reactive? What was mature? Once that becomes clear, we can explore why that's a trigger."
+After moments when I'd reacted poorly—explosive anger, withdrawal, defensiveness—he would gently ask: "What specifically was reactive? What was mature? Once that becomes clear, we can explore why that's a trigger."
 
-That question—"why is this a trigger?"—opened the door to excavation. Because triggers aren't random. They're connected to wounds. And if you want to disarm the trigger, you have to heal the wound.
+That question—"why is this a trigger?"—opened the door to excavation.
+
+Because triggers aren't random. They're connected to wounds. And if you want to disarm the trigger, you have to heal the wound.
 
 But to heal the wound, you have to open it. You have to dig through the scar tissue. You have to drain the infection. And that means feeling the pain you've been avoiding.
 
-I remember the moment I realized I couldn't numb this. Couldn't fake it. Couldn't "give it more time" and hope it would go away on its own. I had to dig.
+I remember the moment I realized I couldn't numb this. Couldn't fake it. Couldn't "give it more time" and hope it would go away on its own.
+
+I had to dig.
 
 And it was terrifying. Because what if the wound was too deep? What if opening it meant I'd never stop bleeding?
 
-But here's what I learned: healing doesn't happen in isolation. "I don't have to do this alone... if all I will do is tell someone."
+**The Layers:**
 
-That's the key. You can't heal alone. You need God. You need safe people. You need a counselor, a spiritual director, a trusted friend who will sit with you in the pain and not try to fix it too quickly.
+As I began to dig, I discovered the layers:
 
-When you dig with safe people, the wound doesn't destroy you. It drains. And where infection used to be, healing comes.
+- **Performance:** The masks I wore to look competent, spiritual, together.
+- **Shame:** The voice saying "if they really knew you, they'd reject you."
+- **Wounds:** The original pain—betrayal, abandonment, the messages I internalized about my worth.
+- **False Beliefs:** The conclusions I drew from those wounds: "I'm not good enough." "I have to earn love." "If I'm not perfect, I'll be abandoned."
+
+And underneath it all, buried so deep I'd almost forgotten it was there: **bedrock truth.**
+
+I am loved. I am chosen. I am God's beloved child.
+
+Not because of what I do. Because of who I am in Christ.
+
+**What the Writing Captures:**
+
+The blog writing captures the desperate realization that I had to dig. That faking wouldn't work anymore. That I had to "cut through the scar tissue to get to the original pain... so it can drain the toxins and heal again."
+
+It's raw. Honest. Scared.
+
+"It's going to hurt like hell. But that's what it takes. So I can feel again. So I can love again. So I can be loved by those around me."
+
+And the crucial line: "I don't have to do this alone... if all I will do is tell someone."
 
 This writing became my permission to stop faking and start feeling. To stop numbing and start digging. To stop waiting for time to heal and start inviting God to heal.
+
+**Why "Great Is Your Faithfulness" as the Response:**
+
+Here's the connection that might not be obvious at first: excavation requires faith in God's faithfulness.
+
+When you dig into wounds, you're terrified. What if the pain is too much? What if the wound is too deep? What if God recoils when He sees what's really there?
+
+The song "Great Is Your Faithfulness" answers those fears.
+
+Where the writing says "I'm scared to dig," the song declares: "Your love is faithful through the fire, steady through the storm."
+
+Where the writing confesses "I've been faking it," the song proclaims: "Your mercy's new every morning, forever You are Lord."
+
+Where the writing asks "what if I'm too broken?" the song testifies: "When the night feels never-ending, I will trust You're by my side."
+
+**The Movement in the Song:**
+
+The song doesn't skip over the struggle—it names it:
+
+"I've been walking through the valley, shadows pressing in. Carrying the weight of failures, drowning in my sin."
+
+That's the digging. The excavation. The facing of what's been buried.
+
+But then the pre-chorus shifts: "I'm here in the fire, I'm here in the flood. My mercy is rising, My grace is enough."
+
+God doesn't wait until you're healed to show up. He's in the wound with you. In the fire. In the flood. In the digging.
+
+And the chorus declares the bedrock truth: "Your love is faithful through the fire, steady through the storm. Your mercy's new every morning."
+
+That's what made it possible to dig. Not the assurance that digging wouldn't hurt. But the assurance that God's faithfulness would remain—every morning, every layer, all the way down to bedrock.
+
+**Why the Song is a Response, Not an Echo:**
+
+The writing captures the fear and necessity of digging. The song proclaims the faithfulness that makes digging possible.
+
+The writing says, "I have to dig, and it's going to hurt." The song answers, "Dig—because My faithfulness is steady, My mercies are new, and I'm with you in the fire."
+
+The writing is the honest admission: "I'm broken, and I can't hide it anymore."
+
+The song is the theological anchor: "You're broken, yes. But you're also beloved. And My faithfulness is great enough to hold you through the healing."
+
+Together, they tell the truth: Excavation is painful. But it's not hopeless. Because God's faithfulness goes deeper than any wound. His mercies are newer than any morning. His presence is steadier than any storm.
+
+And when you hit bedrock—when you excavate all the way down to the truth of who you are in Christ—you find that God was there all along. Faithful. Present. Holding you through every layer, every tear, every terrifying moment of digging.
+
+Great is His faithfulness. Deep enough to reach the deepest wound.
 
 ### Song: "Great Is Your Faithfulness"
 

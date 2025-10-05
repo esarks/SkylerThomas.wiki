@@ -329,13 +329,68 @@ The devil is on the run. And I'm learning to live in the freedom of that reality
 
 ## Song Integration
 
-For this chapter, there is no separate devotional. The song itself carries the message—a declaration that the devil has been defeated, disarmed, and sent running by the power of Christ's victory.
+**The Season:**
 
-The lyrics capture the journey from being kicked down and buried in darkness to rising in grace and walking in freedom. They speak to the reality that the enemy tried to steal and kill, but couldn't take what belongs to Christ.
+I wrote this song during one of the darkest spiritual battles I've ever faced. Not dark because the enemy was winning—dark because I didn't yet know he'd already lost.
 
-This is spiritual warfare set to music. A proclamation of truth over lies. A declaration that in Christ, we fight from victory, not for it.
+I was exhausted. Barely holding on. Every morning felt like waking up on a battlefield where I was outnumbered, outgunned, and losing ground. The accusations were relentless: *You're not really forgiven. God's done with you. You'll never be free from this. You're going to fail again—why even try?*
 
-And the chorus says it all: "The devil is a liar, he's done. Ain't no grace where he's from. Devil's on the run—'cause I'm saved by grace."
+And I believed them. Not intellectually—I knew the theology. But experientially. The lies felt truer than the truth.
+
+I was fighting for victory, desperately trying to earn freedom through willpower, effort, and sheer determination. And I was losing. Badly.
+
+**The Breaking Point:**
+
+Then came Colossians 2:15. I'd read it before, but this time it hit differently: "Having disarmed the powers and authorities, he made a public spectacle of them, triumphing over them by the cross."
+
+*Disarmed.* Past tense. Already done.
+*Triumphing.* Not "will triumph." Triumphed. Finished.
+
+The enemy wasn't as powerful as he felt. He was already defeated. Already stripped of authority. Already on the run.
+
+But he was still lying. Still accusing. Still doing what defeated enemies do—bluffing, making noise, trying to convince me he still had power he'd already lost.
+
+And I'd been falling for it.
+
+**What the Song Does:**
+
+This song is a declaration. Not a prayer for victory, but a proclamation of victory already won.
+
+The verses tell the truth about the battle: "He kicked me hard, left me buried deep." That's real. The enemy does attack. He does lie. He does try to steal, kill, and destroy.
+
+But the chorus declares the reality: "The devil is a liar, he's done. Ain't no grace where he's from. Devil's on the run—'cause I'm saved by grace."
+
+Notice the past tense. He's *done.* Not "will be done someday." Done now. Finished. Defeated.
+
+And notice the reason: not because I'm strong, but because I'm saved by grace. The victory isn't mine—it's Christ's. And because I'm in Him, His victory is my victory.
+
+**The Movement in the Song:**
+
+The song moves through three stages:
+
+1. **The Reality of Attack** (Verses 1-2): "He kicked me hard...tried to take me down...pulled me low, told me lies." This acknowledges the battle is real. The enemy does attack. We're not pretending warfare doesn't exist.
+
+2. **The Declaration of Truth** (Chorus): "Now I rise, now I run, by the power of the Son." This is the shift—from fighting for victory to fighting from victory. The enemy tried to steal, tried to kill, "but my soul he couldn't take." Why? Because it belongs to Christ.
+
+3. **The Victory Secured** (Bridge): "Oh the blood! Oh the Lamb! Crushed the devil with a mighty hand." This is the theological anchor—the cross is where the victory was won. Not someday. 2,000 years ago. And because Christ rose, "ain't no grave gonna hold me down."
+
+**Why the Song is a Response, Not an Echo:**
+
+If there had been a separate devotional for this chapter, it would have captured the struggle—the feeling of being overwhelmed, the weight of accusation, the exhaustion of fighting.
+
+The song doesn't echo that struggle. It answers it.
+
+Where the struggle asks, "How do I win this battle?" the song declares, "The battle is already won."
+
+Where the struggle feels the enemy's power, the song proclaims the enemy's defeat.
+
+Where the struggle says, "I'm barely holding on," the song shouts, "I rise, I run, by the power of the Son!"
+
+This is why there's no separate devotional for this chapter. The song itself is the declaration. The proclamation. The answer.
+
+It's spiritual warfare set to music. Truth declared over lies. Victory proclaimed over defeat.
+
+And every time I sing it—or hear it—I'm reminded: I don't fight for victory. I fight from victory. The devil is on the run. Not because I'm powerful, but because Christ is victorious. And in Him, I am free.
 
 ### Song: "Devil's On The Run"
 

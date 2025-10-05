@@ -287,13 +287,87 @@ So we lay it down again. We trust again. We believe again. Because we know this:
 
 ## Song Integration
 
-This devotional emerged from a season of looking back. Not with regret, but with wonder. Asking the question: What if nothing was actually wasted? What if every moment—even the broken ones—was woven into God's redemptive story?
+**The Season of Regret:**
 
-The song "Nothing is Wasted" became a declaration of that truth. A proclamation that even when I walked through fire, God was in the flame. Even when I couldn't see beyond the moment, God was working for good. Even when it looked like total waste, God was preparing redemption.
+I wrote this after doing timeline work with my counselor. We traced my life from childhood through the swamp, marking moments of pain, growth, joy, and loss.
 
-The lyrics capture the journey from doubt to trust, from confusion to confidence, from regret to redemption. They speak to the questions we all carry: Was it worth it? Did it matter? Can God really use this?
+And as I looked at that timeline, my first reaction was grief. So many years felt wasted.
 
-And the answer—proclaimed in every chorus, whispered in every bridge—is yes. In the economy of God's love, nothing is wasted.
+The years I spent running from God. The relationships I destroyed through pride and selfishness. The ministry opportunities I squandered. The time spent numbing pain instead of healing it. The seasons I spent building kingdoms that collapsed because they weren't built on Christ.
+
+I sat with that timeline and wept. Not cleansing tears. Regret tears. The kind that ask: *Why did I waste so much time? What could have been if I'd surrendered sooner? Can God really redeem this mess?*
+
+The regret was crushing.
+
+**The Abraham Moment:**
+
+Then my counselor asked me to look at the timeline again—but this time, to look for where grace was at work even when I couldn't see it.
+
+And slowly, reluctantly, I began to see.
+
+The swamp taught me my desperate need for grace. The broken relationships taught me the cost of pride. The wasted years were the very years that broke my self-sufficiency and drove me to dependence on God. Even the pain became the raw material for compassion.
+
+Nothing was wasted. Not because I deserved redemption. But because God specializes in it.
+
+And I thought of Abraham on Mount Moriah.
+
+He was asked to lay down Isaac—the son of promise, the fulfillment of decades of waiting, the only thing that made the long years of barrenness make sense. Lay him down. Kill him. Sacrifice the very thing God had promised.
+
+And Abraham did it. Not because it made sense. But because he trusted that God could redeem even this. That somehow, "The LORD will provide" (Genesis 22:14).
+
+And God did. A ram in the thicket. A life spared. A promise reaffirmed.
+
+But here's what struck me: the years of waiting for Isaac weren't wasted. The pain of barrenness wasn't meaningless. The test on the mountain wasn't cruelty. All of it—every moment—was weaving into God's redemptive story.
+
+That's my timeline too. The waiting wasn't wasted. The pain wasn't meaningless. The years I thought were lost were actually preparation.
+
+In the economy of God's love, nothing is wasted.
+
+**What the Devotional Captures:**
+
+The devotional writing emerged from this season of looking back—not with regret anymore, but with wonder.
+
+It names the truth: "God does not let a single tear, a single trial, a single act of surrender go unused. He redeems every loss, repurposes every waiting season, and reshapes every broken piece into something eternally valuable."
+
+This is the Abraham truth. This is the Genesis 22:14 declaration: "The LORD will provide."
+
+Even when it looks like waste. Even when it feels like loss. Even when you can't see how God could possibly redeem this—He will. He does. He is.
+
+**What the Song Adds:**
+
+The song takes the devotional's theology and makes it personal testimony.
+
+Where the devotional proclaims "nothing is wasted," the song confesses "I tried to hold it all together, afraid of what I'd lose."
+
+Where the devotional declares "God redeems," the song wrestles: "I've walked through days that felt like silence, and nights I couldn't catch my breath."
+
+Where the devotional affirms "the Lord will provide," the song testifies: "Even when I walk through fire, You stay in the flame."
+
+The song moves through three stages:
+
+1. **The Struggle to Let Go** (Verse 1): "You asked me to let go of what I held too tight... afraid of what I'd lose." This is Abraham climbing the mountain. This is me gripping my timeline, my plans, my Isaac.
+
+2. **The Valley of Waiting** (Verse 2): "I've walked through days that felt like silence... I couldn't see beyond the moment." This is the wasteland feeling. The regret. The "why did I waste so much time?"
+
+3. **The Redemption Discovery** (Verse 3): "In the breaking, I found healing. In the loss, I found Your grace. You're the God who turns my ashes into beauty I can't replace." This is the Abraham moment—seeing the ram in the thicket, realizing God provided, understanding that nothing was wasted.
+
+And the chorus—the declaration that anchors everything: "In the economy of Your love, nothing is wasted."
+
+Not because my choices were all good. Not because I didn't truly waste years in the swamp. But because God's economy doesn't work like mine. Where I see waste, He sees raw material. Where I see loss, He sees preparation. Where I see ashes, He sees beauty.
+
+**Why the Song is a Response, Not an Echo:**
+
+The devotional tells you the truth about God's economy. The song wrestles with whether you can believe it when it's your wasted years, your broken pieces, your ashes.
+
+The devotional says, "Nothing is wasted." The song confesses, "I walked through fire" and testifies, "You stayed in the flame."
+
+The devotional proclaims theology. The song embodies experience.
+
+And together, they answer the question every broken person asks: *Can God really redeem this?*
+
+Yes. He can. He is. He will.
+
+Because in the economy of God's love, nothing—absolutely nothing—is wasted.
 
 ### Song: "Nothing is Wasted"
 

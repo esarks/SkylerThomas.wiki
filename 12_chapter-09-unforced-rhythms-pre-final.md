@@ -369,19 +369,99 @@ Into mindful bliss
 
 ## Song Integration
 
-This writing came out of a season when I was learning what it meant to slow down. To notice. To be present.
+**The Season of Frenzy:**
 
-I'd spent so many years in frenzy—rushing from one thing to the next, always productive, always achieving—that I'd forgotten how to simply be.
+For most of my adult life, I lived at breakneck speed. Always moving. Always producing. Always achieving. My calendar was packed, my to-do list never-ending, my mind constantly racing to the next thing.
 
-But slowly, through seasons of rest and recovery, I was learning a different way. I was learning to pay attention. To notice the waves. The sunrise. The starry night. The small, quiet moments where God's presence is most palpable.
+I wore busyness like a badge of honor. "I'm swamped" became my default response when people asked how I was doing. And underneath the busyness was a driving anxiety: *If I stop moving, I'll fall behind. If I slow down, I'll fail. If I rest, I'm weak.*
 
-This writing captures those moments. Walking the shoreline. Strolling through trees in the morning. Releasing the burdens of the day under the stars.
+I was exhausted. Burned out. Running on fumes. But I couldn't see a way out. The frenzy had become my normal.
 
-These aren't dramatic spiritual experiences. They're ordinary moments made sacred by presence. By mindfulness. By choosing to notice God's faithfulness woven into the rhythms of creation.
+And then I crashed.
 
-The phrase "into mindful bliss" became my shorthand for this way of being. Not forced. Not manufactured. Just gently, intentionally present to God's presence.
+Not dramatically. Just... stopped. My body said "no more." My mind couldn't focus. My soul felt hollow. I'd been so busy doing that I'd forgotten how to be.
 
-And that presence—that mindful awareness of grace in rhythm—became the foundation for a sustainable spiritual life.
+**The Invitation to Slow:**
+
+In that crashed season, a spiritual director asked me a simple question: "When was the last time you noticed God's presence without trying to do anything with it?"
+
+I couldn't answer. Because I didn't know how. Every spiritual practice had become performance. Every quiet time had an agenda. I'd turned even rest into productivity.
+
+She gave me one assignment: "Go for a walk. Don't pray. Don't problem-solve. Don't plan. Just notice. Notice what you see, hear, feel. Notice if God shows up."
+
+I thought it sounded pointless. But I was desperate enough to try.
+
+So I went. Early morning. Walked a trail through trees. And for the first time in years, I just... noticed.
+
+The morning dew on grass. The way light broke through clouds. The sound of birds waking. The gentle breeze on my face.
+
+And something in me exhaled.
+
+This wasn't productivity. It wasn't achievement. It was just presence. And in that presence, I encountered God in a way I hadn't in years.
+
+Not demanding. Not driving. Not urgent.
+
+Just... there. Faithful. Steady. Like He'd been waiting for me to slow down long enough to notice.
+
+**What the Writing Captures:**
+
+The blog writing captures those first moments of learning to notice:
+
+"Sun setting slowly over the horizon... Mind unwinding as I let the stress of the day flee... Into mindful bliss."
+
+"Your morning breath flows over my face as I stroll into the pathway through the trees... Streaks of light breaking through the clouds... Into mindful bliss."
+
+"Starry starry night... As I release the burdens of the day... Tears dropping down my cheek, thanking you again for your presence... Into mindful bliss."
+
+These aren't dramatic spiritual experiences. They're ordinary moments made sacred by presence. By choosing to slow down. By paying attention.
+
+The phrase "into mindful bliss" became my shorthand for this way of being. Not forced. Not manufactured. Not achieving anything. Just gently, intentionally present to God's presence already there.
+
+And that presence—that mindful awareness of grace woven into creation's rhythms—became the foundation for a sustainable spiritual life.
+
+**What the Song Adds:**
+
+The song "Mindful Bliss of Grace" takes those contemplative moments and weaves them into a declaration of God's faithfulness.
+
+Where the writing simply notices ("ebb and flow," "morning dew," "starry night"), the song proclaims what those moments reveal: "Great is Your faithfulness, steady and true. Mercies each morning are always brand new."
+
+Where the writing practices presence, the song testifies to what presence uncovers: God's steadfast love, His holy face, His voice reminding that "love will never fail."
+
+The progression in the song mirrors the journey from frenzy to rhythm:
+
+1. **Noticing** (Verse 1): "Ebb and flow, the waves embrace my feet." This is learning to slow down, to pay attention to creation's rhythms.
+
+2. **Recognizing** (Verse 2): "Morning dew reflects Your tender grace, the sunlight streaks reveal Your holy face." This is seeing God in the ordinary, realizing He's been there all along.
+
+3. **Releasing** (Verse 3): "I lift my heart and cast my cares above." This is learning to let go, to trust, to rest.
+
+4. **Testifying** (Verse 4): "This is my story, this is my song, praising my Savior all the day long." This is the transformation—from frenzy to worship, from striving to resting.
+
+**Why the Song is a Response, Not an Echo:**
+
+The writing is contemplative—quiet observations of God's presence in nature's rhythms.
+
+The song is declarative—a proclamation of what those rhythms reveal about God's character.
+
+Where the writing whispers "I notice You," the song proclaims "Great is Your faithfulness."
+
+Where the writing practices presence, the song testifies to faithfulness.
+
+Where the writing captures moments, the song declares the thread connecting all moments: God's steadfast, never-failing, ever-new mercies.
+
+Together, they answer the question: How do you move from frenzy to sustainable rhythm?
+
+Not by trying harder. Not by adding more spiritual disciplines. But by slowing down long enough to notice that God has been faithful all along. His mercies are new every morning. His love persists through every season.
+
+And when you see that—really see it—frenzy loses its grip.
+
+Because you realize: you don't have to earn God's presence through productivity. You don't have to prove your worth through achievement. You don't have to run faster to catch up to grace.
+
+Grace is already there. In the ebb and flow. In the morning dew. In the starry night. In the unforced rhythms of creation, reflecting the unforced rhythms of God's love.
+
+All you have to do is slow down. Notice. Receive.
+
+Into mindful bliss.
 
 ### Song: "Mindful Bliss of Grace"
 
