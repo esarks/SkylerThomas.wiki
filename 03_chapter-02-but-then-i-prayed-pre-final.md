@@ -12,27 +12,23 @@ last_updated: 2025-10-05 08:57:33
 [But Then I Prayed](https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3)
 *(Right-click to open in new tab)*
 
-**Opening Scene (2-3 pages):**
+Here's the pattern most of us follow when life falls apart:
 
-It's 3 AM and sleep has become a stranger. You lie there in the dark, eyes wide open, counting the ways your life is unraveling. The relationship that's fracturing. The medical diagnosis that changed everything. The financial pressure that won't let up. The loss of a job because of your undoing.
+First, we try to fix it ourselves. We strategize, problem-solve, make lists, work harder. We're competent people—we've handled crises before. Surely we can handle this one too.
 
-Your mind races through solutions. If I just... If they would... If this changes... If, if, if.
+When that doesn't work, we try to manage it. We numb the pain, distract ourselves, stay busy enough that we don't have to feel the weight. We medicate with work, Netflix, food, shopping, scrolling—whatever keeps the darkness at bay for a few more hours.
 
-But underneath the mental gymnastics, there's a deeper current. A voice that whispers: *You're on your own. No one's coming. Not even God.*
+When that stops working, we start bargaining. If I just... If they would... If this changes... We make deals with God, with ourselves, with the universe. Desperate negotiations from a position of no power.
 
-You've prayed before. You've prayed a lot, actually. Eloquent prayers in church. Desperate prayers in crisis. Bargaining prayers when you needed something. And lately, those prayers have felt like sending emails into a void—delivered, but never opened. Read receipts turned off.
+And finally—only finally—when we've exhausted every other option, when we're flat on our backs with nothing left, we pray. Not the polished prayers we learned in Sunday school. Not the performance prayers we offer in public. But the raw, desperate, honest prayers that are barely more than groans: "Help."
 
-So tonight, you don't pray. You just lie there, watching the ceiling fan circle in the darkness, feeling the weight of every burden settle on your chest like stones. The night feels endless. The problems feel insurmountable. And God feels absent.
+This chapter is about that moment. The moment when self-sufficiency collapses. When all our strategies fail. When we run out of moves and discover that maybe—just maybe—running out of moves was the point all along.
 
-And then—you're not even sure why—you whisper it. Not a theological statement. Not a polished prayer. Just two words:
+Because prayer isn't the last resort when everything else fails. Prayer is the first reality we keep trying to avoid: we need God more than we need solutions. We need His presence more than we need our problems fixed. We need relationship more than we need rescue.
 
-"Help me."
+The writing that follows came from a season when I learned to pray honest prayers instead of pretty ones. When I stopped performing for God and started crying out to Him. When "But then I prayed" became the turning point in every valley I walked through.
 
-This is where breakthrough begins. Not through eloquence, but through desperation. Not by having the right words, but by reaching the end of words and speaking only the truest ones.
-
-**The Geography of Prayer in the Swamp:**
-
-Prayer in the swamp doesn’t look like prayer on the mountaintop. Mountaintop prayer is full of praise and gratitude, hands raised, voice strong. Swamp prayer is different.
+Prayer in the swamp doesn't look like prayer on the mountaintop. Mountaintop prayer is full of praise and gratitude, hands raised, voice strong. Swamp prayer is different.
 
 Swamp prayer is:
 

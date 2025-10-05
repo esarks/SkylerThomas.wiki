@@ -12,33 +12,27 @@ last_updated: 2025-10-05 08:57:36
 [STOP!! And Make a Decision](https://www.skylerthomas.com/wp-content/uploads/2024/12/STOP-a-Rap.mp3)
 *(Right-click to open in new tab)*
 
-STOP.
+Let me tell you what I wish someone had told me years earlier:
 
-Right now. Stop.
+You can't heal what you won't name. You can't leave where you won't admit you're stuck. And you can't change direction until you first stop moving in the wrong one.
 
-Stop scrolling. Stop numbing. Stop pretending. Stop performing. Stop running from yourself.
+You've spent long enough analyzing the swamp. Understanding how you got there. Processing the pain. Talking about it with your counselor, your small group, your journal. And all of that has value—real value. Self-awareness is important.
 
-Just. Stop.
+But at some point, awareness has to lead to action. Understanding has to become decision. Knowledge has to translate into movement.
 
-This chapter breaks format. It's urgent. Confrontational. The song is written in rap/spoken word style. Why? Because you can't keep doing this. You can't keep living in the swamp and pretending you're okay. You can't keep dying slow deaths and calling it "life."
+Because here's the uncomfortable truth: you can know everything about your swamp—its depth, its toxicity, how you ended up there, why you've stayed—and still die in it. Knowledge alone doesn't save you. Decision does.
 
-You're at a crossroads. And you have to choose.
+This chapter breaks the pattern of the previous ones. It's urgent. Confrontational. The song is written in rap/spoken word because sometimes truth needs to interrupt, not soothe. Sometimes love sounds like "STOP!" not "it's okay."
 
-Not later. Not when you feel more ready. Not when you think you've figured it all out.
+If you've recognized your swamp (Chapter 1) and you've learned to pray honest prayers in it (Chapter 2), there's only one question left: What are you going to do about it?
+
+Not tomorrow. Not when you feel ready. Not when you have all the answers figured out.
 
 Now.
 
-You've read two chapters now. You've sat in the swamp (Chapter 1). You've turned to the deep resource of prayer (Chapter 2).
+The writing that follows came from the moment my secrets were exposed and the people who loved me most said, "We're not going to watch you die. You have to choose." It's about the crossroads we all reach eventually—the moment when staying put is no longer an option, and forward is the only way through.
 
-Now what?
-
-You can't stay in the swamp forever. You physically can. People do. They build lives in the muck, calling it normal, numbing themselves to the stench. But you—you've looked up. You've seen light. You've heard a Voice calling your name.
-
-And now you're at the moment Joshua described to Israel:
-
-> "Choose for yourselves this day whom you will serve, whether the gods your ancestors served beyond the Euphrates, or the gods of the Amorites, in whose land you are living. But as for me and my household, we will serve the LORD."
->
-> — Joshua 24:15
+You're at that crossroads now. And you have to choose.
 
 Choose. This day. Whom you will serve.
 
@@ -51,10 +45,6 @@ Because every day you don't choose grace, you're choosing something else:
 - Choosing to stay stuck (slow death)
 
 Not deciding feels like neutrality, but it isn't. It's still a decision—for the status quo. It's a decision to keep drowning.
-
-My secrets were exposed. Everyone knew. But even then, I didn't decide. Not yet.
-
-I stewed in it for a time, working through my next steps. But eventually those I loved most handed me the ultimatum: I could remain in my swamp. But if that's what I chose, they weren't going to stick around to watch me die.
 
 ---
 

@@ -14,19 +14,17 @@ last_updated: 2025-10-05 08:57:30
 [I Will Rise](https://www.skylerthomas.com/wp-content/uploads/2025/03/I-Will-Rise-Duet.mp3)
 *(Right-click to open in new tab)*
 
-Picture this: It's 2 AM on a Tuesday. You're lying on your bedroom floor because the bed feels too comfortable for how you feel inside. The ceiling fan circles overhead—same rotation, same sound it makes every night—but tonight it feels like mockery. Everything keeps spinning while you've been stuck for months. Maybe years.
+There's an old story about a frog placed in a pot of water. If you drop the frog into boiling water, it jumps out immediately—the danger is obvious, the response instinctive. But if you place the frog in cool water and slowly turn up the heat, degree by degree, the frog never jumps. It adapts. Adjusts. Accommodates. Until one day, it realizes it's dying—but by then, it's too weak to escape.
 
-Your phone sits next to you, lit up with notifications you can't bring yourself to answer. Someone from church asking if you're okay because you missed small group again. A text from a friend sharing another worship song that's "really blessed" them. A reminder about the prayer you're supposed to lead next Sunday.
+The swamp works the same way.
 
-You should pray. You know you should pray. But the words won't come. Or worse—they come, but they feel like lies. "Thank you, God, for..." for what? For this ache? For this exhaustion? For this growing certainty that you've been performing Christianity instead of living it?
+Nobody wakes up one morning and decides, "Today I'll build my life in a toxic environment." It happens gradually. A compromise here. A numbing behavior there. A relationship that slowly drains you. A performance you maintain because it's easier than being honest. A shame you carry that becomes so familiar you forget what freedom felt like.
 
-So you don't pray the right words. You whisper the only honest thing you can manage:
+You adapt. You learn to survive where you should never have stayed. And the most dangerous part? You get good at it. You function. You smile at church. You lead the meeting. You show up for others while dying on the inside. The water's been heating for years, and you've been adjusting to survive.
 
-"Help."
+This chapter is about recognizing the swamp for what it is. Not to shame you for being there—shame is what keeps you stuck. But to name the truth: you're in a place that was never meant to sustain life. And the first step toward freedom is admitting you can't keep living this way.
 
-This is the swamp.
-
-This isn't necessarily a single moment of crisis—crisis might almost be easier. This is the slow drowning. The accumulation of years of trying to hold it together. The weight of shame that settles like sediment until you can't remember what solid ground feels like.
+The writing that follows came from the moment I finally stopped adapting and started seeing. When I looked around and realized: this isn't just a hard season. This is a swamp. And I'm drowning in it.
 
 ---
 
