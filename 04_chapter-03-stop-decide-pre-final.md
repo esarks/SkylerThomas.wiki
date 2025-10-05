@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1532
-last_updated: 2025-10-05 13:25:31
+last_updated: 2025-10-05 13:46:44
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 3)
-*Last updated: 2025-10-05 13:25:31*
+*Last updated: 2025-10-05 13:46:44*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 3: STOP!! And Make a Decision
@@ -203,7 +203,7 @@ You'll become who you were always meant to be."
 
 **The Cost of Saying Yes to God**
 
-Don't lie to readers. Saying yes to God is costly:
+Don't be fooled. Saying yes to God is costly:
 - It might cost you relationships
 - It might cost you your reputation
 - It might cost you your comfort
