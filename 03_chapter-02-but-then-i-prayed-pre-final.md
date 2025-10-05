@@ -1,14 +1,13 @@
 ---
 wp_post_id: 1529
-last_updated: 2025-10-04 22:07:37
+last_updated: 2025-10-05 08:39:32
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 2)
-*Last updated: 2025-10-04 22:07:37*
+*Last updated: 2025-10-05 08:39:32*
 
+### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 2: But Then I Prayed
-
-**Based on:** "But then I prayed (Devotional and Song)"
 
 [But Then I Prayed](https://www.skylerthomas.com/wp-content/uploads/2025/01/But-then-I-Prayed-Female.mp3)
 *(Right-click to open in new tab)*

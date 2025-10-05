@@ -1,14 +1,13 @@
 ---
 wp_post_id: 1532
-last_updated: 2025-10-04 22:07:40
+last_updated: 2025-10-05 08:39:36
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 3)
-*Last updated: 2025-10-04 22:07:40*
+*Last updated: 2025-10-05 08:39:36*
 
+### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 3: STOP!! And Make a Decision
-
-**Based on:** "STOP!!! And Make a Decision (Devotional & Rap)"
 
 [STOP!! And Make a Decision](https://www.skylerthomas.com/wp-content/uploads/2024/12/STOP-a-Rap.mp3)
 *(Right-click to open in new tab)*
