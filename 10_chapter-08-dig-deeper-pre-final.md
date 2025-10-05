@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1595
-last_updated: 2025-10-05 12:47:44
+last_updated: 2025-10-05 13:01:32
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 8)
-*Last updated: 2025-10-05 12:47:44*
+*Last updated: 2025-10-05 13:01:32*
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper
