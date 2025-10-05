@@ -1,11 +1,13 @@
 ---
 wp_post_id: 1589
-last_updated: 2025-10-05 00:39:10
+last_updated: 2025-10-05 01:37:11
 ---
+
+#Dying Changes Everything: A Wayfarers Journey (Chapter 5)
 
 # Chapter 5: Living Waters Edge
 
-*Last updated: 2025-10-05 00:39:10*
+*Last updated: 2025-10-05 01:37:11*
 **Movement 1: The Swamp**
 
 ---

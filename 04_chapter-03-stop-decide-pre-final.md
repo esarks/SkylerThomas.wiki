@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1540
-last_updated: 2025-10-05 00:39:09
+last_updated: 2025-10-05 01:37:01
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 3)
-*Last updated: 2025-10-05 00:39:09*
+*Last updated: 2025-10-05 01:37:01*
 
 **Based on:** "STOP!!! And Make a Decision (Devotional & Rap)"
 

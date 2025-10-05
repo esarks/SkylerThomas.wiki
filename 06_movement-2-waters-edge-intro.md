@@ -1,11 +1,13 @@
 ---
 wp_post_id: 1551
-last_updated: 2025-10-05 00:39:10
+last_updated: 2025-10-05 01:37:08
 ---
+
+#Dying Changes Everything: A Wayfarers Journey (Movement 2)
 
 ## MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 
-*Last updated: 2025-10-05 00:39:10*
+*Last updated: 2025-10-05 01:37:08*
 
 > "Let anyone who is thirsty come to me and drink. Whoever believes in me, as Scripture has said, rivers of living water will flow from within them."
 >
