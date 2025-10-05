@@ -1,10 +1,10 @@
 ---
 wp_post_id: 1518
-last_updated: 2025-10-05 08:57:30
+last_updated: 2025-10-05 12:47:18
 ---
 
 #Dying Changes Everything: A Wayfarers Journey (Chapter 1)
-*Last updated: 2025-10-05 08:57:30*
+*Last updated: 2025-10-05 12:47:18*
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 1: My Swamp
@@ -32,9 +32,9 @@ The writing that follows came from my moment of seeing. Not in a flash of revela
 
 **1. The Geography of Disconnection**
 
-The swamp is a place of disconnection. From God, from others, from ourselves. In the swamp, we ask painful questions: Do I feel connected? Do I even want to be connected anymore? When do I feel most loved? When do I feel most unlovable?
+The swamp is where connection dies. From God. From others. From yourself. In the swamp, you stop asking if you're loved and start wondering if you're even lovable. You stop reaching out and start shutting down.
 
-Connection is life. Without it, we die—if not physically, at least within.
+Connection is oxygen for the soul. Cut it off long enough, and something inside you begins to suffocate.
 
 Let's be honest about what the swamp actually is:
 
