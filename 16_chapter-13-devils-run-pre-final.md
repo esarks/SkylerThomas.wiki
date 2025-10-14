@@ -1,10 +1,12 @@
 ---
 wp_post_id: 1971
-last_updated: 2025-10-05 18:03:03
+last_updated: 2025-10-07 08:59:57
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Chapter 13)
-*Last updated: 2025-10-05 18:03:03*
+#Dying Changes Everything: A Wayfarer's Journey (Chapter 13)
+*Last updated: 2025-10-07 08:59:57*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 13: Devil's On The Run
@@ -457,8 +459,6 @@ But my soul he couldn't take
 Devil's on the run
 Yeah, the devil's on the run
 Jesus won — and I'm saved by grace
-
-*Copyright © 2025 by Skyler Thomas*
 
 ---
 

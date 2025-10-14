@@ -1,4 +1,4 @@
-# Citation Matrix - Dying Changes Everything: A Wayfarer's Journey
+# Citation Matrix - Out of the Swamp: A Wayfarer's Journey
 
 ## Complete Citation Table
 

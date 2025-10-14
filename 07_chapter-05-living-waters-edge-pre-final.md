@@ -1,10 +1,12 @@
 ---
 wp_post_id: 1589
-last_updated: 2025-10-05 18:02:34
+last_updated: 2025-10-07 08:59:31
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Chapter 5)
-*Last updated: 2025-10-05 18:02:34*
+#Dying Changes Everything: A Wayfarer's Journey (Chapter 5)
+*Last updated: 2025-10-07 08:59:31*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 5: Living Waters Edge

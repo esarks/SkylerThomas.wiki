@@ -1,10 +1,12 @@
 ---
 wp_post_id: 1995
-last_updated: 2025-10-05 18:02:53
+last_updated: 2025-10-07 08:59:50
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Chapter 10)
-*Last updated: 2025-10-05 18:02:53*
+#Dying Changes Everything: A Wayfarer's Journey (Chapter 10)
+*Last updated: 2025-10-07 08:59:50*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 10: Deep Roots, Strong Growth
@@ -430,8 +432,6 @@ Glory to God in the highest
 
 Amen
 
-*Copyright © 2024 by Skyler Thomas*
-
 ---
 
 ## Song Integration
@@ -511,8 +511,6 @@ Deeply rooted, never shaken
 By Your love, I stand so strong
 Deeply rooted, always faithful
 In Your hands, I belong
-
-*Copyright © 2024 by Skyler Thomas*
 
 ---
 

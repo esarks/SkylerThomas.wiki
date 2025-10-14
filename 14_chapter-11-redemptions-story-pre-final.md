@@ -1,10 +1,12 @@
 ---
 wp_post_id: 1950
-last_updated: 2025-10-05 18:02:57
+last_updated: 2025-10-07 08:59:53
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Chapter 11)
-*Last updated: 2025-10-05 18:02:57*
+#Dying Changes Everything: A Wayfarer's Journey (Chapter 11)
+*Last updated: 2025-10-07 08:59:53*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 11: Redemption's Story
@@ -378,7 +380,7 @@ I was so focused on my own story—my struggles, my failures, my journey—that 
 
 **The Shift:**
 
-The turning point came during a season of deep study. I was reading N.T. Wright, Lesslie Newbigin, Fleming Rutledge—theologians who helped me see the Bible not as a collection of disconnected morality tales, but as one coherent story with a single redemption arc.
+The turning point came during a season of deep study. Several authors helped me see the Bible not as a collection of disconnected morality tales, but as one coherent story with a single redemption arc.
 
 Creation → Fall → Israel → Incarnation → Cross & Resurrection → Church → Consummation.
 
@@ -571,8 +573,6 @@ His story echoes through all of time,
 A Savior's love, so pure, so kind.
 One day we'll stand before His throne,
 Forever redeemed, forever His own.
-
-*Copyright © 2024 by Skyler Thomas*
 
 ---
 

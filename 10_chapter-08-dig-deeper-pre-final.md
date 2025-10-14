@@ -1,10 +1,12 @@
 ---
 wp_post_id: 1595
-last_updated: 2025-10-05 18:02:44
+last_updated: 2025-10-07 08:59:41
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Chapter 8)
-*Last updated: 2025-10-05 18:02:44*
+#Dying Changes Everything: A Wayfarer's Journey (Chapter 8)
+*Last updated: 2025-10-07 08:59:41*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 8: Dig a Little Deeper
@@ -541,8 +543,6 @@ But here's the thing...
 I don't have to do this alone...
 If all I will do is tell someone
 
-*Copyright © 2020 by SkylerThomas*
-
 ---
 
 ## Song Integration
@@ -699,8 +699,6 @@ Great is Your faithfulness, Your love will never end
 New every morning, forever You defend
 When I'm broken, when I'm weak, You're the One who carries me
 Great is Your faithfulness, my Savior, my King
-
-*Copyright © 2025 by SkylerThomas*
 
 ---
 

@@ -1,10 +1,12 @@
 ---
 wp_post_id: 1991
-last_updated: 2025-10-05 18:02:41
+last_updated: 2025-10-07 08:59:38
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Chapter 7)
-*Last updated: 2025-10-05 18:02:41*
+#Dying Changes Everything: A Wayfarer's Journey (Chapter 7)
+*Last updated: 2025-10-07 08:59:38*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ### MOVEMENT 2: AT THE WATER'S EDGE (The Turning)
 ### Chapter 7: Amazing Grace I Did Receive
@@ -427,8 +429,6 @@ That saved a wretch like me
 I once was lost but now I'm found
 Was blind but now I see
 
-*Copyright © 2014 by SkylerThomas*
-
 ---
 
 ## Song Integration
@@ -498,8 +498,6 @@ Oh, Your grace, how sweet the sound
 Once lost, but now I have been found
 Forever I'll sing, forever proclaim
 Your grace, your mercy, your holy name
-
-*Copyright © 2025 by SkylerThomas*
 
 ---
 

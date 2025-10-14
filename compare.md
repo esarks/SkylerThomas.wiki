@@ -36,7 +36,7 @@
 | 629 | A Thanksgiving Prayer | A Thanksgiving Prayer |
 | 670 | But then I prayed (Devotional and Song) | But then I prayed (Devotional and Song) |
 | 766 | Deep Roots, Strong Growth (Devotional and Song) | Deep Roots, Strong Growth (Devotional and Song) |
-| 781 | Unforced Rhythms of Grace (Devotional and Song) | Dying Changes Everything: A Wayfarers Journey (Chapter 9) ⚠️ |
+| 781 | Unforced Rhythms of Grace (Devotional and Song) | Dying Changes Everything: A Wayfarer's Journey (Chapter 9) ⚠️ |
 | 785 | What is Prayer? (Devotional and Song) | What is Prayer? (Devotional and Song) |
 | 800 | Jonah 2 | Jonah 2 |
 | 807 | A Psalm of Lament for the Nation’s Spiritual Decline and the Upcoming Elections | A Psalm of Lament for the Nation’s Spiritual Decline and the Upcoming Elections |
@@ -55,25 +55,25 @@
 | 1457 | Nothing is Wasted | (not found) ⚠️ |
 | 1485 | Named By God | Named By God |
 | 1495 | The Thread That Runs Deeply Through | The Thread That Runs Deeply Through |
-| 1506 | Living in the Moment | Dying Changes Everything: A Wayfarers Journey (Chapter 14) ⚠️ |
-| 1516 | Dying Changes Everything: A Wayfarers Journey (Introduction)(v20251004a) | Dying Changes Everything: A Wayfarers Journey (Introduction) ⚠️ |
-| 1518 | Dying Changes Everything: A Wayfarers Journey (Chapter 1) | Dying Changes Everything: A Wayfarers Journey (Chapter 1) |
-| 1529 | Dying Changes Everything: A Wayfarers Journey (Chapter 2) | Dying Changes Everything: A Wayfarers Journey (Chapter 2) |
-| 1532 | Dying Changes Everything: A Wayfarers Journey (Chapter 3) | Dying Changes Everything: A Wayfarers Journey (Chapter 3) |
-| 1536 | Dying Changes Everything: A Wayfarers Journey (Movement 1) | Dying Changes Everything: A Wayfarers Journey (Movement 1) |
-| 1540 | Dying Changes Everything: A Wayfarers Journey (Chapter 4) | Dying Changes Everything: A Wayfarers Journey (Chapter 4) |
-| 1551 | Dying Changes Everything: A Warfarers Journey (Movement 2) | Dying Changes Everything: A Wayfarers Journey (Movement 2) ⚠️ |
+| 1506 | Living in the Moment | Dying Changes Everything: A Wayfarer's Journey (Chapter 14) ⚠️ |
+| 1516 | Dying Changes Everything: A Wayfarer's Journey (Introduction)(v20251004a) | Dying Changes Everything: A Wayfarer's Journey (Introduction) ⚠️ |
+| 1518 | Dying Changes Everything: A Wayfarer's Journey (Chapter 1) | Dying Changes Everything: A Wayfarer's Journey (Chapter 1) |
+| 1529 | Dying Changes Everything: A Wayfarer's Journey (Chapter 2) | Dying Changes Everything: A Wayfarer's Journey (Chapter 2) |
+| 1532 | Dying Changes Everything: A Wayfarer's Journey (Chapter 3) | Dying Changes Everything: A Wayfarer's Journey (Chapter 3) |
+| 1536 | Dying Changes Everything: A Wayfarer's Journey (Movement 1) | Dying Changes Everything: A Wayfarer's Journey (Movement 1) |
+| 1540 | Dying Changes Everything: A Wayfarer's Journey (Chapter 4) | Dying Changes Everything: A Wayfarer's Journey (Chapter 4) |
+| 1551 | Dying Changes Everything: A Warfarers Journey (Movement 2) | Dying Changes Everything: A Wayfarer's Journey (Movement 2) ⚠️ |
 | 1555 | INTRODUCTION: The Wayfarer's Anthem | INTRODUCTION: The Wayfarer's Anthem |
 | 1557 | INTRODUCTION: The Wayfarer's Anthem | INTRODUCTION: The Wayfarer's Anthem |
-| 1589 | (not found) | Dying Changes Everything: A Wayfarers Journey (Chapter 5) ⚠️ |
-| 1591 | (not found) | Dying Changes Everything: A Wayfarers Journey (Chapter 6) ⚠️ |
-| 1593 | (not found) | Dying Changes Everything: A Wayfarers Journey (Chapter 7) ⚠️ |
-| 1595 | (not found) | Dying Changes Everything: A Wayfarers Journey (Chapter 8) ⚠️ |
-| 1945 | (not found) | Dying Changes Everything: A Wayfarers Journey (Chapter 7) ⚠️ |
-| 1950 | (not found) | Dying Changes Everything: A Wayfarers Journey (Chapter 11) ⚠️ |
-| 1952 | (not found) | Dying Changes Everything: A Wayfarers Journey (Chapter 12) ⚠️ |
-| 1971 | (not found) | Dying Changes Everything: A Wayfarers Journey (Chapter 13) ⚠️ |
-| 1991 | (not found) | Dying Changes Everything: A Wayfarers Journey (Chapter 7) ⚠️ |
-| 1995 | (not found) | Dying Changes Everything: A Wayfarers Journey (Chapter 10) ⚠️ |
-| 2014 | (not found) | Dying Changes Everything: A Wayfarers Journey (Chapter 9) ⚠️ |
-| 2037 | (not found) | Dying Changes Everything: A Wayfarers Journey (Movement 3) ⚠️ |
+| 1589 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Chapter 5) ⚠️ |
+| 1591 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Chapter 6) ⚠️ |
+| 1593 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Chapter 7) ⚠️ |
+| 1595 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Chapter 8) ⚠️ |
+| 1945 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Chapter 7) ⚠️ |
+| 1950 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Chapter 11) ⚠️ |
+| 1952 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Chapter 12) ⚠️ |
+| 1971 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Chapter 13) ⚠️ |
+| 1991 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Chapter 7) ⚠️ |
+| 1995 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Chapter 10) ⚠️ |
+| 2014 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Chapter 9) ⚠️ |
+| 2037 | (not found) | Dying Changes Everything: A Wayfarer's Journey (Movement 3) ⚠️ |

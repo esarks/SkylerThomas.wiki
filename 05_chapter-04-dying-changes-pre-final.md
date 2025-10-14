@@ -1,10 +1,12 @@
 ---
 wp_post_id: 1540
-last_updated: 2025-10-05 18:02:28
+last_updated: 2025-10-07 08:59:27
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Chapter 4)
-*Last updated: 2025-10-05 18:02:28*
+#Dying Changes Everything: A Wayfarer's Journey (Chapter 4)
+*Last updated: 2025-10-07 08:59:27*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 ### Chapter 4: Dying Changes Everything

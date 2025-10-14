@@ -1,14 +1,56 @@
 ---
 wp_post_id: 1516
-last_updated: 2025-10-05 18:02:12
+last_updated: 2025-10-07 13:45:36
 ---
 
-# Dying Changes Everything: A Wayfarers Journey (Introduction)
-*Last updated: 2025-10-05 18:02:12*
+# Dying Changes Everything: A Wayfarer's Journey (Introduction)
+*Last updated: 2025-10-07 13:45:36*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ## The Wayfarer's Anthem
 
 *"I used to think grace was something I earned. Then I met it in a swamp. Covered in mud, gasping for air, convinced I was too far gone—that's when grace waded in. Not to pull me out immediately, but to sit with me in the muck and whisper, 'I'm here. I've been here the whole time. And I'm not leaving.'"*
+
+---
+
+## A Word About Spirituality, Not Religion
+
+Let me be clear from the start: this book is directed to the unchurched, the burned-out, the disillusioned, the seekers who've been wounded by religion's machinery. But make no mistake—this is a call to a better life through spirituality.
+
+Not religion.
+
+**Religion** is the system. The rules. The performance metrics. The scorecard of good behavior that measures your worth. Religion is what the Pharisees had—all the right answers, all the right behaviors, and hearts that were miles from God.
+
+**Spirituality** is the relationship. The encounter. The wrestling match with the living God who refuses to stay in the boxes we've built. Spirituality is what Jacob had when he wrestled with God at the Jabbok River and walked away limping but blessed (Genesis 32:22-32).
+
+This book is unapologetically spiritual. It calls you to know:
+
+**Who God is:** Not the distant cosmic watchmaker who wound up the universe and walked away. Not the angry judge waiting to condemn. Not the celestial Santa keeping a list of who's naughty or nice. But the Father who runs to meet the prodigal son while he's still far off (Luke 15:20). The God who is love—not just loving, but Love itself (1 John 4:8). The Creator who knit you together in your mother's womb and knows every hair on your head (Psalm 139:13; Matthew 10:30). The One who calls you by name and says, "You are mine" (Isaiah 43:1).
+
+**Who Jesus is:** Not just a good teacher. Not merely a moral example. Not simply a wise philosopher who lived 2,000 years ago. But the Word made flesh (John 1:14). God in skin. The exact representation of the Father's nature (Hebrews 1:3). The One who stood at Lazarus's tomb and wept (John 11:35)—fully God and fully human. The Savior who didn't come to condemn the world but to save it (John 3:17). The Lamb who was slain to take away the sin of the world (John 1:29). The risen Lord who conquered death and offers resurrection life to everyone who trusts Him (Romans 6:4-5).
+
+**Who the Spirit is:** Not a force. Not an impersonal power like electricity. But the third person of the Trinity—God dwelling in you. The Comforter Jesus promised (John 14:16-17). The Advocate who intercedes for you when you don't even know how to pray (Romans 8:26-27). The One who convicts, guides, empowers, and transforms (John 16:8-13). The presence of God that makes your body a temple (1 Corinthians 6:19). The deposit guaranteeing your inheritance (Ephesians 1:13-14).
+
+**Why it makes sense to dedicate your life to Him:** Because you were made for this. Augustine was right—your heart is restless until it rests in God. You've tried filling the void with achievements, relationships, substances, success, pleasure, power. And they've all come up short. Not because you're broken (though you are). Not because life is meaningless (though it often feels that way). But because you were designed for communion with the living God, and nothing else will ever satisfy that design.
+
+Jesus offers what nothing else can: forgiveness that doesn't demand you earn it, love that doesn't hinge on your performance, identity that can't be taken away by failure or loss, purpose that outlasts death, and a life that doesn't end when your heart stops beating.
+
+Paul wrote: *"I have been crucified with Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me"* (Galatians 2:20).
+
+That's what dedication looks like. Not religious obligation. Not duty. Not fear of hell. But response to radical love. Surrender to the One who already surrendered everything for you. A life lived not by grinding effort but by receiving grace and learning to cooperate with it.
+
+This is not a sales pitch. It's an invitation. Not to join an institution but to encounter a Person. Not to adopt a belief system but to enter a relationship. Not to try harder but to finally stop trying and start trusting.
+
+If you've been burned by religion, I understand. If you've walked away from church because it felt hollow, I get it. If you're skeptical of Christians because you've met too many hypocrites, I don't blame you.
+
+But please don't confuse religion with God. The system failed you. God didn't.
+
+Jesus came for people like you—and like me. The broken. The weary. The burned out. The skeptical. The ones who've tried everything else and found it wanting. He said: *"It is not the healthy who need a doctor, but the sick. I have not come to call the righteous, but sinners"* (Mark 2:17).
+
+This book is for sinners. Wayfarers. Swamp-dwellers. People who know they're a mess and are tired of pretending otherwise.
+
+It's a call to spirituality—to knowing God, encountering Jesus, being filled with the Spirit, and discovering that the life you were made for is found in surrender, not in striving.
 
 ---
 
@@ -142,7 +184,7 @@ The unforced rhythms of grace don't mean passivity. They mean learning to cooper
 
 ## Setting Expectations
 
-This isn't a how-to book. I don't have five steps to fix your life. What I have is a story—mine, and maybe yours too. What I have is fifteen songs that became fifteen chapters that became a map through the swamp.
+This isn't a how-to book. I don't have five steps to fix your life. What I have is a story—mine, and maybe yours too. What I have is fourteen songs that became fourteen chapters that became a map through the swamp.
 
 What I have is the conviction that grace is real, that it's for wayfarers like us, and that it meets us exactly where we are.
 

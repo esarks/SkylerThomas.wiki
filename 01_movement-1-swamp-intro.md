@@ -1,10 +1,12 @@
 ---
 wp_post_id: 1536
-last_updated: 2025-10-05 18:02:15
+last_updated: 2025-10-07 08:59:19
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Movement 1)
-*Last updated: 2025-10-05 18:02:15*
+#Dying Changes Everything: A Wayfarer's Journey (Movement 1)
+*Last updated: 2025-10-07 08:59:19*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ### MOVEMENT 1: IN THE SWAMP (The Struggle)
 
@@ -27,8 +29,6 @@ Not in the polished sanctuary. Not in the perfectly curated Instagram post. Not 
 Grace meets us in the swamp.
 
 Israel knew the swamp—400 years of slavery in Egypt. David knew it—hiding in caves, running from Saul, penning Psalms of lament. Job knew it—ash heap, broken body, friends who offered theology instead of presence. Jonah knew it—literal fish belly, running from God, discovering that you can't outrun grace.
-
-And Jesus knew it—Garden of Gethsemane, sweating blood, begging for another way, surrendering to the Father's will.
 
 The swamp is not the enemy. The swamp is where pretending dies so that truth can live.
 

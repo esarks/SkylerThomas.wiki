@@ -1,13 +1,15 @@
 ---
 wp_post_id: 2037
-last_updated: 2025-10-05 18:02:47
+last_updated: 2025-10-07 08:59:44
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Movement 3)
+#Dying Changes Everything: A Wayfarer's Journey (Movement 3)
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 
-*Last updated: 2025-10-05 18:02:47*
+*Last updated: 2025-10-07 08:59:44*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 > "Are you tired? Worn out? Burned out on religion? Come to me. Get away with me and you'll recover your life. I'll show you how to take a real rest. Walk with me and work with me—watch how I do it. Learn the unforced rhythms of grace. I won't lay anything heavy or ill-fitting on you. Keep company with me and you'll learn to live freely and lightly."
 >
@@ -33,31 +35,31 @@ You've made it through the swamp. You've stepped into the water. Now you're disc
 
 ---
 
-## The Journey Continues
+**The Journey in Unforced Rhythms:**
 
-**Chapter 9: [Unforced Rhythms of Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Mindful-Bliss-Female.mp3)** *(Right-click to open in new tab)*
+**Chapter 9: Unforced Rhythms of Grace** - From striving to surrender, from performance to presence. Discover the sustainable pace of grace—not frantic religious activity, but the steady rhythms of a life rooted in God's love. Learn what it means to work from rest, not toward it.
 
-From striving to surrender, from performance to presence. Discover the sustainable pace of grace—not frantic religious activity, but the steady rhythms of a life rooted in God's love. Learn what it means to work from rest, not toward it.
+[Mindful Bliss of Grace](https://www.skylerthomas.com/wp-content/uploads/2025/01/Mindful-Bliss-Male.mp3) *(Right-click to open in new tab)*
 
-**Chapter 10: [Deep Roots, Strong Growth](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3)** *(Right-click to open in new tab)*
+**Chapter 10: Deep Roots, Strong Growth** - Like a tree planted by streams of water, transformation happens underground before it's visible above the surface. Explore the hidden work of spiritual formation—putting to death what doesn't belong and cultivating what does. Deep roots produce lasting fruit.
 
-Like a tree planted by streams of water, transformation happens underground before it's visible above the surface. Explore the hidden work of spiritual formation—putting to death what doesn't belong and cultivating what does. Deep roots produce lasting fruit.
+[I Will Trust You Lord](https://www.skylerthomas.com/wp-content/uploads/2025/02/I-Will-Trust-You-Lord.mp3) *(Right-click to open in new tab)*
 
-**Chapter 11: [Redemption's Story](https://www.skylerthomas.com/wp-content/uploads/2025/02/Redemption-Story-Female-Remastered.mp3)** *(Right-click to open in new tab)*
+**Chapter 11: Redemption's Story** - Your story is part of God's story—from creation to consummation, from fall to redemption. See how every chapter of your life, even the broken ones, fits into the grand narrative of grace. The gospel isn't just a story you believe; it's the story you're living.
 
-Your story is part of God's story—from creation to consummation, from fall to redemption. See how every chapter of your life, even the broken ones, fits into the grand narrative of grace. The gospel isn't just a story you believe; it's the story you're living.
+[Redemption Story](https://www.skylerthomas.com/wp-content/uploads/2024/12/Redemption-Story.mp3) *(Right-click to open in new tab)*
 
-**Chapter 12: [Nothing is Wasted](https://www.skylerthomas.com/wp-content/uploads/2025/08/Nothing-is-Wasted-Remastered.mp3)** *(Right-click to open in new tab)*
+**Chapter 12: Nothing is Wasted** - In the economy of God, nothing is wasted—not the waiting, not the weeping, not the wondering. Every tear, every trial, every surrender is redeemed and repurposed. Like Abraham on Mount Moriah, we learn that even our most painful offerings become the ground where God provides.
 
-In the economy of God, nothing is wasted—not the waiting, not the weeping, not the wondering. Every tear, every trial, every surrender is redeemed and repurposed. Like Abraham on Mount Moriah, we learn that even our most painful offerings become the ground where God provides.
+[Nothing is Wasted (Remastered)](https://www.skylerthomas.com/wp-content/uploads/2025/08/Nothing-is-Wasted-Remastered.mp3) *(Right-click to open in new tab)*
 
-**Chapter 13: [Devil's On The Run](https://www.skylerthomas.com/wp-content/uploads/2025/07/Devils-On-The-Run-III-Remix-Remastered-Remix.mp3)** *(Right-click to open in new tab)*
+**Chapter 13: Devil's On The Run** - The enemy is defeated—not by your effort, but by Christ's victory. Learn to fight from rest, to resist from a place of authority, to recognize that spiritual warfare isn't about gaining ground but standing firm on ground already won. The devil is a liar, and he's on the run.
 
-The enemy is defeated—not by your effort, but by Christ's victory. Learn to fight from rest, to resist from a place of authority, to recognize that spiritual warfare isn't about gaining ground but standing firm on ground already won. The devil is a liar, and he's on the run.
+[Devil's On The Run III (Remix)](https://www.skylerthomas.com/wp-content/uploads/2025/07/Devils-On-The-Run-III-Remix-Remastered-Remix.mp3) *(Right-click to open in new tab)*
 
-**Chapter 14: [Living in the Moment](https://www.skylerthomas.com/wp-content/uploads/2025/09/This-Moment-is-Enough.mp3)** *(Right-click to open in new tab)*
+**Chapter 14: Living in the Moment** - Made in the image of God, every moment of your life carries divine weight and purpose. Not yesterday's regrets or tomorrow's anxieties, but this breath, this step, this holy now. God is not just the God of your past or your future—He is the God of today, inviting you to live fully present in His grace.
 
-Made in the image of God, every moment of your life carries divine weight and purpose. Not yesterday's regrets or tomorrow's anxieties, but this breath, this step, this holy now. God is not just the God of your past or your future—He is the God of today, inviting you to live fully present in His grace.
+[This Moment is Enough](https://www.skylerthomas.com/wp-content/uploads/2025/09/This-Moment-is-Enough.mp3) *(Right-click to open in new tab)*
 
 ---
 

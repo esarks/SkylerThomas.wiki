@@ -1,10 +1,12 @@
 ---
 wp_post_id: 1952
-last_updated: 2025-10-05 18:03:00
+last_updated: 2025-10-07 08:59:55
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Chapter 12)
-*Last updated: 2025-10-05 18:03:00*
+#Dying Changes Everything: A Wayfarer's Journey (Chapter 12)
+*Last updated: 2025-10-07 08:59:55*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 12: Nothing is Wasted
@@ -414,8 +416,6 @@ You are healing every part
 I won't fear what comes tomorrow
 I won't chase what's not mine to hold
 You are God… and nothing is wasted
-
-*Copyright © 2025 by Skyler Thomas*
 
 ---
 

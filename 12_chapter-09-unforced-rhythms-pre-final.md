@@ -1,10 +1,12 @@
 ---
 wp_post_id: 2014
-last_updated: 2025-10-05 18:02:50
+last_updated: 2025-10-07 08:59:47
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Chapter 9)
-*Last updated: 2025-10-05 18:02:50*
+#Dying Changes Everything: A Wayfarer's Journey (Chapter 9)
+*Last updated: 2025-10-07 08:59:47*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 9: Unforced Rhythms of Grace
@@ -385,8 +387,6 @@ Echoes of mercy, whispers of love.
 Wrapped by rhythms of your grace where I belong
 Into mindful bliss
 
-*Copyright © 2024 by SkylerThomas*
-
 ---
 
 ## Song Integration
@@ -405,11 +405,11 @@ Not dramatically. Just... stopped. My body said "no more." My mind couldn't focu
 
 **The Invitation to Slow:**
 
-In that crashed season, a spiritual director asked me a simple question: "When was the last time you noticed God's presence without trying to do anything with it?"
+In that crashed season, a counselor asked me a simple question: "When was the last time you noticed God's presence without trying to do anything with it?"
 
 I couldn't answer. Because I didn't know how. Every spiritual practice had become performance. Every quiet time had an agenda. I'd turned even rest into productivity.
 
-She gave me one assignment: "Go for a walk. Don't pray. Don't problem-solve. Don't plan. Just notice. Notice what you see, hear, feel. Notice if God shows up."
+He gave me one assignment: "Go for a walk. Don't pray. Don't problem-solve. Don't plan. Just notice. Notice what you see, hear, feel. Notice if God shows up."
 
 I thought it sounded pointless. But I was desperate enough to try.
 
@@ -540,8 +540,6 @@ Into mindful bliss, I rest in Your grace,
 Each moment I live, I behold Your face.
 Your mercies endure, Your promises stay,
 Forever I'll walk in Your holy way.
-
-*Copyright © 2024 by SkylerThomas*
 
 ---
 

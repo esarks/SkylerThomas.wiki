@@ -1,10 +1,12 @@
 ---
 wp_post_id: 1506
-last_updated: 2025-10-05 18:03:06
+last_updated: 2025-10-07 08:59:59
 ---
 
-#Dying Changes Everything: A Wayfarers Journey (Chapter 14)
-*Last updated: 2025-10-05 18:03:06*
+#Dying Changes Everything: A Wayfarer's Journey (Chapter 14)
+*Last updated: 2025-10-07 08:59:59*
+
+> **📢 "Dying Changes Everything: A Wayfarer's Journey" is being replaced by [Out of the Swamp: How I found TRUTH](https://www.skylerthomas.com/out-of-the-swamp-a-wayfarers-journey-introduction/)**
 
 ### MOVEMENT 3: UNFORCED RHYTHMS (The Transformation)
 ### Chapter 14: Living in the Moment
@@ -467,8 +469,6 @@ This moment is enough.
 
 This moment is a gift of grace—
 This moment is enough.
-
-*Copyright © 2025 by Skyler Thomas*
 
 ---
 
